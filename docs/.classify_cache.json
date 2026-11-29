@@ -14916,5 +14916,213 @@
 "summary": "Meetup for founders looking for support, a co-founder, or answers to their questions.",
 "by": "claude-task",
 "ctx": true
+},
+"Lichtermarkt am Rathaus Lichtenberg mit Konzert Romano": {
+"title": "Light Market at Rathaus Lichtenberg with Concert by Romano",
+"kind": "market",
+"audience": "everyone",
+"summary": "Lichtenberg district office and local clubs host an Advent market around the town hall with a mixed music programme and a concert by Romano.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtslichter am Leopoldplatz": {
+"title": "Christmas Lights Switch-On at Leopoldplatz",
+"kind": "festival",
+"audience": "everyone",
+"summary": "The Christmas lights at Leopoldplatz are switched on together, with free waffles and cocoa, a Christmas DJ and a crafts activity.",
+"by": "claude-task",
+"ctx": true
+},
+"Adventslachen auf dem Tempelhofer Feld": {
+"title": "Advent Laughter Yoga on Tempelhofer Feld",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Outdoor laughter yoga on Tempelhofer Feld: playful laughing, breathing and movement exercises, including dancing. By donation.",
+"by": "claude-task",
+"ctx": true
+},
+"Public Viewing im Centre Francais: Rugby": {
+"title": "Rugby Public Viewing at Centre Francais",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Free screening of the Rugby Nations Championship final, France vs South Africa, in the cinema hall. Beer, hot dogs and mulled wine for sale.",
+"by": "claude-task",
+"ctx": true
+},
+"Weddingmarkt - Weihnachtsedition": {
+"title": "Weddingmarkt – Christmas Edition",
+"kind": "market",
+"audience": "everyone",
+"summary": "Wedding's art market with 100 stalls of handmade gifts, from ceramics and jewellery to fashion, plus street food, music and a campfire.",
+"by": "claude-task",
+"ctx": true
+},
+"Coca Cola Truck Tour 2026: Coke Trucks Streckenroute 2026 wieder in Berlin (4 Stops)": {
+"title": "Coca Cola Christmas Truck Tour in Berlin",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Coca Cola's lit-up Christmas trucks visit Berlin, with a main stop at the Uber Arena and smaller partner stops at supermarkets and a hotel.",
+"by": "claude-task",
+"ctx": true
+},
+"Notizen": {
+"title": "Notizen – Theatre Evening at Brotfabrik",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Theatre makers Sam, Lisa and Sean turn the projects they developed over a month into an evening of theatre on the Brotfabrik stage.",
+"by": "claude-task",
+"ctx": true
+},
+"Kindermittwoch: Kreativraum für Familien mit Kindern von 0–6 Jahren": {
+"title": "Kids' Wednesday: Creative Space for Families with Children 0–6",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Art space at KW for families with young children, with pens, paper, threads and vintage toys inspired by KOO JEONG A's Abstract House #10.",
+"by": "claude-task",
+"ctx": true
+},
+"SOFT OPENING": {
+"title": "Soft Opening: Inclusive Sound Project at BrotfabrikGalerie",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Final presentation of BrotfabrikGalerie's inclusive sound and painting project 2024–2026, on show until 10 January 2027.",
+"by": "claude-task",
+"ctx": true
+},
+"Ein Bus voller Leben": {
+"title": "Film: Ein Bus voller Leben",
+"kind": "film",
+"audience": "everyone",
+"summary": "Spanish feature by Ibon Cormenzana: a music teacher moves to a Basque village and, after a cancer diagnosis, rides the 'bus of life' to treatment.",
+"by": "claude-task",
+"ctx": true
+},
+"»Tentakel ausbilden« – Buchpremiere mit Alexander Graeff & Nadine Kube": {
+"title": "»Tentakel ausbilden« – Book Premiere with Alexander Graeff",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Alexander Graeff presents his plea for queer thinking, drawing on his village childhood, queer self-discovery and the ideas of Donna Haraway.",
+"by": "claude-task",
+"ctx": true
+},
+"Studio 9. Der Tag (mit Juli Zeh / promimenten Gästen)": {
+"title": "Studio 9. Der Tag – Live Radio Show with Juli Zeh",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Deutschlandfunk Kultur broadcasts its live talk show from the Humboldt Forum with a prominent guest; the audience can watch and join in.",
+"by": "claude-task",
+"ctx": true
+},
+"Ausstellungseröffnung BPA// Exhibition 2026": {
+"title": "Exhibition Opening: BPA// Exhibition 2026",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "KW shows works by second-year participants of BPA// Berlin program for artists. Opening followed by an afterparty; first come, first served.",
+"by": "claude-task",
+"ctx": true
+},
+"Konzerte- Attunement": {
+"title": "Concerts: Attunement",
+"kind": "music",
+"audience": "everyone",
+"summary": "Listening-focused evening of solo sets and improvisation: Sigrid Angelsen (cello), Jung-Jae Kim (tenor sax), Yurika Saito (video). By donation.",
+"by": "claude-task",
+"ctx": true
+},
+"Schönheit im Auge der KI - Beauty-Filter entwerfen, verwandeln, neu erfinden": {
+"title": "Beauty in the Eye of AI – Design Your Own Beauty Filters",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Workshop on AI beauty filters and the norms behind them: in small teams you design your own filters, first on paper, then digitally.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesung mit der ukrainischen Dichterin Oksana Stomina": {
+"title": "Reading with Ukrainian Poet Oksana Stomina",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Oksana Stomina, who volunteered in besieged Mariupol, reads from her work in Ukrainian and German with musical accompaniment.",
+"by": "claude-task",
+"ctx": true
+},
+"Magic/Mic @ Magischer Zirkel Berlin": {
+"title": "Magic/Mic @ Magischer Zirkel Berlin",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Club show mixing magic with stand-up and cabaret, hosted by Ju-Rim Kaiser with changing performers. Donations after the show. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin Steglitz-Zehlendorf": {
+"title": "Clothes Swap and DIY Gift Workshop at FU Berlin",
+"kind": "market",
+"audience": "everyone",
+"summary": "Swap sports and autumn/winter clothes (max. 5 items each) and make personal Christmas gifts in a DIY workshop in the FU main canteen foyer.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Movement and Rhythm\" - im RegenbogenKino": {
+"title": "\"Movement and Rhythm\" – Benefit Evening at RegenbogenKino",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Benefit evening for the neighbourhood Regenbogencafé with live music and a participative dance-and-music duet by Noam Edelcopp and Karlotta Frank.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Trompetas\" - Berliner Brass Weihnachtskonzert im RegenbogenKino": {
+"title": "\"Trompetas\" – Berliner Brass Christmas Concert at RegenbogenKino",
+"kind": "music",
+"audience": "everyone",
+"summary": "Trumpeters of all ages, from children to professionals, play Christmas and winter songs from around the world. Free, donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Free Thursday im KW": {
+"title": "Free Thursday at KW",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "KW Institute for Contemporary Art opens late with free entry to its exhibitions by Susan Hiller, KOO JEONG A and Rafik Greiss.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin-Lichtenberg": {
+"title": "Clothes Swap at Kind & Kegel Family Centre",
+"kind": "market",
+"audience": "everyone",
+"summary": "Swap children's and adult clothes (sizes 74–XL) at the DRK family centre; bring at most one large bag of clean, intact items. No registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Wintermakt im ( ( NYT ) ) Art Space": {
+"title": "Winter Market at ( ( NYT ) ) Art Space",
+"kind": "market",
+"audience": "everyone",
+"summary": "Two-day winter market with unique gifts, workshops like instrument building and Christmas crafts, live music, a DJ, goulash and mulled wine.",
+"by": "claude-task",
+"ctx": true
+},
+"Schach am Mehringplatz, nur noch 3 x 28.11., 12. und 26.12.": {
+"title": "Chess at Mehringplatz",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Play chess together at or outside the Kiezstube, with a giant floor chessboard and four classic sets. All levels and ages welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Der gute Wintermarkt": {
+"title": "The Good Winter Market in Friedrichshain",
+"kind": "market",
+"audience": "everyone",
+"summary": "Non-commercial neighbourhood winter market at RuDi by Ostkreuz bleibt bunt and Gemeinwesenarbeit RuDi, with punch, waffles and local initiatives.",
+"by": "claude-task",
+"ctx": true
+},
+"Kies & Schotter": {
+"title": "Kies & Schotter Band – New Year Concert",
+"kind": "music",
+"audience": "everyone",
+"summary": "New Year concert by the Kies & Schotter Band in a Friedenau corner pub with a warm stove. Smoking pub; the hat goes round.",
+"by": "claude-task",
+"ctx": true
 }
 }
