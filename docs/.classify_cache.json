@@ -15124,5 +15124,165 @@
 "summary": "New Year concert by the Kies & Schotter Band in a Friedenau corner pub with a warm stove. Smoking pub; the hat goes round.",
 "by": "claude-task",
 "ctx": true
+},
+"Active NonViolence Worldgathering BERLIN2027": {
+"title": "Active NonViolence World Gathering Berlin 2027",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Group planning a world gathering for active nonviolence in Berlin in 2027 seeks helpers for organisation, PR, logistics and translation.",
+"by": "claude-task",
+"ctx": true
+},
+"Offene Bühne": {
+"title": "Open Stage",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Anyone can perform for 10 minutes – stand-up, magic, juggling, cabaret, dance or music – with a host. Free entry, pass the hat.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchpremiere auf der Bühne: »Tentakel ausbilden«. Mit Alexander Graeff & Nadine Kube": {
+"title": "Book Premiere: »Tentakel ausbilden« with Alexander Graeff",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Alexander Graeff presents his new book »Tentakel ausbilden« in conversation with editor and literary mediator Nadine Kube.",
+"by": "claude-task",
+"ctx": true
+},
+"MOVE YOUR SHOES • PERFORMANCE JAM": {
+"title": "MOVE YOUR SHOES • Performance Jam",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Improv jam with live music by Die Elektroschuhe for amateurs and pros alike – watch or join in. Donation €5–15.",
+"by": "claude-task",
+"ctx": true
+},
+"La bola negra": {
+"title": "La bola negra",
+"kind": "film",
+"audience": "everyone",
+"summary": "Spanish feature by Javier Ambrossi and Javier Calvo about three intertwined lives in 1932, 1937 and 2017. Dubbed and subtitled shows.",
+"by": "claude-task",
+"ctx": true
+},
+"»Queer Gathering: Coming together out loud«": {
+"title": "Queer Gathering: Coming Together Out Loud",
+"kind": "meetup",
+"audience": "group",
+"summary": "English-language gathering to share coming-out stories through storytelling, playful activities and open conversation.",
+"by": "claude-task",
+"ctx": true
+},
+"What can Claude AI really do for your business?": {
+"title": "What can Claude AI really do for your business?",
+"kind": "talk",
+"audience": "group",
+"summary": "Practical examples of using Claude Pro for freelancers.",
+"by": "claude-task",
+"ctx": true
+},
+"»Solidarität und historische Verantwortung: Die Ukraine und das Erbe von OUN und UPA« – Eastern Perspectives": {
+"title": "Ukraine and the Legacy of OUN and UPA – Eastern Perspectives",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Evening with PD Dr. Kai Struve on the growing commemoration of OUN and UPA leaders and fighters as national heroes in Ukraine.",
+"by": "claude-task",
+"ctx": true
+},
+"»Calle Málaga – Ein Zuhause in Tanger« – Interkulturkino": {
+"title": "Calle Málaga – A Home in Tangier – Intercultural Cinema",
+"kind": "film",
+"audience": "everyone",
+"summary": "Maryam Touzani's 2025 tragicomedy about a 79-year-old woman who secretly moves back into her sold flat in Tangier. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Kinonachmittag in der Hansabibliothek: Tatsächlich… Liebe": {
+"title": "Film Afternoon at the Hansabibliothek: Tatsächlich… Liebe",
+"kind": "film",
+"audience": "everyone",
+"summary": "Free screening of the Christmas romantic comedy with ten interwoven London stories of love, friendship and heartbreak.",
+"by": "claude-task",
+"ctx": true
+},
+"Wo ich lebe - Collagen Workshop": {
+"title": "Where I Live – Collage Workshop",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Three-hour group collage workshop imagining how things are and how they could be. Materials provided; donations for the Kiezladen.",
+"by": "claude-task",
+"ctx": true
+},
+"»Improvement« – Improtheater-Workshop": {
+"title": "»Improvement« – Improv Theatre Workshop",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "English-language improv workshop for people of different backgrounds: games, movement, storytelling and spontaneous scenes.",
+"by": "claude-task",
+"ctx": true
+},
+"»Jahresendfeier der Ulme35« – Zusammenkunft": {
+"title": "Ulme35 End-of-Year Celebration",
+"kind": "party",
+"audience": "everyone",
+"summary": "Ulme35's year-end get-together with food and drinks, activities for kids, a small market and the Ulme choir singing at 18:00.",
+"by": "claude-task",
+"ctx": true
+},
+"»HUJ:C #4 – SALON: RÄUME« – Kreativer Austausch": {
+"title": "HUJ:C #4 – SALON: RÄUME – Creative Exchange",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Open dialogue on 'spaces'; bring art, literature, music or film to share. In German and English. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Telesalon im Mastul / Wedding": {
+"title": "Telesalon at Mastul, Wedding",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Tonight's topic: does playing GTA 6 make you violent? Discussed through case studies with music from DJ Renault Schubert.",
+"by": "claude-task",
+"ctx": true
+},
+"Quiz in der Bibliothek": {
+"title": "Quiz at the Library",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Library quiz on film, music, history and more. Free entry.",
+"by": "claude-task",
+"ctx": true
+},
+"FREE PARTY: Techno, Drum & Bass @ VOID Club & Hall": {
+"title": "Free Party: Techno, Drum & Bass at VOID Club & Hall",
+"kind": "party",
+"audience": "everyone",
+"summary": "Techno and drum & bass night with chillout and outdoor areas. Free ticket needed, but entry not guaranteed; donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachts-Schrottwichtel-Bowling (Wii) Wedding - Café Morena": {
+"title": "Christmas Junk-Gift Wii Bowling – Café Morena, Wedding",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Wii bowling on a projector in a smokers' bar; bring a junk gift to play, the winner takes one. Come in a bathrobe for a free White Russian.",
+"by": "claude-task",
+"ctx": true
+},
+"Sternsinger im Auswärtigen Amt": {
+"title": "Star Singers at the Federal Foreign Office",
+"kind": "music",
+"audience": "everyone",
+"summary": "The Sternsinger visit the Foreign Office atrium, asking for support for children's aid projects; 2027 motto is healthy food for children.",
+"by": "claude-task",
+"ctx": true
+},
+"Wild Wednesday w. \"Die dunkle Seite der Discokugel\" (Punk/Bln)": {
+"title": "Wild Wednesday: \"Die dunkle Seite der Discokugel\" (Punk, Berlin)",
+"kind": "music",
+"audience": "everyone",
+"summary": "Punk concert. Ages 18 and over.",
+"by": "claude-task",
+"ctx": true
 }
 }
