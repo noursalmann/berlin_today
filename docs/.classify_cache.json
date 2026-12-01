@@ -15284,5 +15284,189 @@
 "summary": "Punk concert. Ages 18 and over.",
 "by": "claude-task",
 "ctx": true
+},
+"YT4MP3 - Online Video to MP3 Converter": {
+"title": "YT4MP3 – Online Video to MP3 Converter",
+"kind": "notice",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Lesetraining | 4.-7. Klasse": {
+"title": "Reading Practice for Grades 4–7",
+"kind": "workshop",
+"audience": "kids",
+"summary": "One-to-one 20-minute reading practice with volunteer reading mentors, for children aged 9+ (grades 4–7). Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Tonic To Go\" - Konzert im RegenbogenKino": {
+"title": "\"Tonic To Go\" – Concert at the RegenbogenKino",
+"kind": "music",
+"audience": "everyone",
+"summary": "Bands from the pop/rock study-preparation programme play live at the Regenbogenfabrik. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Vernissage: 18:00-20:00 Uhr / Laura Vainikka: Leikki / Play": {
+"title": "Opening: Laura Vainikka: Leikki / Play",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Solo show by Laura Vainikka at Galerie Pleiku: a large installation of paper, metals and light, built on playful visual reduction.",
+"by": "claude-task",
+"ctx": true
+},
+"Wie geht man mit Games als Eltern um? - Köpenick spielt sicher!": {
+"title": "Games and Parenting – Köpenick spielt sicher!",
+"kind": "talk",
+"audience": "group",
+"summary": "Parents learn about the risks and potential of video games, get tips on educational games and can try them out with their children.",
+"by": "claude-task",
+"ctx": true
+},
+"Beyond The Act": {
+"title": "Beyond The Act",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Takes fatigue as a shared, widespread condition of contemporary life.",
+"by": "claude-task",
+"ctx": true
+},
+"Berliner Literaturwerkstatt QUEER Vol. 4": {
+"title": "Berliner Literaturwerkstatt QUEER Vol. 4",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Two literary works in progress are read and discussed, with feedback from up to five queer Berlin authors and the audience. Moderated, 120 minutes.",
+"by": "claude-task",
+"ctx": true
+},
+"2m² – Wo ist dein Platz für die Ewigkeit": {
+"title": "2m² – Where Is Your Place for Eternity",
+"kind": "film",
+"audience": "everyone",
+"summary": "Documentary by Volkan Üce about Tayfun, an undertaker for the Belgian-Turkish community who helps families decide where to bury their relatives.",
+"by": "claude-task",
+"ctx": true
+},
+"Linux & Löten im CCCB": {
+"title": "Linux & Soldering at CCCB",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "At CCCB, the Berlin chapter of the Chaos Computer Club.",
+"by": "claude-task",
+"ctx": true
+},
+"Trauerraum": {
+"title": "Trauerraum: A Space for Climate Grief",
+"kind": "support",
+"audience": "everyone",
+"summary": "Beyond Death offers a space to grieve losses caused by the climate crisis, from changing landscapes to a lost sense of security or future.",
+"by": "claude-task",
+"ctx": true
+},
+"Rust+Nix Meetup": {
+"title": "Rust+Nix Meetup",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "At CCCB, the Berlin chapter of the Chaos Computer Club.",
+"by": "claude-task",
+"ctx": true
+},
+"KISS MESS – SPREAD THE LOVE 💖": {
+"title": "KISS MESS – Spread the Love",
+"kind": "party",
+"audience": "everyone",
+"summary": "Evening at HEISSA HOLZMARKT celebrating closeness: love songs by PINK ATLAS, a drag performance, a kiss cam and talks. Entry €2.",
+"by": "claude-task",
+"ctx": true
+},
+"»Weihnachten mit Rotatonics« – Konzert": {
+"title": "Christmas with Rotatonics – Concert",
+"kind": "music",
+"audience": "everyone",
+"summary": "Berlin duo Rotatonics (Marie-Elsa Drelon, Cosmo Krause) play piano, organ, electric guitar, lap steel, harmonica and singing saw.",
+"by": "claude-task",
+"ctx": true
+},
+"Diskussion | Die Rente ist sicher?": {
+"title": "Discussion: Is the Pension Safe?",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Explains how pensions are calculated, what a pension point is and what the pension commission proposes. At the Amerika-Gedenkbibliothek, no registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Kunst im Kleinformat zum 3. Advent 2026: Kuratierte Kunstmesse in den Weddinger Gerichtshöfen": {
+"title": "Small-Format Art for 3rd Advent: Art Fair, Weddinger Gerichtshöfe",
+"kind": "market",
+"audience": "everyone",
+"summary": "\"Kunst im Karton\": three initiators and five invited artists sell mostly small-format artworks priced up to €300 before Christmas.",
+"by": "claude-task",
+"ctx": true
+},
+"Neue Ausstellung und Sanierung": {
+"title": "Marienfelde Refugee Camp Memorial: New Exhibition and Renovation",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Erinnerungsstätte Notaufnahmelager Marienfelde closes after 20 Dec 2026 for renovation, reopening in 2029; special Advent programme with tours.",
+"by": "claude-task",
+"ctx": true
+},
+"Informationsort Schwer­belastungs­körper - Öffentliche Führungen jeden ersten Sonntag im Monat um 15 Uhr": {
+"title": "Schwerbelastungskörper Information Site: Public Guided Tours",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Free tours, no registration, of the concrete test block left from Albert Speer's Nazi plans to rebuild Berlin as a \"world capital\".",
+"by": "claude-task",
+"ctx": true
+},
+"Tonie-Figuren-Tausch": {
+"title": "Tonie Figure Swap",
+"kind": "market",
+"audience": "kids",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Buy Books & Do Good – Büchermarkt für den Sudan": {
+"title": "Buy Books & Do Good – Book Market for Sudan",
+"kind": "market",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Buchpräsentation: Giorgos Seferis \"Tage. 1941–1944. Aufzeichnungen aus dem Krieg\"": {
+"title": "Book Presentation: Giorgos Seferis \"Tage. 1941–1944\"",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Open Lab Abend: Fünf-Sterne-Gesellschaft – Können Daten, Scores und KI für mehr Gerechtigkeit sorgen?": {
+"title": "Open Lab: Five-Star Society – Can Data, Scores and AI Bring Fairness?",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Meditatives Beten im Alltag": {
+"title": "Meditative Prayer in Everyday Life",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"NYMPHAE_M RAUSCH ECK": {
+"title": "NYMPHAE_M RAUSCH ECK",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Exhibition by Jan-Peter E.R. Sonntag, who fills the L-shaped main room of Galerie Wedding with noise as a psychoacoustic communal space.",
+"by": "claude-task",
+"ctx": true
 }
 }
