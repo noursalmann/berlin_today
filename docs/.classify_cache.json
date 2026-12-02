@@ -15289,9 +15289,9 @@
 "title": "YT4MP3 – Online Video to MP3 Converter",
 "kind": "notice",
 "audience": "everyone",
-"summary": "",
+"summary": "Not an event: advert for a free online tool that converts videos into MP3 audio files.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Lesetraining | 4.-7. Klasse": {
 "title": "Reading Practice for Grades 4–7",
@@ -15425,47 +15425,295 @@
 "title": "Tonie Figure Swap",
 "kind": "market",
 "audience": "kids",
-"summary": "",
+"summary": "Bring Tonie figures your children know by heart and swap them for new ones, up to 10 per person. No registration.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Buy Books & Do Good – Büchermarkt für den Sudan": {
 "title": "Buy Books & Do Good – Book Market for Sudan",
 "kind": "market",
 "audience": "everyone",
-"summary": "",
+"summary": "Bring up to 3 books and take as many as you like; you pay what you choose, donated to Médecins Sans Frontières for its work in Sudan.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Buchpräsentation: Giorgos Seferis \"Tage. 1941–1944. Aufzeichnungen aus dem Krieg\"": {
-"title": "Book Presentation: Giorgos Seferis \"Tage. 1941–1944\"",
+"title": "Book Presentation: Giorgos Seferis, \"Days 1941–1944\"",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Translator Andrea Schellinger and Ulf-Dieter Klemm discuss the first German edition of Seferis's wartime notes, at Pablo Neruda library.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Open Lab Abend: Fünf-Sterne-Gesellschaft – Können Daten, Scores und KI für mehr Gerechtigkeit sorgen?": {
-"title": "Open Lab: Five-Star Society – Can Data, Scores and AI Bring Fairness?",
-"kind": "talk",
+"title": "Open Lab Evening: Five-Star Society – Can Data, Scores and AI Be Fair?",
+"kind": "workshop",
 "audience": "everyone",
-"summary": "",
+"summary": "Participants design their own social-scoring system and discuss where rewarding good behaviour turns into surveillance and injustice.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Meditatives Beten im Alltag": {
 "title": "Meditative Prayer in Everyday Life",
 "kind": "workshop",
 "audience": "everyone",
-"summary": "",
+"summary": "Four weeks of simple exercises in stillness, body awareness and reflection on biblical texts, with weekly group meetings to share experiences.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "NYMPHAE_M RAUSCH ECK": {
 "title": "NYMPHAE_M RAUSCH ECK",
 "kind": "exhibition",
 "audience": "everyone",
 "summary": "Exhibition by Jan-Peter E.R. Sonntag, who fills the L-shaped main room of Galerie Wedding with noise as a psychoacoustic communal space.",
+"by": "claude-task",
+"ctx": true
+},
+"Geschenke aus Latam!": {
+"title": "Gifts from Latin America!",
+"kind": "market",
+"audience": "everyone",
+"summary": "Latin American gift market at YAAM with food, shows and DJs. Suggested entry €5, half goes to a charity in Pereira, Colombia.",
+"by": "claude-task",
+"ctx": true
+},
+"Sindelfingen (Baden-Würrtemberg)": {
+"title": "Clothes Swap Party in Sindelfingen",
+"kind": "market",
+"audience": "everyone",
+"summary": "Clothes swap in Sindelfingen (Baden-Württemberg), not Berlin: bring well-kept clothes or just browse. Coffee, cake and waffles for sale.",
+"by": "claude-task",
+"ctx": true
+},
+"Im Umkreis des Paradieses": {
+"title": "Im Umkreis des Paradieses",
+"kind": "film",
+"audience": "everyone",
+"summary": "Documentary by Yulia Lokshina (2026, 121 min, subtitled) about El Paraíso Verde, a settlement of European dropouts in Paraguay.",
+"by": "claude-task",
+"ctx": true
+},
+"Jazz am Helmholzplatz: Hot tropical Nights // Bossa Nova": {
+"title": "Jazz at Helmholzplatz: Hot Tropical Nights // Bossa Nova",
+"kind": "music",
+"audience": "everyone",
+"summary": "Final concert of a series on the jazz of Rio and Havana, devoted to bossa nova, with Carlos Corona, Charlotte Joerges and band.",
+"by": "claude-task",
+"ctx": true
+},
+"OPUS - Vorweihnachtliches Konzert": {
+"title": "OPUS – Pre-Christmas Concert",
+"kind": "music",
+"audience": "everyone",
+"summary": "Matinee in the Apostel-Paulus-Kirche: folk, classical and Christmas songs by Musikschule Opus ensembles, children's choir and duos.",
+"by": "claude-task",
+"ctx": true
+},
+"Backstubenführungen in der Bio-Bäckerei Bucco": {
+"title": "Bakery Tours at Bio-Bäckerei Bucco",
+"kind": "tour",
+"audience": "everyone",
+"summary": "The organic bakery in Wedding, with its 1950s-style shop, celebrates 20 years and lets visitors look behind the scenes.",
+"by": "claude-task",
+"ctx": true
+},
+"Wintermarkt Brotfabrik": {
+"title": "Brotfabrik Winter Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Stalls with handmade goods: honey, crafts, wooden toys, jewellery, books and more. Elf workshop for children and three choir performances.",
+"by": "claude-task",
+"ctx": true
+},
+"Kunsthandwerklicher ADVENT in der Leonhardtstraße – zum Nikolaus unter alten Linden": {
+"title": "Craft Advent Market in Leonhardtstraße",
+"kind": "market",
+"audience": "everyone",
+"summary": "Leonhardtstraße becomes an Advent street: makers from Berlin and Brandenburg sell ceramics, jewellery and more, with mulled wine and local shops open.",
+"by": "claude-task",
+"ctx": true
+},
+"\"AKTE-NSU\" - Theateraufführung": {
+"title": "\"AKTE-NSU\" – Theatre Performance",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Play remembering the victims of the NSU murders and the racism behind them. Ages 14 and up; donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"1 YEAR OF GRÜNWASCHEN STORE - Christmas shopping, fashion, drinks": {
+"title": "1 Year of Grünwaschen Store – Christmas Shopping, Fashion, Drinks",
+"kind": "market",
+"audience": "everyone",
+"summary": "The store celebrates its first anniversary with its designers and artists: drop by between 14:00 and 18:00 for a drink and a chat.",
+"by": "claude-task",
+"ctx": true
+},
+"Dark Market Gothic Flohmarkt (jeden 1. Sonntag, alle 3 Monate)": {
+"title": "Dark Market Gothic Flea Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Small gothic flea market at Duncker Club: new and used black clothing, records, books, art, jewellery, mead and more, with music.",
+"by": "claude-task",
+"ctx": true
+},
+"Finanzen für alle | Altersvorsorge": {
+"title": "Finance for All | Retirement Savings",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Introduction to investing and retirement saving (bonds, shares, ETFs) from a FLINTA* perspective, with Judith Waltl (FlintaFin).",
+"by": "claude-task",
+"ctx": true
+},
+"Eye Contact Experience Berlin Kreuzberg | 3.11. & 6.12.| 18:30-20:30": {
+"title": "Eye Contact Experience Berlin Kreuzberg",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Digital Café für alle - Thema: “Schöne Bescherung” Karten & Menüs gestalten mit Canva": {
+"title": "Digital Café for All – Designing Cards & Menus with Canva",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Helene-Nathan-Bibliothek's beginner-friendly digital café, with coffee and biscuits: input and exchange on designing cards and menus in Canva.",
+"by": "claude-task",
+"ctx": true
+},
+"Seminar - Europa unter Druck: Wer entscheidet eigentlich in diesen Zeiten?": {
+"title": "Seminar – Europe Under Pressure: Who Actually Decides?",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Afternoon seminar with workshops on who decides what in the EU (limited places), then a public panel on the future of a federal Europe.",
+"by": "claude-task",
+"ctx": true
+},
+"Aufzeichnung einer Radiosendung: Draußenbleiben. Und doch zusammenarbeiten. Island, Norwegen und die EU": {
+"title": "Live Radio Recording: Iceland, Norway and the EU",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Public recording of an rbb24 Inforadio show with Harald Asel on why Iceland and Norway stay out of the EU yet work closely with it.",
+"by": "claude-task",
+"ctx": true
+},
+"Antisemitismus und Rassismus Zusammendenken - Input und Diskussion": {
+"title": "Thinking Antisemitism and Racism Together – Input and Discussion",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Evening by Bildungsverein am Kreuzpfuhl and GiW on antisemitic and racist patterns in debates on Israel and Palestine. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Podiumsdiskussion: Vergesellschaftung. Und dann?": {
+"title": "Panel Discussion: Socialisation of Housing. And Then?",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk on housing struggles with Deutsche Wohnen Enteignen, Die Linke, Kotti & Co and researchers, closing the exhibition on the housing question.",
+"by": "claude-task",
+"ctx": true
+},
+"Workshop für Frauen: Kleidung reparieren und verschönern": {
+"title": "Workshop for Women: Repairing and Decorating Clothes",
+"kind": "workshop",
+"audience": "women",
+"summary": "Learn to use a sewing machine and repair, decorate or paint clothes. For women of all cultures; children welcome. No registration.",
+"by": "claude-task",
+"ctx": true
+},
+"»HUJ:C #4 – Salon Räume« – Kreativer Austausch": {
+"title": "»HUJ:C #4 – Salon: Spaces« – Creative Exchange",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Open dialogue on the theme of spaces in German and English; bring art, literature, music or film to share. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchklub für alle | Ilona Hartmann": {
+"title": "Book Club for All | Ilona Hartmann",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Fotografische Streifzüge (Mo-Sa)": {
+"title": "Photographic Wanderings",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Photo exhibition by Jürgen Alex and Gabriele Teutloff. Opening with café and a slide talk on photography history, architecture and still life.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Das Ulenkrug-Quiz\" - im RegenbogenKino": {
+"title": "\"The Ulenkrug Quiz\" at RegenbogenKino",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Pub quiz about Hof Ulenkrug, a 30-year-old Longo maï farming cooperative in Mecklenburg-Vorpommern: its daily life, structure and politics.",
+"by": "claude-task",
+"ctx": true
+},
+"Geburtstagslesung von Jenny Schon": {
+"title": "Birthday Reading by Jenny Schon",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Publisher Dreiviertelhaus presents new books, including a guide to the Bierpinsel tower and stories by Bettina Strang. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Quiz in Lichtenberg": {
+"title": "Quiz in Lichtenberg",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Quiz at the Anton Saefkow library.",
+"by": "claude-task",
+"ctx": true
+},
+"Grafenau (Bayern)": {
+"title": "Teen Clothes Swap in Grafenau (Bavaria)",
+"kind": "market",
+"audience": "kids",
+"summary": "Clothes swap for teenagers in Grafenau, Bavaria, not Berlin.",
+"by": "claude-task",
+"ctx": true
+},
+"Free Party: Techno, Drum & Bass @ VOID Club & Hall": {
+"title": "Free Party: Techno, Drum & Bass at VOID Club & Hall",
+"kind": "party",
+"audience": "everyone",
+"summary": "Free techno and drum & bass night with chill-out and outdoor areas. 18+, no photos; get a free ticket, which does not guarantee entry.",
+"by": "claude-task",
+"ctx": true
+},
+"Internationaler Tag der arabischen Sprache": {
+"title": "International Arabic Language Day",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Celebration at Amerika-Gedenkbibliothek: literature and poetry reading with audience talk (German/Arabic), then a concert with dance.",
+"by": "claude-task",
+"ctx": true
+},
+"Schnippeldisko: mit Spaß gegen Lebensmittelverschwendung": {
+"title": "Schnippeldisko: Fun Against Food Waste",
+"kind": "party",
+"audience": "everyone",
+"summary": "Peel and chop rejected vegetables into a big soup for the next day's \"Wir haben es satt!\" protest, with music, dancing and talk at ZK/U.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchvorstellung: Die goldene Eiche und weitere Geschichten über Resilienz": {
+"title": "Book Launch: The Golden Oak and Other Stories of Resilience",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Book launch with music and a workshop by a network of women of different backgrounds, who each narrated, wrote and illustrated the stories.",
+"by": "claude-task",
+"ctx": true
+},
+"Auftaktveranstaltung des neuen Kuratorenduos": {
+"title": "Opening Event of the New Curator Duo",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Artist talks to meet the new curators Bonaventure Soh Bejeng Ndikung and Solvej Helweg Ovesen and their planned programme POW (Post-Otherness-Wedding).",
 "by": "claude-task",
 "ctx": true
 }
