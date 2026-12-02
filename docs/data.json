@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T01:19:21.543671+00:00",
- "count": 1147,
+ "generated_at": "2026-12-02T06:45:55.906597+00:00",
+ "count": 1146,
  "counts": {
-  "events": 1147,
+  "events": 1146,
   "recurring": 401,
-  "oneoff": 746,
+  "oneoff": 745,
   "always_free": 16,
   "manual_check": 207
  },
@@ -12453,7 +12453,7 @@
    "id": "0d20e24d474b239719e0d0a203bf462808f59604"
   },
   {
-   "title": "OPUS - Vorweihnachtliches Konzert",
+   "title": "OPUS – Pre-Christmas Concert",
    "start": "2026-12-05T11:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082061-opus-einladung-zur-matinee",
@@ -12469,14 +12469,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "OPUS - Vorweihnachtliches Konzert",
    "kind": "music",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d8ec4419a73c3f70666d8c32a48be2579bd4fb8b"
+   "summary": "Matinee in the Apostel-Paulus-Kirche: folk, classical and Christmas songs by Musikschule Opus ensembles, children's choir and duos.",
+   "classified_by": "claude-task",
+   "id": "bec3445f2d3755379824b8fa36d9c81b8cab9a2d"
   },
   {
    "title": "Russian-Language Library Totschka's Fifth Book Festival",
@@ -12696,14 +12696,14 @@
    "id": "298aa058ef4ec1fd1e2efe1370dad01576ac5508"
   },
   {
-   "title": "Geschenke aus Latam!",
+   "title": "Gifts from Latin America!",
    "start": "2026-12-05T12:00:00+01:00",
    "source": "cal:YAAM",
    "url": "https://yaam.de/event/geschenke-aus-latam/",
    "end": "2026-12-06T06:00:00+01:00",
    "venue": "YAAM, An der Schillingbrücke 3, Berlin, 10243",
    "area": "Friedrichshain-Kreuzberg",
-   "category": "music",
+   "category": "market",
    "is_free": false,
    "price": "€5",
    "price_value": 5.0,
@@ -12712,14 +12712,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "music",
+   "title_orig": "Geschenke aus Latam!",
+   "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "db8d160856bd4ae906bd532d799bd03e0b92b390"
+   "summary": "Latin American gift market at YAAM with food, shows and DJs. Suggested entry €5, half goes to a charity in Pereira, Colombia.",
+   "classified_by": "claude-task",
+   "id": "27fa5c62805e022f2f86a5e5d1e82d8a00d89297"
   },
   {
    "title": "Heissa Holzmarkt Winter Festival",
@@ -13166,7 +13166,7 @@
    "id": "845ab7fbccdf12feb463d399601394fbfd9bf8be"
   },
   {
-   "title": "Sindelfingen (Baden-Würrtemberg)",
+   "title": "Clothes Swap Party in Sindelfingen",
    "start": "2026-12-05T14:00:00+01:00",
    "source": "cal:Kleidertausch",
    "url": "https://kleidertausch.de/event/sindelfingen-baden-wuerrtemberg/",
@@ -13182,14 +13182,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sindelfingen (Baden-Würrtemberg)",
    "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "9898a8ca8183202c2a9f47613226ad0d1f8c36c5"
+   "summary": "Clothes swap in Sindelfingen (Baden-Württemberg), not Berlin: bring well-kept clothes or just browse. Coffee, cake and waffles for sale.",
+   "classified_by": "claude-task",
+   "id": "281f829882d9d6689b154b4d1fe0361e1f4d35fd"
   },
   {
    "title": "Upcycling Sewing Workshop",
@@ -13643,7 +13643,7 @@
    "id": "b5eb78351fc970b80f48a80c8d07f543b4da9285"
   },
   {
-   "title": "Backstubenführungen in der Bio-Bäckerei Bucco",
+   "title": "Bakery Tours at Bio-Bäckerei Bucco",
    "start": "2026-12-05T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082336-backstubenfuehrungen-in-der-bio-baeckerei-bucco",
@@ -13659,14 +13659,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Backstubenführungen in der Bio-Bäckerei Bucco",
    "kind": "tour",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d173f18762ef3e59b9b804f5e36a189e50769ed9"
+   "summary": "The organic bakery in Wedding, with its 1950s-style shop, celebrates 20 years and lets visitors look behind the scenes.",
+   "classified_by": "claude-task",
+   "id": "ede74ddadba085ebf142383cca7de5c28b02544d"
   },
   {
    "title": "Punch and Mulled Wine Evening at RegenbogenCafé",
@@ -13754,7 +13754,7 @@
    "end": "2026-12-05T19:00:00+01:00",
    "venue": "KINO Brotfabrik, Cali­ga­ri­platz 1, Berlin, Berlin, 13086, Germany",
    "area": "Pankow",
-   "category": "misc",
+   "category": "film",
    "is_free": true,
    "price": "Donation",
    "price_value": null,
@@ -13766,10 +13766,10 @@
    "translated": false,
    "date_source": "ical",
    "title_orig": null,
-   "kind": "misc",
+   "kind": "film",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Documentary by Yulia Lokshina (2026, 121 min, subtitled) about El Paraíso Verde, a settlement of European dropouts in Paraguay.",
+   "classified_by": "claude-task",
    "id": "e23f4387dbec9201ed949aa588bde48bd1f5c06b"
   },
   {
@@ -14054,7 +14054,7 @@
    "id": "7be2e5ba09459286e8dab8a9136a01edd2622455"
   },
   {
-   "title": "Jazz am Helmholzplatz: Hot tropical Nights // Bossa Nova",
+   "title": "Jazz at Helmholzplatz: Hot Tropical Nights // Bossa Nova",
    "start": "2026-12-05T20:00:00+01:00",
    "source": "cal:Brotfabrik (Bühne · Kino · free gallery, Weißensee)",
    "url": "https://brotfabrik-berlin.de/veranstaltung/jazz-am-helmholzplatz-hot-tropical-nights-bossa-nova/",
@@ -14070,14 +14070,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Jazz am Helmholzplatz: Hot tropical Nights // Bossa Nova",
    "kind": "music",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "52fbbc1221775fde266d6e046edbd4c0c1b2f7b3"
+   "summary": "Final concert of a series on the jazz of Rio and Havana, devoted to bossa nova, with Carlos Corona, Charlotte Joerges and band.",
+   "classified_by": "claude-task",
+   "id": "cf85e1b506aa63a071a49262359d9573c892d754"
   },
   {
    "title": "Aber bitte mit Schlager! – Dieter alias The Cock",
@@ -14387,14 +14387,14 @@
    "id": "629f6c377621506d295e12f0408b8c938bc8093d"
   },
   {
-   "title": "Kunsthandwerklicher ADVENT in der Leonhardtstraße – zum Nikolaus unter alten Linden",
+   "title": "Craft Advent Market in Leonhardtstraße",
    "start": "2026-12-06T11:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082372-kunsthandwerklicher-advent-in-der-leonhardtstrasse-zum-nikolaus-unter-alten-linden",
    "end": null,
    "venue": "Leonhardtstraße 140",
    "area": null,
-   "category": "exhibition",
+   "category": "market",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -14403,14 +14403,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "exhibition",
+   "title_orig": "Kunsthandwerklicher ADVENT in der Leonhardtstraße – zum Nikolaus unter alten Linden",
+   "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "a558a8fd580380ec5b66e5cfc1d813dcb3ab59f6"
+   "summary": "Leonhardtstraße becomes an Advent street: makers from Berlin and Brandenburg sell ceramics, jewellery and more, with mulled wine and local shops open.",
+   "classified_by": "claude-task",
+   "id": "1e15f11bb2b17e2785bfde115ee952cbd10e45a9"
   },
   {
    "title": "Pop-up Flea Market at Zenner (Indoor)",
@@ -14748,7 +14748,7 @@
    "id": "d38a4724bb688d2cd04dcab8426d3a62b1d0e212"
   },
   {
-   "title": "Dark Market Gothic Flohmarkt (jeden 1. Sonntag, alle 3 Monate)",
+   "title": "Dark Market Gothic Flea Market",
    "start": "2026-12-06T12:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2008331-dark-market-gothic-flohmarkt-jeden-1-sonntag-alle-3-monate",
@@ -14764,14 +14764,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Dark Market Gothic Flohmarkt (jeden 1. Sonntag, alle 3 Monate)",
    "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "c9d43fd4a46d09793abb2dd9e868ab328c4c982d"
+   "summary": "Small gothic flea market at Duncker Club: new and used black clothing, records, books, art, jewellery, mead and more, with music.",
+   "classified_by": "claude-task",
+   "id": "e78af70b72c57552b4f1e9dc6300adf42708474e"
   },
   {
    "title": "Advent Laughter Yoga on Tempelhofer Feld",
@@ -14932,14 +14932,14 @@
    "id": "a437470f6da5a199a4e745f77922b2aaa5df985a"
   },
   {
-   "title": "Wintermarkt Brotfabrik",
+   "title": "Brotfabrik Winter Market",
    "start": "2026-12-06T13:00:00+01:00",
    "source": "cal:Brotfabrik (Bühne · Kino · free gallery, Weißensee)",
    "url": "https://brotfabrik-berlin.de/veranstaltung/wintermarkt-brotfabrik/",
    "end": "2026-12-06T18:00:00+01:00",
    "venue": "Brotfabrik, Cali­ga­ri­platz 1, Berlin, Berlin, 13086",
    "area": "Pankow",
-   "category": "misc",
+   "category": "market",
    "is_free": true,
    "price": "Donation",
    "price_value": null,
@@ -14948,14 +14948,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Wintermarkt Brotfabrik",
+   "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "dfd742272cb31c6e5428aa9b82283434f0ec45db"
+   "summary": "Stalls with handmade goods: honey, crafts, wooden toys, jewellery, books and more. Elf workshop for children and three choir performances.",
+   "classified_by": "claude-task",
+   "id": "7155779d39973a19b4dad57188557b809be8a23e"
   },
   {
    "title": "Kunstadvent: Open Studios in Friedrichshagen",
@@ -15173,14 +15173,14 @@
    "id": "b51b5c50bd3203f95dad46c53b2169a32c1b99e2"
   },
   {
-   "title": "1 YEAR OF GRÜNWASCHEN STORE - Christmas shopping, fashion, drinks",
+   "title": "1 Year of Grünwaschen Store – Christmas Shopping, Fashion, Drinks",
    "start": "2026-12-06T14:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082369-1-year-of-gruenwaschen-store-christmas-shopping-fashion-drinks",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "misc",
+   "category": "market",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -15189,13 +15189,13 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "1 YEAR OF GRÜNWASCHEN STORE - Christmas shopping, fashion, drinks",
+   "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "The store celebrates its first anniversary with its designers and artists: drop by between 14:00 and 18:00 for a drink and a chat.",
+   "classified_by": "claude-task",
    "id": "a9cb17c60984f8699555041bca0c20dd938515e2"
   },
   {
@@ -15362,14 +15362,14 @@
    "id": "a1533dba1351a3279fd3cd2521193744fab88235"
   },
   {
-   "title": "Finanzen für alle | Altersvorsorge",
+   "title": "Finance for All | Retirement Savings",
    "start": "2026-12-06T14:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082347-finanzen-fuer-alle-altersvorsorge",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "misc",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -15378,14 +15378,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Finanzen für alle | Altersvorsorge",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "609d2c694ca97f514f6af12420d1a56cafb8d00a"
+   "summary": "Introduction to investing and retirement saving (bonds, shares, ETFs) from a FLINTA* perspective, with Judith Waltl (FlintaFin).",
+   "classified_by": "claude-task",
+   "id": "b92420941eefc396904f95e0e7f442aefe65b333"
   },
   {
    "title": "Keep it in the Loop! – Clothes Swap in Pankow",
@@ -15723,32 +15723,6 @@
    "id": "3e7898a282d886f7deb2b5a4563a79a0a326dcd0"
   },
   {
-   "title": "Eye Contact Experience Berlin Kreuzberg | 3.11. & 6.12.| 18:30-20:30",
-   "start": "2026-12-06T17:30:00.000Z",
-   "source": "web:Meetup Berlin",
-   "url": "https://www.meetup.com/berlin-eye-contact-experiment/events/316367249/",
-   "end": null,
-   "venue": "Paul-Lincke-Ufer 39/40 10999, Berlin Berlin",
-   "area": "Friedrichshain-Kreuzberg",
-   "category": "misc",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": false,
-   "date_source": "jsonld",
-   "title_orig": null,
-   "kind": "misc",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d822f198e27654a7b44dd97d3cdedecd67ef51c2"
-  },
-  {
    "title": "Learn Kizomba: introduction to Kizomba dancing",
    "start": "2026-12-06T17:50:00+01:00",
    "source": "gib:gratis-in-berlin",
@@ -15808,7 +15782,7 @@
    "id": "047d886c71df63f555b88fe068662afa095ab94f"
   },
   {
-   "title": "\"AKTE-NSU\" - Theateraufführung",
+   "title": "\"AKTE-NSU\" – Theatre Performance",
    "start": "2026-12-06T19:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082371-akte-nsu-theaterauffuehrung",
@@ -15824,14 +15798,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "\"AKTE-NSU\" - Theateraufführung",
    "kind": "theatre",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "edc1887a85c9e548fcf477e84652d2ab58627814"
+   "summary": "Play remembering the victims of the NSU murders and the racism behind them. Ages 14 and up; donations welcome.",
+   "classified_by": "claude-task",
+   "id": "3abbe6e29b5df94ccf28a43b3fadf5825935f5bb"
   },
   {
    "title": "Freunde von Nebenan – Stand-Up Comedy at Emma Pea, Friedrichshain",
@@ -16775,14 +16749,14 @@
    "id": "41002a3924d438d0cfa6bb7896592c59a3edb7a7"
   },
   {
-   "title": "Digital Café für alle - Thema: “Schöne Bescherung” Karten & Menüs gestalten mit Canva",
+   "title": "Digital Café for All – Designing Cards & Menus with Canva",
    "start": "2026-12-07T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2067499-awo-digital-cafe-fuer-senior-innen",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "meetup",
+   "category": "workshop",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -16791,14 +16765,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "meetup",
+   "title_orig": "Digital Café für alle - Thema: “Schöne Bescherung” Karten & Menüs gestalten mit Canva",
+   "kind": "workshop",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "28e09297d44aeb18e24abcf34ec7120777b8fbcd"
+   "summary": "Helene-Nathan-Bibliothek's beginner-friendly digital café, with coffee and biscuits: input and exchange on designing cards and menus in Canva.",
+   "classified_by": "claude-task",
+   "id": "9d6f1e58c24b56a159a624a44fee1fc5fb596c44"
   },
   {
    "title": "Christmas Card Making with ArtNight, Markthalle Neun & Nora Blum",
@@ -21822,14 +21796,14 @@
    "id": "dc5d014f793fff3459340cc8cfbe998e9c378472"
   },
   {
-   "title": "Seminar - Europa unter Druck: Wer entscheidet eigentlich in diesen Zeiten?",
+   "title": "Seminar – Europe Under Pressure: Who Actually Decides?",
    "start": "2026-12-09T14:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082359-seminar-europa-unter-druck-wer-entscheidet-eigentlich-in-diesen-zeiten",
    "end": null,
    "venue": "Bismarckallee 46",
    "area": null,
-   "category": "workshop",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -21838,14 +21812,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "workshop",
+   "title_orig": "Seminar - Europa unter Druck: Wer entscheidet eigentlich in diesen Zeiten?",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "aa15b9969851acab29440d63baef80aba951dfc7"
+   "summary": "Afternoon seminar with workshops on who decides what in the EU (limited places), then a public panel on the future of a federal Europe.",
+   "classified_by": "claude-task",
+   "id": "7b7e7d9c9638e8bd01cf8bf8281d95856841357b"
   },
   {
    "title": "Story Scouts: Reading Club for Ages 12+",
@@ -22823,7 +22797,7 @@
    "id": "ebeec70648d487b59735aaa848f299ea7d00e689"
   },
   {
-   "title": "Antisemitismus und Rassismus Zusammendenken - Input und Diskussion",
+   "title": "Thinking Antisemitism and Racism Together – Input and Discussion",
    "start": "2026-12-10T18:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082351-antisemitismus-und-rassismus-zusammendenken-input-und-diskussion",
@@ -22839,14 +22813,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Antisemitismus und Rassismus Zusammendenken - Input und Diskussion",
    "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "648f78e734668fe1775c7c83bf242587a61917a8"
+   "summary": "Evening by Bildungsverein am Kreuzpfuhl and GiW on antisemitic and racist patterns in debates on Israel and Palestine. Registration required.",
+   "classified_by": "claude-task",
+   "id": "9f2e140e79d059465d37fad731fda48ea3e39f24"
   },
   {
    "title": "Willy Brandt Lecture 2026: Human Rights at an End",
@@ -22901,14 +22875,14 @@
    "id": "423abfdfae4867079ba079373107f643d044d433"
   },
   {
-   "title": "Aufzeichnung einer Radiosendung: Draußenbleiben. Und doch zusammenarbeiten. Island, Norwegen und die EU",
+   "title": "Live Radio Recording: Iceland, Norway and the EU",
    "start": "2026-12-10T18:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082360-aufzeichnung-einer-radiosendung-draussenbleiben-und-doch-zusammenarbeiten-island-norwegen-und-die-eu",
    "end": null,
    "venue": "Bismarckallee 46",
    "area": null,
-   "category": "misc",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -22917,14 +22891,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Aufzeichnung einer Radiosendung: Draußenbleiben. Und doch zusammenarbeiten. Island, Norwegen und die EU",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e8dc572a52c0c62d7515c8218198cf1a1eb0d338"
+   "summary": "Public recording of an rbb24 Inforadio show with Harald Asel on why Iceland and Norway stay out of the EU yet work closely with it.",
+   "classified_by": "claude-task",
+   "id": "68374924e092535b41bcbfa96a5caaf6775aec79"
   },
   {
    "title": "Remembering Together: 80 Years After the Expulsion",
@@ -23993,7 +23967,7 @@
    "id": "17ac3a8f200040b1adc21edaea27ad8ce659d9fa"
   },
   {
-   "title": "Workshop für Frauen: Kleidung reparieren und verschönern",
+   "title": "Workshop for Women: Repairing and Decorating Clothes",
    "start": "2026-12-12T15:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082362-workshop-fuer-frauen-kleidung-reparieren-und-verschoenern",
@@ -24009,14 +23983,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Workshop für Frauen: Kleidung reparieren und verschönern",
    "kind": "workshop",
    "audience": "women",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "607d823144cb7cadd657564e6cc64c07148dbffc"
+   "summary": "Learn to use a sewing machine and repair, decorate or paint clothes. For women of all cultures; children welcome. No registration.",
+   "classified_by": "claude-task",
+   "id": "ae0e8aaa2cf4079e0aef8c87f6f28f971d8c8698"
   },
   {
    "title": "Christmas Family Concert at the Klingendes Museum",
@@ -24175,14 +24149,14 @@
    "id": "12533bebd01db38a10d27a8a58b1866e816fece0"
   },
   {
-   "title": "»HUJ:C #4 – Salon Räume« – Kreativer Austausch",
+   "title": "»HUJ:C #4 – Salon: Spaces« – Creative Exchange",
    "start": "2026-12-12T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082334-huj-c-4-salon-ra-ume-kreativer-austausch",
    "end": null,
    "venue": "Ulmenallee 35 14050",
    "area": "Charlottenburg-Wilmersdorf",
-   "category": "market",
+   "category": "meetup",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -24191,14 +24165,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "market",
+   "title_orig": "»HUJ:C #4 – Salon Räume« – Kreativer Austausch",
+   "kind": "meetup",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "ac87322554650094d8f278ce28552027ce803c89"
+   "summary": "Open dialogue on the theme of spaces in German and English; bring art, literature, music or film to share. Registration required.",
+   "classified_by": "claude-task",
+   "id": "058a9a04e09c8fce4104378a6aad7aa2235e0aff"
   },
   {
    "title": "Afro-Christmas Gospel Concert",
@@ -24227,7 +24201,7 @@
    "id": "7e69155996e6ac00b5f7e4e6b3dd7721e4d626bb"
   },
   {
-   "title": "Podiumsdiskussion: Vergesellschaftung. Und dann?",
+   "title": "Panel Discussion: Socialisation of Housing. And Then?",
    "start": "2026-12-12T18:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082370-podiumsdiskussion-vergesellschaftung-und-dann",
@@ -24243,14 +24217,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Podiumsdiskussion: Vergesellschaftung. Und dann?",
    "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "2004148b20ec17a773835bb486ffc4896023c46f"
+   "summary": "Talk on housing struggles with Deutsche Wohnen Enteignen, Die Linke, Kotti & Co and researchers, closing the exhibition on the housing question.",
+   "classified_by": "claude-task",
+   "id": "38bdce285f9ddda3e10b5cb1cce8eba39c22a93f"
   },
   {
    "title": "Festival of Light",
@@ -24981,7 +24955,7 @@
    "id": "9b363fbcfbc6581157eae31cc58c94acaef2a47b"
   },
   {
-   "title": "Fotografische Streifzüge (Mo-Sa)",
+   "title": "Photographic Wanderings",
    "start": "2026-12-14T11:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2050747-stillleben-von-julia-freyer-mo-sa",
@@ -24997,14 +24971,14 @@
    "recurring": false,
    "recurrence": "Every day until 09 Jan",
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Fotografische Streifzüge (Mo-Sa)",
    "kind": "exhibition",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e7750437718570cf87a156b8d30632d209a8c60e"
+   "summary": "Photo exhibition by Jürgen Alex and Gabriele Teutloff. Opening with café and a slide talk on photography history, architecture and still life.",
+   "classified_by": "claude-task",
+   "id": "aef828d70b1d9e72f7dfd63212abe5f7bcf2bffc"
   },
   {
    "title": "Moving to music: exercise group for carers and people needing care",
@@ -25111,14 +25085,14 @@
    "id": "017d9d6fee1b80abb101e9de21d44c82d70672cd"
   },
   {
-   "title": "Buchklub für alle | Ilona Hartmann",
+   "title": "Book Club for All | Ilona Hartmann",
    "start": "2026-12-14T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2080355-film-risse-wirklichkeit",
    "end": "2026-12-14T19:00:00+01:00",
    "venue": "Blücherplatz 1 10961",
    "area": "Friedrichshain-Kreuzberg",
-   "category": "misc",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -25127,14 +25101,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Buchklub für alle | Ilona Hartmann",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "57eb7020b3cf4a052c776e0681fda80939c579b2"
+   "summary": "",
+   "classified_by": "claude-task",
+   "id": "3538e144d80e0b96f6bee94c3e8bdea268bdfaa6"
   },
   {
    "title": "Open writing workshop at Bibliothek Schöneberg",
@@ -25877,7 +25851,7 @@
    "id": "19755f5d5b166b54ce88f918c62dcdf0589e987f"
   },
   {
-   "title": "\"Das Ulenkrug-Quiz\" - im RegenbogenKino",
+   "title": "\"The Ulenkrug Quiz\" at RegenbogenKino",
    "start": "2026-12-15T20:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082337-das-ulenkrug-quiz-im-regenbogenkino",
@@ -25893,14 +25867,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "\"Das Ulenkrug-Quiz\" - im RegenbogenKino",
    "kind": "meetup",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e989f02bb49e6c8f49bfd5d9143f651e0810e63e"
+   "summary": "Pub quiz about Hof Ulenkrug, a 30-year-old Longo maï farming cooperative in Mecklenburg-Vorpommern: its daily life, structure and politics.",
+   "classified_by": "claude-task",
+   "id": "fee21a56314eaca5eb82d33f919fa97dca719a7d"
   },
   {
    "title": "Testbild: Open Screening",
@@ -26158,8 +26132,8 @@
    "title_orig": null,
    "kind": "meetup",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Quiz at the Anton Saefkow library.",
+   "classified_by": "claude-task",
    "id": "8986f264b72c52c1eda19b3c62ce255f332c7ca6"
   },
   {
@@ -26267,7 +26241,7 @@
    "id": "9b6723d5f92b2da197b2b42a7a8cbcb54b906fd1"
   },
   {
-   "title": "Geburtstagslesung von Jenny Schon",
+   "title": "Birthday Reading by Jenny Schon",
    "start": "2026-12-16T19:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2032639-autorenlesung-mit-alexandra-linett",
@@ -26283,14 +26257,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Geburtstagslesung von Jenny Schon",
    "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "b0c19e0422bd605abc963b58be974dde72bbd0f5"
+   "summary": "Publisher Dreiviertelhaus presents new books, including a guide to the Bierpinsel tower and stories by Bettina Strang. Registration required.",
+   "classified_by": "claude-task",
+   "id": "4c472e8c6c886463c8eae3bc710c0058f489f324"
   },
   {
    "title": "Livestream reading: Giuliana Jakobeit & Konrad Bösherz",
@@ -26813,7 +26787,7 @@
    "id": "407eb9d065d3d214ff91b7fcdc3f2000d28d73cd"
   },
   {
-   "title": "Grafenau (Bayern)",
+   "title": "Teen Clothes Swap in Grafenau (Bavaria)",
    "start": "2026-12-18T15:00:00+01:00",
    "source": "cal:Kleidertausch",
    "url": "https://kleidertausch.de/event/grafenau-bayern/",
@@ -26829,14 +26803,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Grafenau (Bayern)",
    "kind": "market",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "acc5ea449852e4c99280708e23fc9ff248bc9fd4"
+   "audience": "kids",
+   "summary": "Clothes swap for teenagers in Grafenau, Bavaria, not Berlin.",
+   "classified_by": "claude-task",
+   "id": "6a2bc5184474a80bb5dc3ae96785842fca2bf107"
   },
   {
    "title": "Rainbow family café, Familienzentrum Schivelbeiner Straße",
@@ -26917,14 +26891,14 @@
    "id": "7e374d3046ad263e27d25c071aef16e65f3e05d7"
   },
   {
-   "title": "Internationaler Tag der arabischen Sprache",
+   "title": "International Arabic Language Day",
    "start": "2026-12-18T17:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082349-internationaler-tag-der-arabischen-sprache",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "misc",
+   "category": "festival",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -26933,14 +26907,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Internationaler Tag der arabischen Sprache",
+   "kind": "festival",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "70ea8d6731faba756485c86c6ba26d17052ff6ed"
+   "summary": "Celebration at Amerika-Gedenkbibliothek: literature and poetry reading with audience talk (German/Arabic), then a concert with dance.",
+   "classified_by": "claude-task",
+   "id": "332cb25c4059359a2588eccdfec6f591b01e1c3b"
   },
   {
    "title": "Christmas Singing at the Ice Stadium",
@@ -27099,7 +27073,7 @@
    "id": "177fa95b68dfeafd0f20332fcac2d60ec5b4930d"
   },
   {
-   "title": "Free Party: Techno, Drum & Bass @ VOID Club & Hall",
+   "title": "Free Party: Techno, Drum & Bass at VOID Club & Hall",
    "start": "2026-12-18T23:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082328-free-party-techno-drum-bass-void-club-hall",
@@ -27115,14 +27089,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Free Party: Techno, Drum & Bass @ VOID Club & Hall",
    "kind": "party",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "5911e5198f18f1bde86059e482ea138319a957cb"
+   "summary": "Free techno and drum & bass night with chill-out and outdoor areas. 18+, no photos; get a free ticket, which does not guarantee entry.",
+   "classified_by": "claude-task",
+   "id": "68618ecf4af981dd2516e140c428fac80955551c"
   },
   {
    "title": "NoonSong: Festival of Nine Lessons and Carols for Advent",
@@ -31046,7 +31020,7 @@
    "title_orig": "Tonie-Figuren-Tausch",
    "kind": "market",
    "audience": "kids",
-   "summary": "",
+   "summary": "Bring Tonie figures your children know by heart and swap them for new ones, up to 10 per person. No registration.",
    "classified_by": "claude-task",
    "id": "c6150fb77049d6514bb36c0e03bba7222bccc5b6"
   },
@@ -31072,7 +31046,7 @@
    "title_orig": "Buy Books & Do Good – Büchermarkt für den Sudan",
    "kind": "market",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Bring up to 3 books and take as many as you like; you pay what you choose, donated to Médecins Sans Frontières for its work in Sudan.",
    "classified_by": "claude-task",
    "id": "2d6c4591554a2b763c2fb47666cb43ba43b0b4a2"
   },
@@ -32559,14 +32533,14 @@
    "id": "a2ca6fd7be53b8546e20fdcf4f17d243d9c37d96"
   },
   {
-   "title": "Open Lab: Five-Star Society – Can Data, Scores and AI Bring Fairness?",
+   "title": "Open Lab Evening: Five-Star Society – Can Data, Scores and AI Be Fair?",
    "start": "2027-01-14T17:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2081203-open-lab-abend-fuenf-sterne-gesellschaft-koennen-daten-scores-und-ki-fuer-mehr-gerechtigkeit-sorgen",
    "end": null,
    "venue": "Alexanderufer 2 10117",
    "area": "Mitte",
-   "category": "talk",
+   "category": "workshop",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -32578,11 +32552,11 @@
    "translated": true,
    "date_source": "daypage",
    "title_orig": "Open Lab Abend: Fünf-Sterne-Gesellschaft – Können Daten, Scores und KI für mehr Gerechtigkeit sorgen?",
-   "kind": "talk",
+   "kind": "workshop",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Participants design their own social-scoring system and discuss where rewarding good behaviour turns into surveillance and injustice.",
    "classified_by": "claude-task",
-   "id": "099399be9546ab3d28449f3520ca099438753c00"
+   "id": "46b5be517fe943f1fecf287c0099c3e7950f3348"
   },
   {
    "title": "Stories Read Aloud in Arabic",
@@ -32611,7 +32585,7 @@
    "id": "0eaff8786c5f28ae65ab2408c9d45a03d4649028"
   },
   {
-   "title": "Book Presentation: Giorgos Seferis \"Tage. 1941–1944\"",
+   "title": "Book Presentation: Giorgos Seferis, \"Days 1941–1944\"",
    "start": "2027-01-14T19:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082342-buchpraesentation-giorgos-seferis-tage-1941-1944-aufzeichnungen-aus-dem-krieg",
@@ -32632,9 +32606,9 @@
    "title_orig": "Buchpräsentation: Giorgos Seferis \"Tage. 1941–1944. Aufzeichnungen aus dem Krieg\"",
    "kind": "talk",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Translator Andrea Schellinger and Ulf-Dieter Klemm discuss the first German edition of Seferis's wartime notes, at Pablo Neruda library.",
    "classified_by": "claude-task",
-   "id": "2dea6a21765e3cd039795c9ddf184cede2e7592a"
+   "id": "bce369358208f306a677df78606ae93506792b3a"
   },
   {
    "title": "Meditative Prayer in Everyday Life",
@@ -32658,7 +32632,7 @@
    "title_orig": "Meditatives Beten im Alltag",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Four weeks of simple exercises in stillness, body awareness and reflection on biblical texts, with weekly group meetings to share experiences.",
    "classified_by": "claude-task",
    "id": "a804c11119a40610c6d3b8876e8c0f3f270e41bd"
   },
@@ -32767,14 +32741,14 @@
    "id": "cad0d3bd2483d6913539e5c9877078858d283c00"
   },
   {
-   "title": "Schnippeldisko: mit Spaß gegen Lebensmittelverschwendung",
+   "title": "Schnippeldisko: Fun Against Food Waste",
    "start": "2027-01-15T18:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082303-schnippeldisko-mit-spass-gegen-lebensmittelverschwendung",
    "end": null,
    "venue": "Siemensstr. 27 10551",
    "area": "Mitte",
-   "category": "misc",
+   "category": "party",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -32783,14 +32757,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Schnippeldisko: mit Spaß gegen Lebensmittelverschwendung",
+   "kind": "party",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "b8167cd8334544d61f85de1decdcce5e74ef62ed"
+   "summary": "Peel and chop rejected vegetables into a big soup for the next day's \"Wir haben es satt!\" protest, with music, dancing and talk at ZK/U.",
+   "classified_by": "claude-task",
+   "id": "661ef69e2493f7f187f6fc64d2d4d2cb11c55b2d"
   },
   {
    "title": "Produce & Juice – Creative Workshop for Adults",
@@ -32866,7 +32840,7 @@
    "title_orig": "Meditatives Beten im Alltag",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Four weeks of simple exercises in stillness, body awareness and reflection on biblical texts, with weekly group meetings to share experiences.",
    "classified_by": "claude-task",
    "id": "a675bef335733efd82d758153b1f7d1aa897dd75"
   },
@@ -32923,7 +32897,7 @@
    "id": "038db730a8353ec67e64d938fae9c0e2fa6c2268"
   },
   {
-   "title": "Book launch: The Golden Oak and other stories about resilience",
+   "title": "Book Launch: The Golden Oak and Other Stories of Resilience",
    "start": "2027-01-30T17:00:00+00:00",
    "source": "rss:Galerie Wedding (kommunale Galerie)",
    "url": "https://galeriewedding.de/buchvorstellung-die-goldene-eiche-und-weitere-geschichten-ueber-resilienz/",
@@ -32944,19 +32918,19 @@
    "title_orig": "Buchvorstellung: Die goldene Eiche und weitere Geschichten über Resilienz",
    "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "4ef7143255d6586ecc9220d52b08f73764308a36"
+   "summary": "Book launch with music and a workshop by a network of women of different backgrounds, who each narrated, wrote and illustrated the stories.",
+   "classified_by": "claude-task",
+   "id": "41fe276d8b8ce5e526b929a835c36a29b08b9711"
   },
   {
-   "title": "Kick-off event for the new curator duo",
+   "title": "Opening Event of the New Curator Duo",
    "start": "2027-01-30T19:30:00+00:00",
    "source": "rss:Galerie Wedding (kommunale Galerie)",
    "url": "https://galeriewedding.de/intro/",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "exhibition",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -32968,11 +32942,11 @@
    "translated": true,
    "date_source": "page",
    "title_orig": "Auftaktveranstaltung des neuen Kuratorenduos",
-   "kind": "exhibition",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "998f0501abd6f7c86d108a5fbd20ff1527408991"
+   "summary": "Artist talks to meet the new curators Bonaventure Soh Bejeng Ndikung and Solvej Helweg Ovesen and their planned programme POW (Post-Otherness-Wedding).",
+   "classified_by": "claude-task",
+   "id": "4da138e0aa37c5f7a1b2870372077f76efc886a8"
   }
  ],
  "always_free": [
