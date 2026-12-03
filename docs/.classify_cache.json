@@ -15716,5 +15716,165 @@
 "summary": "Artist talks to meet the new curators Bonaventure Soh Bejeng Ndikung and Solvej Helweg Ovesen and their planned programme POW (Post-Otherness-Wedding).",
 "by": "claude-task",
 "ctx": true
+},
+"Marin Limic | Klavier": {
+"title": "Marin Limic – Piano",
+"kind": "music",
+"audience": "everyone",
+"summary": "Marin Limic plays his own piano pieces. The concert series is funded entirely by donations.",
+"by": "claude-task",
+"ctx": true
+},
+"Medieval Christmas Market at RAW 🎄🔥 Social Butterfly Club 🦋": {
+"title": "Medieval Christmas Market at RAW – Social Butterfly Club",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Host Elston leads an evening at the historic Christmas market on Berlin's RAW grounds, where medieval traditions meet the season.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchvorstellung und Diskussion: „Raubzug von rechts“": {
+"title": "Book Presentation and Discussion: \"Raubzug von rechts\"",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Journalist and historian Ruth Hoffmann shows how the far right reinterprets nation, freedom, family, democracy and resistance.",
+"by": "claude-task",
+"ctx": true
+},
+"WHAT LIFE HAS DONE TO US-OLHA SHARAFANENKO": {
+"title": "What Life Has Done to Us – Olha Sharafanenko",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Solo show at Project Space Premart: Berlin artist Olha Sharafanenko's satirical figurative paintings on urban life and relationships.",
+"by": "claude-task",
+"ctx": true
+},
+"Norwegischer Weihnachtsmarkt": {
+"title": "Norwegian Christmas Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Homemade Norwegian food in a parish hall, like reindeer ragout and fish soup, plus woollen jumpers, blankets, hats and homeware.",
+"by": "claude-task",
+"ctx": true
+},
+"Englischer Weihnachtsmarkt (British Christmas Fair)": {
+"title": "British Christmas Fair",
+"kind": "festival",
+"audience": "everyone",
+"summary": "St. George's Anglican Church fair with Dickens-era costumes, carols, children's theatre, mince pies and British gift ideas.",
+"by": "claude-task",
+"ctx": true
+},
+"Vortrag und Weihnachtsfeier des Denk mal an Berlin e.V.": {
+"title": "Talk and Christmas Party of Denk mal an Berlin e.V.",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Dr. Elisabeth Ziemer on the Jewish builders Moritz and Siegmund Stöckel in Friedenau, then Christmas coffee. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Die letzten Kinder der DDR | Beginn": {
+"title": "Die letzten Kinder der DDR – Songs and Stories",
+"kind": "music",
+"audience": "everyone",
+"summary": "Four Berlin singer-songwriters with GDR parents perform their own, folk and GDR songs and share stories; the audience can ask questions.",
+"by": "claude-task",
+"ctx": true
+},
+"Adventssonntags-Shopping": {
+"title": "Advent Sunday Shopping at supermarché",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Fashion shop supermarché opens on the Advent shopping Sundays for relaxed Christmas browsing and gift ideas.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Akte-NSU\" - Theateraufführung": {
+"title": "\"Akte NSU\" – Theatre Performance",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "A play that remembers the victims of the NSU murders and the consequences of overlooked racism. Ages 14 and up.",
+"by": "claude-task",
+"ctx": true
+},
+"1 Year of Greenwashing Store - Christmas shopping, fashion, drinks": {
+"title": "1 Year of Greenwashing Store – Christmas Shopping, Fashion, Drinks",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "The Greenwashing Store celebrates its first year with its designers, artists and customers; drop by for a drink and a chat.",
+"by": "claude-task",
+"ctx": true
+},
+"Gratis ins Museum, Umfrage ausfüllen und 15€ bekommen": {
+"title": "Free Museum Visit: Fill in a Survey and Get €15",
+"kind": "notice",
+"audience": "everyone",
+"summary": "A Hertie School research project seeks people to visit a Berlin art museum and answer short phone surveys, for €15 cash. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Aufstand in Albanien – Die Flamingos kommen": {
+"title": "Uprising in Albania – The Flamingos Are Coming",
+"kind": "talk",
+"audience": "everyone",
+"summary": "On the Flamingo protests in Tirana against a luxury resort planned by Ivanka Trump and Jared Kushner in the Vjosa-Narta nature reserve.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesung mit Pascale Hugues: So voller Leben - Über meine Mutter": {
+"title": "Reading with Pascale Hugues: So voller Leben – Über meine Mutter",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Journalist Pascale Hugues reads from her book about her mother, who died young, and a time when mental illness was kept taboo.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Voyage Gold, Guts Pie Earshot & Motörcat\" - Konzert im RegenbogenKino": {
+"title": "Voyage Gold, Guts Pie Earshot & Motörcat – Concert at RegenbogenKino",
+"kind": "music",
+"audience": "everyone",
+"summary": "Three bands: Voyage Gold (new glam wave), Guts Pie Earshot (instrumental trance punk) and Motörcat (discourse metal noise).",
+"by": "claude-task",
+"ctx": true
+},
+"Workshop für Frauen: Gemeinsam feiern - Kreativ und Kulinarisch": {
+"title": "Women's Workshop: Celebrating Together – Creative and Culinary",
+"kind": "workshop",
+"audience": "women",
+"summary": "Learn to use a sewing machine and repair, restyle or paint clothes. For women of all cultures; children welcome, no registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Workshop Improtheater mit Christine Rollar": {
+"title": "Improv Theatre Workshop with Christine Rollar",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Two hours of improv basics – voice, body and presence – with actor Christine Rollar at Hansabibliothek, ages 16–99. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Mittelalterliche Musik im Advent": {
+"title": "Medieval Music for Advent",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Winterfest im Pangea Haus": {
+"title": "Winter Party at Pangea Haus",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Year-end gathering with mulled wine, carol singing with local choirs, a gingerbread workshop and crafts; everyone welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Puzzle-Tausch und gemeinsames Puzzeln": {
+"title": "Puzzle Swap and Puzzling Together",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
 }
 }
