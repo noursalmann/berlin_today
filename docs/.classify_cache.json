@@ -15857,9 +15857,9 @@
 "title": "Medieval Music for Advent",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Ensemble CELESTIEL sings Christmas songs from various eras and regions, from Gregorian chant to pieces from the 1582 Piae Cantiones. Donations welcome.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Winterfest im Pangea Haus": {
 "title": "Winter Party at Pangea Haus",
@@ -15870,11 +15870,11 @@
 "ctx": true
 },
 "Puzzle-Tausch und gemeinsames Puzzeln": {
-"title": "Puzzle Swap and Puzzling Together",
-"kind": "meetup",
+"title": "Puzzle Swap and Group Puzzling",
+"kind": "market",
 "audience": "everyone",
-"summary": "",
+"summary": "Bring complete jigsaw puzzles, children's ones too, to swap at the Pablo Neruda central library, then puzzle together. No registration needed.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 }
 }
