@@ -28,11 +28,46 @@
 "date": "2026-12-05"
 },
 {
+"key": "Flea Market at Circus Potoo",
+"venue": "",
+"site_category": null,
+"about": "The venue is what makes the small flea market at Circus Potoo so charming. It's located in Berlin's underground.",
+"date": "2026-12-06"
+},
+{
+"key": "Film im K(P)",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: La Maman et la putain.",
+"date": "2026-12-06"
+},
+{
 "key": "Blue Monday's Blues,Rock,Soul Jamsession Jeden Montag im Sandmann",
 "venue": "",
 "site_category": "Musik",
 "about": "Eintritt frei / Free Entry live jam every monday musicians welcome",
 "date": "2026-12-07"
+},
+{
+"key": "Film im K(P) 'Spur der Steine' DDR 1966",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: Spur der Steine.",
+"date": "2026-12-07"
+},
+{
+"key": "Film im K(P) ' Sorcerers of innocence' Pl 1960",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: Sorcerers of innocence.",
+"date": "2026-12-07"
+},
+{
+"key": "Film im K(P) ' Welcome back Mr. MacDonald'",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: Welcome back Mr.McDonald.",
+"date": "2026-12-10"
 },
 {
 "key": "Soli-Party von und für ‚Nein zur Bezahlkarte‘ x YAAM 💥 🔥 Feiert mit uns in den 13.12 🔥",
@@ -56,6 +91,20 @@
 "date": "2026-12-13"
 },
 {
+"key": "Film im K(P) 'Shadow of forgotten ancestors'",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: Shadows of forgotten ancestors.",
+"date": "2026-12-14"
+},
+{
+"key": "Film im K(P) ' The Holy Montain'",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: The Holy Montain.",
+"date": "2026-12-17"
+},
+{
 "key": "Stars uncrossed: Interkulturelles Adventsfest",
 "venue": "Feurigstraße 68 10827",
 "site_category": "International",
@@ -75,6 +124,20 @@
 "site_category": "Kinder & Jugendliche",
 "about": "Wie schmückten die Menschen vor rund 180 Jahren ihre Häuser zur Weihnachtszeit? Gemeinsam werfen wir einen Blick auf historische Weihnachtstraditionen und werden selbst kreativ. In gemütlicher Atmosphäre basteln wir im Ausstellungscontainer des forum 1848 traditionellen Weihnachtsschmuck aus Stroh und anderen Materialien. Bei Punsch und frisch gebackenen Waffeln sind Kinder und Erwachsene herzlich eingeladen, gemeinsam zu gestalten und sich auf Weihnachten einzustimmen. Die Veranstaltung findet im Rahmen des Lebendigen Adventsaklender Friedrichshain statt.Der Eintritt ist frei. Melden Sie sich gerne an oder schauen spontan vorbei.",
 "date": "2026-12-21"
+},
+{
+"key": "Film im K(P) ' The Holdovers'",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: The Holdovers.",
+"date": "2026-12-21"
+},
+{
+"key": "Film im K(P) ' Stadt ohne Juden'",
+"venue": "",
+"site_category": null,
+"about": "Film screening listed on knoise.org, the calendar of a venue called K. Film: Land ohne Juden.",
+"date": "2026-12-28"
 },
 {
 "key": "Strickkino in der Bibliothek Schöneberg",
