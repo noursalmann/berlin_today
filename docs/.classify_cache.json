@@ -15876,5 +15876,213 @@
 "summary": "Bring complete jigsaw puzzles, children's ones too, to swap at the Pablo Neruda central library, then puzzle together. No registration needed.",
 "by": "claude-task",
 "ctx": true
+},
+"Das Nachbarschaftsheim Neukölln auf dem Rixdorfer Weihnachtsmarkt": {
+"title": "Nachbarschaftsheim Neukölln at the Rixdorf Christmas Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "The Nachbarschaftsheim Neukölln has a stand in front of Villa Rixdorf at the Rixdorf Christmas market.",
+"by": "claude-task",
+"ctx": true
+},
+"05.12. 17:30 Uhr – LA HAINE-Soliscreening - LEIDER AUSVERKAUFT! (OmU)": {
+"title": "La Haine Solidarity Screening, Original with Subtitles – Sold Out",
+"kind": "film",
+"audience": "everyone",
+"summary": "Solidarity screening of La Haine organised by Tara Setare and Raquel Dukpa. Sold out, but the cinema bar has waffles, drinks and takes donations.",
+"by": "claude-task",
+"ctx": true
+},
+"Winter am THF: Wintermarkt am Flughafen 2. & 3. Adventswochenende": {
+"title": "Winter am THF: Winter Market at the Airport",
+"kind": "market",
+"audience": "everyone",
+"summary": "Winter market in the Alte Feuerwache at THF Tower on the 2nd and 3rd Advent weekends, with delicacies, handmade gifts, art and a programme.",
+"by": "claude-task",
+"ctx": true
+},
+"What Life has done to us- Olha Sharafanenko": {
+"title": "What Life Has Done to Us – Olha Sharafanenko",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Solo show at Project Space Premart by Berlin artist Olha Sharafanenko: satirical figurative paintings on urban life, relationships and social rituals.",
+"by": "claude-task",
+"ctx": true
+},
+"Flea Market at Circus Potoo": {
+"title": "Flea Market at Circus Potoo",
+"kind": "market",
+"audience": "everyone",
+"summary": "A small flea market at Circus Potoo, a venue located in Berlin's underground.",
+"by": "claude-task",
+"ctx": true
+},
+"Kunsthandwerklicher Advent in der Leonhardtstraße – zum Nikolaus unter alten Linden": {
+"title": "Handicraft Advent in Leonhardtstraße – St Nicholas Under Lime Trees",
+"kind": "market",
+"audience": "everyone",
+"summary": "Makers from Berlin and Brandenburg sell ceramics, jewellery and food on Leonhardtstraße in Charlottenburg, with mulled wine and jazz; local shops open too.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P)": {
+"title": "Film at K(P): La Maman et la putain",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film La Maman et la putain at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Blue Monday's Blues,Rock,Soul Jamsession Jeden Montag im Sandmann": {
+"title": "Blue Monday's Blues, Rock & Soul Jam Session at Sandmann",
+"kind": "music",
+"audience": "everyone",
+"summary": "Weekly live blues, rock and soul jam every Monday at Sandmann; musicians are welcome to join. Free entry.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) 'Spur der Steine' DDR 1966": {
+"title": "Film at K(P): Spur der Steine (GDR, 1966)",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the GDR film Spur der Steine (1966) at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) ' Sorcerers of innocence' Pl 1960": {
+"title": "Film at K(P): Sorcerers of Innocence (Poland, 1960)",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the Polish film Sorcerers of innocence (1960) at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) ' Welcome back Mr. MacDonald'": {
+"title": "Film at K(P): Welcome Back Mr. MacDonald",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film Welcome back Mr. MacDonald at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Variations on Tenderness\" - Dance Performance at SomoS Arts": {
+"title": "Variations on Tenderness – Dance Performance at SomoS Arts",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Performance by Pol Pi, Nitsan Margaliot and Antoine Mermet mixing movement, writing, spoken word and song to explore tenderness socially and politically.",
+"by": "claude-task",
+"ctx": true
+},
+"Soli-Party von und für ‚Nein zur Bezahlkarte‘ x YAAM 💥 🔥 Feiert mit uns in den 13.12 🔥": {
+"title": "Solidarity Party for 'Nein zur Bezahlkarte' at YAAM",
+"kind": "party",
+"audience": "everyone",
+"summary": "Fundraiser with bingo, live rap, hip hop and songwriting, then DJs playing Afrobeats, dancehall and more. Also food stalls, soli tattoos and an info stand.",
+"by": "claude-task",
+"ctx": true
+},
+"XMAS Market in der Unikat Manufaktur: Keramik, Typografie, Workshops": {
+"title": "Christmas Market at Unikat Manufaktur: Ceramics, Typography, Workshops",
+"kind": "market",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Zwischen Revolution und Demokratie – Der Friedhof der Märzgefallenen 1918": {
+"title": "Between Revolution and Democracy – Friedhof der Märzgefallenen 1918",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Themed tour with Paul Schmitz on the cemetery's history and the burials of the 1918 revolution dead, followed by coffee and conversation with forum 1848.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) 'Shadow of forgotten ancestors'": {
+"title": "Film at K(P): Shadows of Forgotten Ancestors",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film Shadows of forgotten ancestors at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) ' The Holy Montain'": {
+"title": "Film at K(P): The Holy Mountain",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film The Holy Mountain at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Stars uncrossed: Interkulturelles Adventsfest": {
+"title": "Stars Uncrossed: Intercultural Advent Celebration",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Advent celebration by KONTAKTE-KOHTAKTbI e. V. with the English-language Kontakte-Theater, directed by Timothy Nutter, plus music. Singing along welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Schillerchor": {
+"title": "Schillerchor – A Cappella Choir",
+"kind": "music",
+"audience": "everyone",
+"summary": "A cappella choral music in the Rundkirche Tempelhof. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Familienaufstellung in Prenzlauer Berg – Teilnahme als Stellvertreter:in kostenlos": {
+"title": "Family Constellation in Prenzlauer Berg – Free as a Representative",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Systemic family constellation day at Natalia Spurman's practice; taking part as a representative is free, no personal topic needed. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachten wie vor 180 Jahren – Historischen Weihnachtsschmuck selbst gestalten": {
+"title": "Christmas Like 180 Years Ago – Make Historical Christmas Decorations",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Learn about historic Christmas traditions and craft straw decorations in the forum 1848 exhibition container, with punch and waffles, for kids and adults.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) ' The Holdovers'": {
+"title": "Film at K(P): The Holdovers",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film The Holdovers at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Film im K(P) ' Stadt ohne Juden'": {
+"title": "Film at K(P): Stadt ohne Juden",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening of the film Stadt ohne Juden at the venue K.",
+"by": "claude-task",
+"ctx": true
+},
+"Strickkino in der Bibliothek Schöneberg": {
+"title": "Knitting Cinema at Bibliothek Schöneberg",
+"kind": "film",
+"audience": "everyone",
+"summary": "A film about Icelandic knitting men, shown in the library's makerspace while you knit, stitch or crochet. No registration; snacks for a donation.",
+"by": "claude-task",
+"ctx": true
+},
+"Alles in Bewegung - Bilder von Marina Ernecke (Mo - Sa)": {
+"title": "Alles in Bewegung – Paintings by Marina Ernecke",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Exhibition of paintings by Marina Ernecke, open Monday to Saturday; the artist is present on some Saturdays. Free entry.",
+"by": "claude-task",
+"ctx": true
+},
+"Datengarten 22": {
+"title": "Datengarten 22",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Event by the Berlin chapter of the Chaos Computer Club (CCC).",
+"by": "claude-task",
+"ctx": true
 }
 }
