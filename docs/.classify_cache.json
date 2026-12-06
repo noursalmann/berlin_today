@@ -16084,5 +16084,77 @@
 "summary": "Event by the Berlin chapter of the Chaos Computer Club (CCC).",
 "by": "claude-task",
 "ctx": true
+},
+"Weihnachtsmarkt in Wedding (Adventssonntage + Sa. vor Weihnachten): Kunst, Handwerk, Streetfood & Musik, Lagerfeuer, Stockbrot": {
+"title": "Wedding Christmas Market: Art, Crafts, Street Food, Music & Campfire",
+"kind": "market",
+"audience": "everyone",
+"summary": "Outdoor market at Leopoldplatz with handmade art, design and street food, plus a campfire and side programme on the Advent Sundays.",
+"by": "claude-task",
+"ctx": true
+},
+"Merry Markthalle": {
+"title": "Merry Markthalle",
+"kind": "market",
+"audience": "everyone",
+"summary": "Indoor Christmas market with partly handmade goods and festive food, plus Christmas baking for kids, talks and workshops.",
+"by": "claude-task",
+"ctx": true
+},
+"Offenes Atelier - Markus Hauser-Malerei und Kunsthandwerk,": {
+"title": "Open Studio: Markus Hauser – Painting and Crafts",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Markus Hauser's studio shows his canvases and painted plywood toys; guest artist Sabine Maria Stern shows felt works and watercolours.",
+"by": "claude-task",
+"ctx": true
+},
+"Abwärts! Präsentiert: #4 Texte, Filme, Sensationen": {
+"title": "Abwärts! Presents: #4 Texts, Films, Sensations",
+"kind": "film",
+"audience": "everyone",
+"summary": "Fourth film evening by the magazine Abwärts!: short films incl. a world premiere, readings, and bass soundscapes by Der blutige Felsenstern.",
+"by": "claude-task",
+"ctx": true
+},
+"Multivisions-Show in der Bibliothek Lichtenrade:Georgien, Armenien, Aserbaidschan": {
+"title": "Multivision Show: Georgia, Armenia, Azerbaijan",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Premiere of Roland Marske's multivision show about the Caucasus mountains and the countries Georgia, Armenia and Azerbaijan.",
+"by": "claude-task",
+"ctx": true
+},
+"Wintermarkt in den B.L.O. Ateliers: Stöbern, staunen, mitmachen": {
+"title": "Winter Market at B.L.O. Ateliers: Browse, Marvel, Join In",
+"kind": "market",
+"audience": "everyone",
+"summary": "About 20 stalls of local Lichtenberg art, design and crafts, open studios, food and drinks, a small cultural programme and hands-on activities.",
+"by": "claude-task",
+"ctx": true
+},
+"Zum Jahresende: Frauenrechte - wo stehen wir?": {
+"title": "At Year's End: Women's Rights – Where Do We Stand?",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Discussion on women's rights, including violence against women and the self-determination law, around a newly published anthology.",
+"by": "claude-task",
+"ctx": true
+},
+"ciné-club pour enfants": {
+"title": "Children's Film Club in French",
+"kind": "film",
+"audience": "kids",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Lesung: Hanno Hochmuth „Berlin. Das Rom der Zeitgeschichte“": {
+"title": "Reading: Hanno Hochmuth – \"Berlin. Das Rom der Zeitgeschichte\"",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
 }
 }
