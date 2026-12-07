@@ -16150,11 +16150,139 @@
 "ctx": true
 },
 "Lesung: Hanno Hochmuth „Berlin. Das Rom der Zeitgeschichte“": {
-"title": "Reading: Hanno Hochmuth – \"Berlin. Das Rom der Zeitgeschichte\"",
+"title": "Reading: Hanno Hochmuth – Berlin. Das Rom der Zeitgeschichte",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Hanno Hochmuth talks with Jana Fröbel of Ch. Links Verlag about his book on Berlin's 20th-century history. Registration requested.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
+},
+"New in Berlin Meetup – Social Butterfly Club 🦋": {
+"title": "New in Berlin Meetup – Social Butterfly Club",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "A relaxed Monday evening meetup for people new to Berlin or anyone who wants to meet open-minded people.",
+"by": "claude-task",
+"ctx": true
+},
+"Business Netzwerken Berlin in Moabit am 8.12. um 9:45 Uhr (1h später als sonst!)": {
+"title": "Business Networking Berlin in Moabit",
+"kind": "meetup",
+"audience": "group",
+"summary": "A business networking meetup held entirely in German; some professions, such as MLM and insurance brokers, are excluded.",
+"by": "claude-task",
+"ctx": true
+},
+"Originalausgabe #10 – Die Lesereihe der Autorenschule Schreibhain: Winterausgabe": {
+"title": "Originalausgabe #10 – Readings by Autorenschule Schreibhain",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Current and former students, a former fellow and a tutor of the Berlin writing school Schreibhain read from their work at the Brotfabrik gallery.",
+"by": "claude-task",
+"ctx": true
+},
+"Lea Streisand trifft Andreas Dresen": {
+"title": "Lea Streisand Meets Andreas Dresen",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Author and Radioeins columnist Lea Streisand talks with film director Andreas Dresen in her regular guest conversation series at the Brotfabrik.",
+"by": "claude-task",
+"ctx": true
+},
+"Beas offener Theaterworkshop für Kinder von 6 bis 12 Jahren": {
+"title": "Bea's Open Theatre Workshop for Children Aged 6 to 12",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Theatre games, role play and movement for children, ending with a short presentation of the scenes they practised.",
+"by": "claude-task",
+"ctx": true
+},
+"Szenario": {
+"title": "Szenario",
+"kind": "film",
+"audience": "everyone",
+"summary": "Marie Wilke's 2026 documentary (90 min) about the Altmark military training ground, where German soldiers practise urban warfare.",
+"by": "claude-task",
+"ctx": true
+},
+"Theater ohne Probe: Durch die Wand": {
+"title": "Theatre Without Rehearsal: Durch die Wand",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Improvised theatre: the audience shares topics on their minds and the performers turn them into a play, in the spirit of Brecht's epic theatre.",
+"by": "claude-task",
+"ctx": true
+},
+"Adventskonzert der Joseph-Schmidt-Musikschule": {
+"title": "Advent Concert of the Joseph-Schmidt-Musikschule",
+"kind": "music",
+"audience": "everyone",
+"summary": "Soloists, ensembles and children's and youth choirs of the music school perform Advent and Christmas music in the Verklärungskirche Adlershof.",
+"by": "claude-task",
+"ctx": true
+},
+"Meet new People in Berlin! - Year Ending Special with Free Drink": {
+"title": "Meet New People in Berlin! – Year-End Special with Free Drink",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "A social meetup for newcomers and long-time Berliners who want to expand their social circle.",
+"by": "claude-task",
+"ctx": true
+},
+"Sip Happens! Saturday Social @ Tabula Rasa 🔥": {
+"title": "Sip Happens! Saturday Social at Tabula Rasa",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "A Saturday evening social at the bar Tabula Rasa for residents and travellers to meet new people and make friends; several organisers attend.",
+"by": "claude-task",
+"ctx": true
+},
+"Adventssingen an der Hufeisentreppe in Britz": {
+"title": "Advent Singing at the Hufeisentreppe in Britz",
+"kind": "music",
+"audience": "everyone",
+"summary": "Advent singing outdoors in Britz. Bring a lantern and your own cup for mulled wine or punch.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesereihe „Auf den Spuren vergessener Schriftstellerinnen“": {
+"title": "Reading Series: On the Trail of Forgotten Women Writers",
+"kind": "talk",
+"audience": "everyone",
+"summary": "This evening is about Alma M. Karlin, who set off alone in 1919 on an eight-year journey across five continents and became a travel writer.",
+"by": "claude-task",
+"ctx": true
+},
+"Textilarchiv Friedrichshain - Geschichten rund um Stoff und Kleidung": {
+"title": "Textilarchiv Friedrichshain – Stories About Fabric and Clothing",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Artists Maria Verdeja and Ksenia Porechina present their research into Friedrichshain's textile history and the zine that came out of it.",
+"by": "claude-task",
+"ctx": true
+},
+"Square Dance ausprobieren | Open House": {
+"title": "Try Square Dance | Open House",
+"kind": "sport",
+"audience": "everyone",
+"summary": "A free open house to try square dance, an American folk dance where four couples follow a caller. No experience or partner needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Square Dance kennenlernen? Du möchtest tanzen und dich mit Freude zu unterschiedlichen Musikstilen bewegen?": {
+"title": "Get to Know Square Dance",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Taster evening at Square Dance Club CRAZY EIGHTS e.V. to try square dance, where four couples follow a caller; singles and couples welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Wild Wednesday w. \"Undead Abuelas\" (Rock/Bln)": {
+"title": "Wild Wednesday with Undead Abuelas",
+"kind": "music",
+"audience": "everyone",
+"summary": "Rock gig by the Berlin band Undead Abuelas. Ages 18 and over.",
+"by": "claude-task",
+"ctx": true
 }
 }
