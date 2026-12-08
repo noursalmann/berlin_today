@@ -125,7 +125,7 @@ def _meetup(html: str, url: str):
     if isinstance(fee, dict) and fee.get("amount"):
         try:
             v = float(fee["amount"])
-            return {"is_free": v <= 0, "price": f"€{v:g}" if v > 0 else None,
+            return {"is_free": v <= 0, "price": (f"€{v:g}" if v == int(v) else f"€{v:.2f}") if v > 0 else None,
                     "price_value": v if v > 0 else None}
         except Exception:
             return {"is_free": False, "price": None, "price_value": None}

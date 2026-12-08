@@ -21,6 +21,8 @@ from pathlib import Path
 import json
 import re
 
+from .base import berlin_district
+
 ROOT = Path(__file__).parent.parent
 DIRECTORY = ROOT / "directory.json"
 
@@ -133,11 +135,11 @@ def build_always_free(directory: list[dict]) -> list[dict]:
             "id": e["id"],
             "name": e["name"],
             "url": e["url"],
-            "category": group_category(e.get("group", "")),
-            "area": e.get("area"),
+            "kind": e.get("place_kind") or "museum",
+            "area": e.get("area") or berlin_district(e.get("address") or "", ""),
             "address": e.get("address"),
             "opening_hours": e.get("opening_hours"),   # OSM syntax; None until sourced
-            "note": e.get("note") or "",
+            "note": e.get("free_note") or "",
         })
     out.sort(key=lambda x: x["name"].lower())
     return out
@@ -161,16 +163,14 @@ def build_manual_check(directory: list[dict]) -> list[dict]:
         index = is_index(e.get("group", ""))
         if feed and status not in _BLOCKED and not index:
             continue                       # auto-ingested and healthy -> not manual
+        if status in ("parked", "broken", "dead"):
+            continue                       # site doesn't work: no use to her
         if index:
-            reason = "listings/aggregator — browse directly"
-        elif status == "parked":
-            reason = "parked / dead domain"
-        elif status == "broken":
-            reason = "reachable but broken"
+            reason = "event listings"
         elif status == "blocked":
-            reason = "bot-walled (no automated access)"
+            reason = "site blocks automatic reading"
         else:
-            reason = "no feed"
+            reason = "no calendar feed"
         out.append({
             "id": e["id"],
             "name": e["name"],

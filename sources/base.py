@@ -126,7 +126,8 @@ def detect_price(*hints: str):
     if not vals:
         return None, None
     lo, hi = min(vals), max(vals)
-    disp = f"€{lo:g}" if lo == hi else f"€{lo:g}–{hi:g}"
+    fmt = lambda v: f"{v:g}" if v == int(v) else f"{v:.2f}"      # €4.70, not €4.7
+    disp = f"€{fmt(lo)}" if lo == hi else f"€{fmt(lo)}–{fmt(hi)}"
     return disp, lo
 
 

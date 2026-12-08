@@ -368,6 +368,16 @@ def main() -> int:
                for label in _expected_sources(cfg, ics_list, rss_list)}
 
     always_free = directory_feed.build_always_free(directory)
+    # + the curated list of free places (museums, galleries, parks, churches…)
+    # built by tools/build_free_places.py from OpenStreetMap and checked by hand.
+    fp = ROOT / "free_places.json"
+    if fp.exists():
+        have = {p["name"].lower() for p in always_free}
+        for p in json.loads(fp.read_text("utf-8")):
+            if p["name"].lower() not in have:
+                have.add(p["name"].lower())
+                always_free.append(p)
+        always_free.sort(key=lambda x: x["name"].lower())
     manual_check = directory_feed.build_manual_check(directory)
     # A site that now yields events is no longer a "manual check" — drop it from
     # that list so it shrinks as extraction coverage grows.

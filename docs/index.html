@@ -3,159 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Berlin · free &amp; almost-free</title>
+<title>Berlin, free &amp; almost free</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  /* One typeface, one accent. Colour is reserved for a single job: the small
-     dot that says which kind of event a card is. Everything else is paper,
-     ink and one hairline, so the page reads instead of shouting. */
+  /* Berlin street colours: the BVG yellow band up top, and every kind of
+     event wears a U-Bahn-style line badge. Everything else is white paper and
+     black type, so the badges and "Free" are what the eye finds first. */
   :root{
-    --bg:#FAF8F5; --surface:#FFFFFF; --ink:#2B2B2E; --head:#1A1A1D;
-    --muted:#73707A; --line:#E7E3DC; --accent:#5A5FA8; --accent-soft:#ECEDF7;
-    --shadow:0 1px 2px rgba(30,25,40,.05);
-    --font:'Nunito',system-ui,-apple-system,sans-serif;
-    --controls-h:0px;
+    --yellow:#F0D722; --paper:#F2F3F5; --card:#FFFFFF; --black:#000000;
+    --ink:#232323; --grey:#5E5E63; --line:#DFE0E3; --line2:#C9CACF;
+    --free:#0B6B3A; --free-bg:#DDF4E6; --warn:#8A5A00; --warn-bg:#FFF1CC;
+    --head:'Bricolage Grotesque','Figtree',system-ui,sans-serif;
+    --body:'Figtree',system-ui,-apple-system,sans-serif;
   }
-  /* kind colours are set inline per dot (see KINDS in the script) */
-
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
        font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
   a{color:inherit}
-  a:hover{color:var(--accent)}
+  a:hover{text-decoration-thickness:2px}
+  :focus-visible{outline:3px solid #224F86;outline-offset:2px;border-radius:6px}
 
-  .mast{padding:26px clamp(16px,3vw,32px) 14px;max-width:1500px;margin:0 auto}
-  .mast h1{margin:0;font-size:21px;font-weight:800;letter-spacing:-.01em;color:var(--head)}
-  .mast .sub{margin-top:3px;font-size:13px;color:var(--muted);font-weight:600}
+  .mast{background:var(--yellow);padding:22px clamp(16px,3vw,32px) 18px}
+  .mast .in{max-width:1500px;margin:0 auto;display:flex;align-items:flex-end;gap:10px 24px;flex-wrap:wrap}
+  .mast h1{margin:0;font-family:var(--head);font-weight:800;font-size:clamp(28px,4.4vw,44px);
+           line-height:1;letter-spacing:-.02em;color:var(--black)}
+  .mast .sub{font-size:14px;font-weight:600;color:var(--black);padding-bottom:3px}
+  .mast .sub b{font-weight:800}
 
-  /* ---- controls: tabs decide WHEN, chips decide WHAT. Nothing else. ---- */
-  .controls{position:sticky;top:0;z-index:5;background:var(--bg);
-            border-bottom:1px solid var(--line);padding:0 clamp(16px,3vw,32px) 12px}
+  /* tabs decide WHEN, chips decide WHAT */
+  .controls{position:sticky;top:0;z-index:5;background:var(--card);
+            border-bottom:1px solid var(--line);padding:10px clamp(16px,3vw,32px) 12px}
   .cwrap{max-width:1500px;margin:0 auto}
-  .tabs{display:flex;gap:4px;flex-wrap:wrap;padding-top:4px;align-items:center}
-  .tab{border:0;background:none;font:inherit;font-weight:700;font-size:14px;
-       color:var(--muted);padding:9px 14px;border-radius:9px;cursor:pointer;
-       display:flex;align-items:center;gap:7px}
-  .tab:hover{background:var(--accent-soft);color:var(--head)}
-  .tab[aria-selected="true"]{background:var(--head);color:#fff}
-  .tab .n{font-size:12px;font-weight:700;opacity:.65}
-  .tab[aria-selected="true"] .n{opacity:.8}
+  .tabs{display:flex;gap:8px 12px;flex-wrap:wrap;align-items:center}
+  .tablist{display:flex;gap:4px;align-items:center}
+  .tab{border:2px solid transparent;background:none;font:inherit;font-weight:700;font-size:15px;
+       color:var(--black);padding:7px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;
+       display:flex;align-items:center;gap:7px;flex:none}
+  .tab:hover{border-color:var(--black)}
+  .tab[aria-selected="true"]{background:var(--black);color:var(--yellow)}
+  .tab .n{font-size:12.5px;font-weight:700;color:var(--grey)}
+  .tab[aria-selected="true"] .n{color:#fff}
+  .tabs .search{margin-left:auto;flex:0 1 300px}
+  .search{flex:1;min-width:170px;font:inherit;font-weight:500;font-size:15px;
+          border:2px solid var(--line2);background:var(--card);border-radius:999px;
+          padding:7px 16px;color:var(--ink)}
+  .search::placeholder{color:var(--grey)}
+  .search:focus{outline:none;border-color:var(--black)}
 
   .row2{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
-  .chips{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
-  .chip{border:1px solid var(--line);background:var(--surface);font:inherit;
-        font-weight:600;font-size:12.5px;color:var(--muted);border-radius:999px;
-        padding:4px 10px 4px 8px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
-  .chip:hover{border-color:var(--accent);color:var(--head)}
-  .chip[aria-pressed="true"]{border-color:var(--head);background:var(--head);color:#fff}
-  .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--c,#999);flex:none}
-  .tabs .search{margin-left:auto;flex:0 1 300px}
-  .search{flex:1;min-width:170px;font:inherit;font-weight:600;font-size:14px;
-          border:1px solid var(--line);background:var(--surface);border-radius:9px;
-          padding:8px 13px;color:var(--ink)}
-  .search::placeholder{color:var(--muted);font-weight:500}
-  .search:focus{outline:none;border-color:var(--accent)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .chip{border:1.5px solid var(--line2);background:var(--card);font:inherit;
+        font-weight:600;font-size:13.5px;color:var(--ink);border-radius:9px;
+        padding:4px 11px 4px 5px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+  .chip:hover{border-color:var(--black)}
+  .chip .sq{width:16px;height:16px;border-radius:4px;background:var(--c,#777);flex:none}
+  .chip[aria-pressed="true"]{background:var(--c,#000);border-color:var(--c,#000);color:#fff}
+  .chip[aria-pressed="true"] .sq{background:#fff}
 
   /* ---- feed ---- */
-  main{padding:4px clamp(16px,3vw,32px) 56px;max-width:1500px;margin:0 auto}
-  .lead{font-size:13.5px;color:var(--muted);font-weight:600;margin:16px 2px 2px}
-  .daybar{display:flex;align-items:baseline;gap:10px;margin:22px 2px 10px;
-          padding-bottom:7px;border-bottom:1px solid var(--line)}
-  .daybar .d1{font-size:16px;font-weight:800;color:var(--head)}
-  .daybar .d2{font-size:13px;color:var(--muted);font-weight:600}
-  .daybar .n{margin-left:auto;font-size:12px;color:var(--muted);font-weight:700}
+  main{padding:6px clamp(16px,3vw,32px) 64px;max-width:1500px;margin:0 auto}
+  .daybar{display:flex;align-items:baseline;gap:10px;margin:28px 2px 12px}
+  .daybar .d1{font-family:var(--head);font-size:24px;font-weight:800;color:var(--black);letter-spacing:-.01em}
+  .daybar .d2{font-size:15px;color:var(--grey);font-weight:600}
+  .daybar .n{margin-left:auto;font-size:13px;color:var(--grey);font-weight:700}
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:10px}
-  .ev{background:var(--surface);border:1px solid var(--line);border-radius:11px;
-      box-shadow:var(--shadow);padding:12px 14px 11px;display:flex;flex-direction:column;
-      gap:8px;height:100%}
-  .ev:hover{border-color:#D6D1C8}
-  .ev .title{font-size:15px;font-weight:700;color:var(--head);line-height:1.32}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+  .ev{background:var(--card);border:1.5px solid var(--line);border-radius:14px;
+      padding:14px 16px 12px;display:flex;flex-direction:column;gap:9px;height:100%}
+  .ev:hover{border-color:var(--line2)}
+  .ev .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .ev .title{font-family:var(--head);font-size:18px;font-weight:600;color:var(--black);line-height:1.22;letter-spacing:-.005em}
   .ev .title a{text-decoration:none}
-  /* one plain line on what actually happens — the answer to "what is this?" */
-  .ev .summary{font-size:13px;color:var(--muted);font-weight:600;line-height:1.4;margin-top:-3px}
-  .rows dd.who{color:#9A5B12;font-weight:700}
-  .ev .summary.nodesc{font-style:italic;font-weight:500;opacity:.75}
-  /* every value carries its label, so no string is a mystery */
-  .rows{display:grid;grid-template-columns:46px 1fr;gap:3px 10px;align-items:baseline;margin:0}
-  .rows dt{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-           color:var(--muted);opacity:.75}
-  .rows dd{margin:0;font-size:13px;color:var(--ink);font-weight:600;line-height:1.4}
-  .rows dd.soft{color:var(--muted);font-weight:500}
-  .rows dd.free{color:#2E7A52;font-weight:700}
-  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;
-       background:var(--c,#999);margin-right:6px;vertical-align:baseline}
+  .ev .title a:hover{text-decoration:underline}
+  .ev .summary{font-size:14px;color:var(--ink);line-height:1.45}
+  .ev .summary.nodesc{color:var(--grey);font-style:italic}
+  .rows{display:grid;grid-template-columns:52px 1fr;gap:4px 10px;align-items:baseline;margin:0}
+  .rows dt{font-size:13px;font-weight:600;color:var(--grey)}
+  .rows dd{margin:0;font-size:14px;color:var(--ink);font-weight:600;line-height:1.4}
+  .rows dd.who{color:var(--warn)}
+  .pill{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px}
+  .pill.free{background:var(--free-bg);color:var(--free)}
+  /* the U-Bahn line badge: one colour per kind of event */
+  .line{display:inline-flex;align-items:center;font-size:12px;font-weight:700;color:#fff;
+        background:var(--c,#555);border-radius:5px;padding:2px 7px;white-space:nowrap;flex:none;line-height:1.35}
   .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;
-        margin-top:auto;padding-top:7px;border-top:1px solid var(--line)}
-  .src{font-size:11px;color:var(--muted);font-weight:600;white-space:nowrap;
+        margin-top:auto;padding-top:9px;border-top:1px solid var(--line)}
+  .src{font-size:12.5px;color:var(--grey);font-weight:500;white-space:nowrap;
        overflow:hidden;text-overflow:ellipsis}
-  .cal{border:1px solid var(--line);background:none;font:inherit;font-size:11px;
-       font-weight:700;color:var(--muted);border-radius:7px;padding:3px 9px;cursor:pointer;flex:none}
-  .cal:hover{border-color:var(--accent);color:var(--accent)}
+  .cal{border:1.5px solid var(--line2);background:none;font:inherit;font-size:12.5px;
+       font-weight:700;color:var(--black);border-radius:999px;padding:3px 11px;cursor:pointer;flex:none}
+  .cal:hover{border-color:var(--black)}
 
-  .more{margin:10px 0 2px;border:1px dashed var(--line);background:none;font:inherit;
-        font-weight:700;font-size:13px;color:var(--muted);border-radius:9px;
+  .more{margin:12px 0 2px;border:1.5px solid var(--line2);background:var(--card);font:inherit;
+        font-weight:700;font-size:14px;color:var(--black);border-radius:999px;
         padding:9px 14px;cursor:pointer;width:100%}
-  .more:hover{border-color:var(--accent);color:var(--accent)}
+  .more:hover{border-color:var(--black)}
 
-  .badge{font-size:11px;font-weight:700;border-radius:999px;padding:2px 9px;
-         background:#F0EEE9;color:var(--muted)}
-  .badge.open{background:#E3F2E9;color:#2E7A52}
-  .badge.closed{background:#F3E7E7;color:#9A5151}
-  .place{background:var(--surface);border:1px solid var(--line);border-radius:11px;
-         padding:11px 14px;display:flex;flex-direction:column;gap:5px}
-  .place .pr{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-  .place .nm{font-size:15px;font-weight:700;color:var(--head);text-decoration:none}
-  .place .sub{font-size:12.5px;color:var(--muted);font-weight:500}
+  /* always free */
+  .badge{font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;white-space:nowrap}
+  .badge.open{background:var(--free-bg);color:var(--free)}
+  .badge.closed{background:#EEE;color:var(--grey)}
+  .place{background:var(--card);border:1.5px solid var(--line);border-radius:14px;
+         padding:12px 15px;display:flex;flex-direction:column;gap:6px}
+  .place .pr{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .place .nm{font-family:var(--head);font-size:17px;font-weight:600;color:var(--black);text-decoration:none;line-height:1.25}
+  .place .nm:hover{text-decoration:underline}
+  .place .what{font-size:14px;color:var(--ink)}
+  .place .meta{display:grid;grid-template-columns:52px 1fr;gap:3px 10px;font-size:14px}
+  .place .meta span:nth-child(odd){color:var(--grey);font-weight:600;font-size:13px}
+  .place .meta span:nth-child(even){font-weight:600}
+  .place .bot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:2px}
 
   /* her own list, shown inside the normal tabs */
-  .star{font-size:11px;font-weight:800;color:#9A6510;white-space:nowrap}
-  .ev.mine{border-color:#E6D3AE;background:#FFFDF8}
-  .rows dd.miss{color:#9A6510;font-weight:700}
+  .star{font-size:12.5px;font-weight:700;color:var(--warn);white-space:nowrap}
+  .ev.mine{border-color:#E9C84A;background:#FFFCEB}
+  .rows dd.miss{color:var(--warn);font-weight:700}
   .rows dd .nx{display:block}
-  .rows dd .nx a{text-decoration:none;font-weight:700;color:var(--head)}
-  .rows dd .nx a:hover{color:var(--accent)}
-  .rows dd .nx .v{color:var(--muted);font-weight:600}
+  .rows dd .nx a{text-decoration:none;font-weight:700;color:var(--black)}
+  .rows dd .nx a:hover{text-decoration:underline}
+  .rows dd .nx .v{color:var(--grey);font-weight:500}
   .mrow.my{align-items:baseline}
   .mrow.my>a,.mrow.my>.nm2{flex:none;max-width:48%}
   .mrow .mr{flex:1;min-width:0;text-align:right;display:flex;flex-direction:column;gap:1px}
   .mrow .mr .why{white-space:normal}
-  .mrow .why.ok{color:#2E7A52}
-  .mrow .why.miss{color:#9A6510}
-  .mrow .nm2{font-weight:700;color:var(--head)}
-  .sect{margin:26px 2px 0;font-size:16px;font-weight:800;color:var(--head);
-        padding-bottom:7px;border-bottom:1px solid var(--line)}
-  .mgroup{margin:22px 2px 6px;font-size:14px;font-weight:800;color:var(--head)}
-  .mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 18px}
-  .mrow{font-size:13.5px;padding:5px 0;border-bottom:1px solid var(--line);
+  .mrow .why.ok{color:var(--free)}
+  .mrow .why.miss{color:var(--warn)}
+  .mrow .nm2{font-weight:700;color:var(--black)}
+  .sect{margin:30px 2px 0;font-family:var(--head);font-size:24px;font-weight:800;color:var(--black)}
+  .mgroup{margin:24px 2px 8px;font-family:var(--head);font-size:17px;font-weight:600;color:var(--black)}
+  .mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 20px}
+  .mrow{font-size:14.5px;padding:7px 0;border-bottom:1px solid var(--line);
         display:flex;justify-content:space-between;gap:10px}
-  .mrow a{font-weight:700;text-decoration:none;color:var(--head)}
-  .mrow .why{color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap}
-  .state{font-size:14px;color:var(--muted);padding:44px 4px;max-width:52ch;font-weight:600}
-  .state b{display:block;color:var(--head);font-size:16px;margin-bottom:6px}
+  .mrow a{font-weight:600;color:var(--black);text-decoration:none}
+  .mrow a:hover{text-decoration:underline}
+  .mrow .why{color:var(--grey);font-size:13px;font-weight:500;white-space:nowrap}
+  .state{font-size:15px;color:var(--grey);padding:44px 4px;max-width:52ch}
+  .state b{display:block;color:var(--black);font-family:var(--head);font-size:22px;margin-bottom:6px}
   @media (max-width:620px){
     .grid{grid-template-columns:1fr}
     .controls{position:static}
+    .tablist,.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+                    margin:0 calc(-1*clamp(16px,3vw,32px));padding:2px clamp(16px,3vw,32px)}
+    .tablist::-webkit-scrollbar,.chips::-webkit-scrollbar{display:none}
+    .tablist{flex:1 1 100%}
+    .chip{flex:none}
+    .row2{display:block}
+    .tab{padding:6px 12px}
+    .tabs .search{flex:1 1 100%;margin-left:0}
   }
 </style>
 </head>
 <body>
 
 <header class="mast">
-  <h1>Berlin · free &amp; almost-free</h1>
-  <div class="sub"><span id="count">…</span> · <span id="updated"></span></div>
+  <div class="in">
+    <h1>Berlin, free &amp; almost free</h1>
+    <div class="sub"><b id="count">…</b><span id="updated"></span></div>
+  </div>
 </header>
 
 <section class="controls" id="controls">
   <div class="cwrap">
-    <div class="tabs" id="tabs" role="tablist">
+    <div class="tabs">
+     <div class="tablist" id="tabs" role="tablist">
       <button class="tab" role="tab" data-tab="today"   aria-selected="true">Today <span class="n" id="nToday"></span></button>
       <button class="tab" role="tab" data-tab="week"    aria-selected="false">This week <span class="n" id="nWeek"></span></button>
       <button class="tab" role="tab" data-tab="regular" aria-selected="false">Every week <span class="n" id="nReg"></span></button>
       <button class="tab" role="tab" data-tab="free"    aria-selected="false">Always free <span class="n" id="nFree"></span></button>
-      <button class="tab" role="tab" data-tab="manual"  aria-selected="false">Manual check <span class="n" id="nManual"></span></button>
+      <button class="tab" role="tab" data-tab="manual"  aria-selected="false">More sites <span class="n" id="nManual"></span></button>
+     </div>
       <input class="search" id="search" type="search" placeholder="Search…" aria-label="Search">
     </div>
     <div class="row2">
@@ -169,14 +187,14 @@
 <script>
 /* What each event IS, in words a reader would use. The dot colour is the only
    colour on a card, and it always means one of these. */
-const KINDS=[
-  ["exhibition","Exhibitions","#B2537F"], ["music","Music","#C2663F"],
-  ["talk","Talks & readings","#4A76A8"],  ["film","Film","#5A5FA8"],
-  ["theatre","Theatre & comedy","#8E5BA8"],["workshop","Workshops","#3C8360"],
-  ["tour","Guided tours","#7A8B3C"],      ["party","Parties","#7B5EA7"],
-  ["market","Markets & fairs","#A5781F"], ["festival","Festivals","#C24F5B"],
-  ["sport","Sport & outdoors","#2F8A87"], ["meetup","Meetups","#4E8BC4"],
-  ["german","German learning","#1F1F1F"],["misc","Unsorted","#A09CA8"]];
+const KINDS=[            // colours borrowed from the U-Bahn lines
+  ["exhibition","Exhibitions","#7A5A9C"], ["music","Music","#C93A17"],
+  ["talk","Talks & readings","#224F86"],  ["film","Film","#3A73A0"],
+  ["theatre","Theatre & comedy","#B8357F"],["workshop","Workshops","#16683D"],
+  ["tour","Guided tours","#7E5330"],      ["party","Parties","#5B3A8E"],
+  ["market","Markets & fairs","#B65508"], ["festival","Festivals","#C42D52"],
+  ["sport","Sport & outdoors","#00756F"], ["meetup","Meetups","#2A62B0"],
+  ["german","German learning","#000000"],["misc","Other","#5E5E63"]];
 const KIND=Object.fromEntries(KINDS.map(([id,label,c])=>[id,{label,c}]));
 const kindOf=ev=>KIND[ev.kind]?ev.kind:"misc";
 const WHO={group:"A specific group",women:"Women only",men:"Men only"};
@@ -219,12 +237,12 @@ function card(ev,opts){
   const allDay=(ev.date_source||"").endsWith("allday");
   const at=opts.when||ev.start;
   const to=(!allDay&&!opts.when&&!ev._moved&&ev.end)?` – ${bTime(ev.end)}`:"";
-  const when=allDay?(ev.date_source==="daypage-allday"?"Time not listed — see link":"All day")
+  const when=allDay?(ev.date_source==="daypage-allday"?"Times on the event page":"All day")
                   :`${bTime(at)}${to}`;
-  const whereTxt=[ev.venue,ev.area].filter(Boolean).map(esc).join(" · ");
-  const where=whereTxt?`<dd>${whereTxt}</dd>`:`<dd class="soft">Not listed — see link</dd>`;
-  const cost=ev.is_free===true?`<dd class="free">${ev.price&&/donat|spende/i.test(ev.price)?esc(ev.price):"Free"}</dd>`
-            :(ev.price?`<dd>${esc(ev.price)}</dd>`:`<dd class="soft">Check on the site</dd>`);
+  const whereTxt=[ev.venue,ev.area].filter(Boolean).map(esc).join(", ");
+  const where=whereTxt?`<dt>Where</dt><dd>${whereTxt}</dd>`:"";
+  const cost=ev.is_free===true?`<dd><span class="pill free">${ev.price&&/donat|spende/i.test(ev.price)?esc(ev.price):"Free"}</span></dd>`
+            :(ev.price?`<dd>${esc(ev.price)}</dd>`:`<dd>On the event page</dd>`);
   const cad=ev.recurrence||"Regularly";
   const repeats=((ev.recurring||ev.recurrence)&&!(opts.inDayGroup&&/^Every week\b/.test(cad)))
     ?`<dt>Repeats</dt><dd>${esc(cad)}</dd>`:"";
@@ -234,21 +252,21 @@ function card(ev,opts){
   const tip=ev.title_orig?` title="Original: ${esc(ev.title_orig)}"`:"";
   const title=ev.url?`<a href="${esc(ev.url)}" target="_blank" rel="noopener"${tip}>${esc(ev.title)}</a>`
                     :`<span${tip}>${esc(ev.title)}</span>`;
+  const lm=listMatch(ev);
   return `<article class="ev">
-    <div class="title">${title}</div>
+    <div class="top"><div class="title">${title}</div><span class="line" style="--c:${k.c}">${esc(k.label)}</span></div>
     ${ev.summary?`<div class="summary">${esc(ev.summary)}</div>`
-                :`<div class="summary nodesc">No description available — open the link</div>`}
+                :`<div class="summary nodesc">No description yet. Open the title for details.</div>`}
     <dl class="rows">
       <dt>When</dt><dd>${when}</dd>
       ${repeats}
-      <dt>Where</dt>${where}
+      ${where}
       <dt>Cost</dt>${cost}
       ${who}
-      <dt>Type</dt><dd><span class="dot" style="--c:${k.c}"></span>${esc(k.label)}</dd>
     </dl>
     <div class="foot">
-      <span class="src">${listMatch(ev)?`<span class="star">★ Your list: ${esc(listMatch(ev).label)}</span> · `:""}${esc((ev.source||"").replace(/^cal:|^rss:|^web:|^gib:/,""))}</span>
-      <button class="cal" type="button" data-ics="${esc(ev.id||"")}"${ev._moved?` data-when="${esc(ev.start)}"`:""}>+ Calendar</button>
+      <span class="src">${lm?`<span class="star">★ ${esc(lm.label)}</span>, `:""}from ${esc((ev.source||"").replace(/^cal:|^rss:|^web:|^gib:/,""))}</span>
+      <button class="cal" type="button" data-ics="${esc(ev.id||"")}"${ev._moved?` data-when="${esc(ev.start)}"`:""}>Add to calendar</button>
     </div>
   </article>`;
 }
@@ -379,7 +397,7 @@ function listCard(it,dow,todayISO){
     <div class="title">${name}</div>
     ${it.about?`<div class="summary">${esc(it.about)}</div>`:""}
     <dl class="rows"><dt>When</dt>${when}${where?`<dt>Where</dt>${where}`:""}${cost?`<dt>Cost</dt>${cost}`:""}${link}${next}</dl>
-    <div class="foot"><span class="src"><span class="star">★ From your list</span></span></div>
+    <div class="foot"><span class="src"><span class="star">★ Your list</span></span></div>
   </article>`;
 }
 /* cards for her items on a weekday; in Today, skip items already on today's list */
@@ -418,7 +436,7 @@ function viewWeek(){
   setCount(ones.length,"in the next 7 days");
   if(!ones.length)return empty("Nothing this week","No one-off events match.");
   const byDay={};for(const e of ones)(byDay[bDate(e.start)]||=[]).push(e);
-  let h=`<div class="lead">One-off events only — the weekly regulars are under <b>Every week</b>. ★ = from your list, shown first.</div>`;
+  let h="";
   for(const day of Object.keys(byDay).sort()){
     const list=byDay[day].sort(mineFirst((a,b)=>a.start.localeCompare(b.start)));
     h+=dayBlock("w-"+day,DOWFULL[new Date(list[0].start).getDay()],bDateL(list[0].start),list,false);
@@ -433,7 +451,7 @@ function regularsByDow(){
 function viewRegular(){
   const {regs,byDow}=regularsByDow();
   let mineN=0;
-  let h=`<div class="lead">Things that happen every week — the part you can plan around. ★ = from your list, shown first.</div>`;
+  let h="";
   for(let i=1;i<=7;i++){const d=i%7,list=byDow[d]||[];const mine=listCardsFor(d,null);mineN+=mine.length;
     if(!list.length&&!mine.length)continue;
     list.sort(mineFirst((a,b)=>bTime(a.start).localeCompare(bTime(b.start)),d));
@@ -442,20 +460,67 @@ function viewRegular(){
   if(!regs.length&&!mineN)return empty("No regulars","Nothing matches.");
   return h;
 }
+/* Always free: places, not events. Their own chips (what kind of place) and
+   an "Open now" switch; hours are written out in full on every card. */
+const PLACE_KINDS=[
+  ["museum","Museums","#224F86"],["memorial","Memorials & history","#5E5E63"],
+  ["gallery","Galleries & art spaces","#7A5A9C"],["park","Parks & gardens","#16683D"],
+  ["church","Churches","#7E5330"],["library","Libraries","#3A73A0"],
+  ["market","Market halls","#B65508"],["landmark","Landmarks & views","#C93A17"]];
+const PKIND=Object.fromEntries(PLACE_KINDS.map(([id,label,c])=>[id,{label,c}]));
+const pkindOf=p=>PKIND[p.kind]?p.kind:"museum";
+const freeState={kinds:new Set(),openNow:false};
+const DAYN={Mo:"Mon",Tu:"Tue",We:"Wed",Th:"Thu",Fr:"Fri",Sa:"Sat",Su:"Sun",PH:"public holidays"};
+function hoursLines(oh){
+  if(!oh)return [];
+  const s=oh.trim();
+  if(/^24\/7$/.test(s))return ["Open 24 hours, every day"];
+  return s.split(";").map(r=>r.trim()).filter(Boolean).map(r=>
+    r.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,m=>DAYN[m])
+     .replace(/(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})/g,"$1–$2")
+     .replace(/([A-Za-z]{3})-([A-Za-z]{3})/g,"$1–$2")
+     .replace(/,(?=\S)/g,", ")
+     .replace(/\b(off|closed)\b/gi,"closed")
+     .replace(/\b00:00–24:00\b/,"open 24 hours")
+     .replace(/^public holidays closed$/,"Closed on public holidays")
+     .replace(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/,m=>m));
+}
+function placeCard(p){
+  const k=PKIND[pkindOf(p)], os=openState(p.opening_hours);
+  const badge=os?`<span class="badge ${os.cls}">${os.text}</span>`:"";
+  const where=[p.address,p.area].filter(Boolean).map(esc).join(", ");
+  const hrs=hoursLines(p.opening_hours).map(esc).join("<br>");
+  return `<div class="place">
+    <div class="pr"><a class="nm" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a><span class="line" style="--c:${k.c}">${esc(k.label)}</span></div>
+    ${p.note?`<div class="what">${esc(p.note)}</div>`:""}
+    <div class="meta">${where?`<span>Where</span><span>${where}</span>`:""}${hrs?`<span>Hours</span><span>${hrs}</span>`:""}</div>
+    ${badge?`<div class="bot">${badge}</div>`:""}
+  </div>`;
+}
+function freeChips(){
+  const box=document.getElementById("cats");box.innerHTML="";
+  const present=new Set(DATA.always_free.map(pkindOf));
+  const mk=(id,label,c,on,click)=>{const b=document.createElement("button");b.className="chip";
+    b.style.setProperty("--c",c);b.setAttribute("aria-pressed",on?"true":"false");
+    b.innerHTML=`<span class="sq"></span>${esc(label)}`;b.onclick=click;box.appendChild(b);};
+  mk("open","Open now","#0B6B3A",freeState.openNow,()=>{freeState.openNow=!freeState.openNow;freeChips();render();});
+  for(const [id,label,c] of PLACE_KINDS){if(!present.has(id))continue;
+    mk(id,label,c,freeState.kinds.has(id),()=>{freeState.kinds.has(id)?freeState.kinds.delete(id):freeState.kinds.add(id);freeChips();render();});}
+}
 function viewFree(){
-  const rows=DATA.always_free.filter(p=>!state.q||[p.name,p.area,p.address,p.note].filter(Boolean).join(" ").toLowerCase().includes(state.q));
-  setCount(rows.length,"places free any time");
-  if(!rows.length)return empty("Nothing here","No places match.");
-  const museums=(MY&&MY.week||[]).flatMap(w=>w.items).find(it=>it.tab==="free"&&it.about);
-  let h=`<div class="lead">Places you can walk into for nothing, no event needed.`
-       +(museums?` <span class="star">★ Museums are on your list</span> — ${esc(museums.about)}`:"")+`</div><div class="grid">`;
-  for(const p of rows){
-    const os=openState(p.opening_hours);
-    const badge=os?`<span class="badge ${os.cls}">${os.text}</span>`:"";
-    const sub=[p.address,p.note].filter(Boolean).map(esc).join(" · ");
-    h+=`<div class="place"><div class="pr"><a class="nm" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>${badge}</div>${sub?`<span class="sub">${sub}</span>`:""}</div>`;
-  }
-  return h+"</div>";
+  const rows=DATA.always_free.filter(p=>
+    (!freeState.kinds.size||freeState.kinds.has(pkindOf(p)))
+    &&(!freeState.openNow||(openState(p.opening_hours)||{}).cls==="open")
+    &&(!state.q||[p.name,p.area,p.address,p.note,PKIND[pkindOf(p)].label].filter(Boolean).join(" ").toLowerCase().includes(state.q)));
+  setCount(rows.length,rows.length===1?"free place":"free places");
+  if(!rows.length)return empty("Nothing here","No places match. Turn off a filter or clear the search.");
+  const order=Object.fromEntries(PLACE_KINDS.map(([id],i)=>[id,i]));
+  rows.sort((a,b)=>(order[pkindOf(a)]-order[pkindOf(b)])||a.name.localeCompare(b.name,"de"));
+  let h="",cur=null,buf=[];
+  const flush=()=>{if(buf.length)h+=`<div class="daybar"><span class="d1">${esc(PKIND[cur].label)}</span><span class="n">${buf.length}</span></div><div class="grid">${buf.join("")}</div>`;buf=[];};
+  for(const p of rows){const k=pkindOf(p);if(k!==cur){flush();cur=k;}buf.push(placeCard(p));}
+  flush();
+  return h;
 }
 /* her sources, as she grouped them, with what the site has from each — or what is missing */
 function mySourceRows(){
@@ -473,9 +538,9 @@ function myRow(it){
   const bits=[];
   if(n)bits.push(`<span class="why ok">${n} event${n>1?"s":""} on the site</span>`);
   if(it.note)bits.push(`<span class="why">${esc(it.note)}</span>`);
-  else if(it.tab==="free")bits.push(`<span class="why">Free every day — see Always free</span>`);
+  else if(it.tab==="free")bits.push(`<span class="why">Free every day, see Always free</span>`);
   if(!it.url&&!it.tab&&!it.match)bits.push(`<span class="why miss">Link missing</span>`);
-  else if(!n&&!it.note&&it.match)bits.push(`<span class="why">Nothing on the site right now${it.url?" — open the link":""}</span>`);
+  else if(!n&&!it.note&&it.match)bits.push(`<span class="why">Nothing coming up here${it.url?", open the link":""}</span>`);
   return `<div class="mrow my">${name}<span class="mr">${bits.join("")}</span></div>`;
 }
 const myItemCount=()=>((MY&&MY.groups)||[]).reduce((n,g)=>n+g.items.length,0);
@@ -483,20 +548,20 @@ function viewManual(){
   const rows=DATA.manual_check.filter(m=>!state.q||(m.name+" "+(m.group||"")).toLowerCase().includes(state.q));
   const mine=mySourceRows();
   const nMine=mine.reduce((n,[,it])=>n+it.length,0);
-  setCount(rows.length+nMine,"sites to check by hand");
+  setCount(rows.length+nMine,"more sites with events");
   if(!rows.length&&!nMine)return empty("Nothing to check","No sites match.");
-  let h=`<div class="lead">Places with good programmes that the site can't read automatically yet — open their page to see what's on.</div>`;
+  let h="";
   if(nMine){
-    h+=`<div class="sect"><span class="star">★</span> Your list</div>`;
+    h+=`<div class="sect">★ Your list</div>`;
     for(const [g,items] of mine){
       h+=`<div class="mgroup">${esc(g)}</div><div class="mlist">`+items.map(myRow).join("")+`</div>`;
     }
-    if(rows.length)h+=`<div class="sect">More places to check</div>`;
+    if(rows.length)h+=`<div class="sect">More sites</div>`;
   }
   const byG={};for(const m of rows)(byG[m.group||"Other"]||=[]).push(m);
   for(const g of Object.keys(byG).sort()){
     h+=`<div class="mgroup">${esc(g)}</div><div class="mlist">`;
-    for(const m of byG[g])h+=`<div class="mrow"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a><span class="why">${esc(m.reason||"")}</span></div>`;
+    for(const m of byG[g])h+=`<div class="mrow"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a></div>`;
     h+="</div>";
   }
   return h;
@@ -506,7 +571,9 @@ const empty=(h,b)=>`<div class="state"><b>${esc(h)}</b>${esc(b)}</div>`;
 function setCount(n,kind){document.getElementById("count").textContent=`${n} ${kind}`;}
 function render(){
   const v={today:viewToday,week:viewWeek,regular:viewRegular,free:viewFree,manual:viewManual}[state.tab];
-  document.getElementById("cats").style.display=POOLS[state.tab]?"flex":"none";
+  const cats=document.getElementById("cats");
+  if(state.tab==="free"){if(cats.dataset.mode!=="free"){freeChips();cats.dataset.mode="free";}cats.style.display="flex";}
+  else{if(cats.dataset.mode==="free"){buildKindChips();cats.dataset.mode="";}cats.style.display=POOLS[state.tab]?"flex":"none";}
   document.getElementById("feed").innerHTML=v();
 }
 
@@ -569,7 +636,8 @@ function buildKindChips(){
     if(!present.has(id))continue;
     const b=document.createElement("button");
     b.className="chip";b.setAttribute("aria-pressed",state.kinds.has(id)?"true":"false");
-    b.innerHTML=`<span class="dot" style="--c:${c}"></span>${esc(label)}`;
+    b.style.setProperty("--c",c);
+    b.innerHTML=`<span class="sq"></span>${esc(label)}`;
     b.onclick=()=>{const on=b.getAttribute("aria-pressed")==="true";
       on?state.kinds.delete(id):state.kinds.add(id);
       b.setAttribute("aria-pressed",on?"false":"true");render();};
@@ -593,7 +661,7 @@ fetch("my_list.json?_="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{MY=j;_l
   .then(d=>{
     DATA={events:d.events||[],always_free:d.always_free||[],manual_check:d.manual_check||[]};
     if(d.generated_at){const ago=Math.round((Date.now()-new Date(d.generated_at))/36e5);
-      document.getElementById("updated").textContent="updated "+(ago<1?"just now":ago+"h ago");}
+      document.getElementById("updated").textContent=", updated "+(ago<1?"just now":ago+"h ago");}
     buildKindChips();tabCounts();render();
   })
   .catch(err=>{

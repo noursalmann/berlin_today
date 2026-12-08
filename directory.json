@@ -723,7 +723,9 @@
   "always_free": true,
   "address": "Alexanderufer 2, 10117",
   "opening_hours": "Mo,We,Fr-Su 10:00-18:00; Th 10:00-20:00; Tu off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "Museum about the future: science, technology and how we could live."
  },
  {
   "id": 78,
@@ -735,7 +737,9 @@
   "always_free": true,
   "address": "Niederkirchnerstraße 8, 10963",
   "opening_hours": "Mo-Su 10:00-20:00",
-  "status": "blocked"
+  "status": "blocked",
+  "place_kind": "memorial",
+  "free_note": "Documentation centre on Nazi terror, on the site of the former Gestapo and SS headquarters."
  },
  {
   "id": 79,
@@ -974,7 +978,9 @@
   "address": "Bernauer Str. 119, 13355",
   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
   "status": "live",
-  "rss": "https://www.stiftung-berliner-mauer.de/rss.xml"
+  "rss": "https://www.stiftung-berliner-mauer.de/rss.xml",
+  "place_kind": "memorial",
+  "free_note": "The main Berlin Wall memorial along Bernauer Straße. The open-air grounds are open daily 08:00–22:00."
  },
  {
   "id": 104,
@@ -995,7 +1001,9 @@
   "always_free": true,
   "address": "Am Großen Wannsee 56–58, 14109",
   "opening_hours": "Mo-Su 10:00-18:00",
-  "status": "live"
+  "status": "live",
+  "place_kind": "memorial",
+  "free_note": "Memorial in the villa where Nazi officials planned the murder of Europe's Jews in 1942."
  },
  {
   "id": 106,
@@ -1008,7 +1016,9 @@
   "address": "Clayallee 135, 14195",
   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
   "status": "live",
-  "rss": "https://www.alliiertenmuseum.de/feed/"
+  "rss": "https://www.alliiertenmuseum.de/feed/",
+  "place_kind": "museum",
+  "free_note": "Museum of the Western Allies in Berlin from 1945 to 1994."
  },
  {
   "id": 107,
@@ -1020,7 +1030,9 @@
   "always_free": true,
   "address": "Zwieseler Str. 4, 10318",
   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "Museum in the building where Germany's unconditional surrender was signed in May 1945."
  },
  {
   "id": 108,
@@ -1032,7 +1044,9 @@
   "always_free": true,
   "address": "Stauffenbergstraße 13–14, 10785",
   "opening_hours": "Mo-We,Fr 09:00-18:00; Th 09:00-20:00; Sa,Su 10:00-18:00",
-  "status": "live"
+  "status": "live",
+  "place_kind": "memorial",
+  "free_note": "Memorial and exhibition on the German resistance to the Nazis, in the Bendlerblock."
  },
  {
   "id": 109,
@@ -1044,7 +1058,9 @@
   "always_free": true,
   "address": "Bülowstraße 7, 10783",
   "opening_hours": "Tu,We 10:00-18:00; Th-Su 12:00-20:00; Mo off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "Museum of street art and urban contemporary art."
  },
  {
   "id": 110,
@@ -2114,7 +2130,9 @@
   "always_free": true,
   "address": "Adalbertstraße 95A, 10999",
   "opening_hours": "Tu-Th 12:00-18:00; Fr-Su 10:00-20:00; Mo off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "District museum on the history of Friedrichshain and Kreuzberg."
  },
  {
   "id": 223,
@@ -2126,7 +2144,9 @@
   "always_free": true,
   "address": "Alt-Britz 81, 12359",
   "opening_hours": "Mo-Su 10:00-18:00",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "District museum on Neukölln's history, on the old Britz estate."
  },
  {
   "id": 224,
@@ -2135,7 +2155,7 @@
   "group": "District & local museums (mostly free)",
   "note": "",
   "yours": false,
-  "always_free": true,
+  "always_free": false,
   "address": "Hauptstraße 40/42, 10827",
   "opening_hours": "Sa-Th 14:00-18:00; Fr 09:00-14:00",
   "status": "live",
@@ -2397,7 +2417,9 @@
   "address": "Lützowplatz 9, 10785",
   "opening_hours": "Tu-Su 11:00-18:00; Mo off",
   "status": "live",
-  "rss": "https://www.hal-berlin.de/feed/"
+  "rss": "https://www.hal-berlin.de/feed/",
+  "place_kind": "gallery",
+  "free_note": "Non-profit art house with changing contemporary art exhibitions."
  },
  {
   "id": 252,
@@ -2449,7 +2471,9 @@
   "address": "Linienstraße 154A, 10115",
   "opening_hours": "Sa,Su 14:00-19:00",
   "status": "live",
-  "rss": "http://museum-der-stille.de/de/feed/"
+  "rss": "http://museum-der-stille.de/de/feed/",
+  "place_kind": "museum",
+  "free_note": "Small art museum in Mitte, open at weekends."
  },
  {
   "id": 257,
@@ -2462,7 +2486,9 @@
   "address": "Reinbeckstraße 10, 12459",
   "opening_hours": "Th-Su 14:00-18:00",
   "status": "live",
-  "rss": "https://www.industriesalon.de/feed/"
+  "rss": "https://www.industriesalon.de/feed/",
+  "place_kind": "museum",
+  "free_note": "Museum of Schöneweide's electrical industry, with historic machines and products."
  },
  {
   "id": 258,
@@ -2474,7 +2500,9 @@
   "always_free": true,
   "address": "Unter den Linden 8, 10117",
   "opening_hours": "We 10:00-18:00; Th 10:00-20:00; Fr-Su 10:00-18:00; Mo,Tu off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "The State Library's exhibition space, showing treasures from its collections."
  },
  {
   "id": 259,
@@ -2486,7 +2514,9 @@
   "always_free": true,
   "address": "Türrschmidtstraße 24, 10317",
   "opening_hours": "Tu-Su 11:00-18:00; Mo off",
-  "status": "live"
+  "status": "live",
+  "place_kind": "museum",
+  "free_note": "District museum on Lichtenberg's history."
  },
  {
   "id": 260,
