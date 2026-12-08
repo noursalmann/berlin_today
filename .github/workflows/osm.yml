@@ -1,0 +1,34 @@
+name: Fetch free places from OpenStreetMap
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - tools/osm_places.py
+permissions:
+  contents: write
+concurrency:
+  group: update-events      # same group as the event update, so pushes never collide
+  cancel-in-progress: false
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query Overpass
+        run: python tools/osm_places.py
+      - name: Commit
+        run: |
+          git config user.name "events-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add tools/osm_places_raw.json
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -m "OSM places snapshot"
+            git pull --rebase --autostash -X theirs origin main
+            git push
+          fi
