@@ -57,26 +57,51 @@ def looks_recurring(*hints: str) -> bool:
     return any(w in blob for w in _RECUR_KEYWORDS)
 
 
-# Words that clearly mean no-cost entry.
-_FREE_KEYWORDS = ["free entry", "free admission", "free of charge", "free ", "for free",
-                  "no cover", "kostenlos", "kostenlose", "kostenfrei", "gratis",
-                  "eintritt frei", "freier eintritt", "bei freiem eintritt",
-                  "eintritt: frei", "umsonst", "ohne eintritt"]
-
-# Pay-what-you-want / donation → treated as free-or-cheap for this planner.
-_DONATION_KEYWORDS = ["donation", "pay what you", "pay-what-you", "pwyw",
-                      "auf spendenbasis", "spendenbasis", "gegen spende", "spende",
-                      "soli-beitrag", "soli "]
+# "Free" / "donation" must be said ABOUT ENTRY, not just appear somewhere on the
+# page. Whole-page substring matching made every Brotfabrik film "Donation"
+# (the site menu has a "Spenden" link) or "free" (a film plot said "kostenlos").
+# So: long text needs a real entry phrase; a short price field ("Kostenlos",
+# "Spende", "free") counts on its own.
+_NOT_FOR_ALL = r"(?!\s+(für|fuer|ab|bis|for|under|with)\b)"
+_FREE_STRONG = __import__("re").compile(
+    r"\b(der\s+)?eintritt(\s+ist)?\s*:?\s*(frei|kostenlos|kostenfrei|gratis)\b" + _NOT_FOR_ALL +
+    r"|\b(freier|kostenloser|kostenfreier|bei\s+freiem)\s+eintritt\b"
+    r"|\bteilnahme(\s+ist)?\s*:?\s*(kostenlos|kostenfrei|frei|gratis)\b" + _NOT_FOR_ALL +
+    r"|\b(eintritt|teilnahme)\s+und\s+\w+\s+(sind\s+)?(frei|kostenlos)\b"
+    r"|\b(kostenlose|kostenfreie|gebührenfreie)\s+(teilnahme|veranstaltung|führung|lesung|"
+    r"vorstellung|vorführung|filmvorführung|konzert|workshop|vortrag)"
+    r"|\b(free|no)\s+(entry|admission|entrance)\b|\bfree\s+of\s+charge\b|\bno\s+cover\b"
+    r"|\b(entry|admission|entrance)(\s+is)?\s*:?\s*free\b" + _NOT_FOR_ALL +
+    r"|\bfree\s+(event|concert|screening|show|talk|tour|guided tour|workshop|lecture|reading|"
+    r"film|class|session|meetup|party)s?\b"
+    r"|\b(is|are|it's)\s+free\b(?!\s+(for|to|of)\b)|\bfor\s+free\b|\bumsonst\s+und\s+draußen\b"
+    r"|\bohne\s+eintritt\b", __import__("re").I)
+_DONATION_STRONG = __import__("re").compile(
+    r"\b(gegen|auf)\s+spende|\bspendenbasi|\bspende\s+(erbeten|erwünscht|willkommen|empfohlen)"
+    r"|\bspenden\s+(erbeten|erwünscht|willkommen)|\bum\s+(eine\s+)?spende\s+wird\s+gebeten"
+    r"|\beintritt\s*:?\s*(auf\s+)?spende|\bhutkasse|\bder\s+hut\s+geht|\bhut\s+geht\s+rum"
+    r"|\bpay[- ]what[- ]you[- ](want|can)|\bpwyw\b|\bby\s+donation\b|\bspendenempfehlung"
+    r"|\bdonations?\s+(welcome|appreciated|based|requested|encouraged)|\bsuggested\s+donation"
+    r"|\bdonation[- ]based|\bsoli[- ]?beitrag|\bsoli[- ]?preis|\bfreiwillige[rn]?\s+(beitrag|spende)",
+    __import__("re").I)
+_SHORT = 60          # a price field / label, not prose
+_FREE_WORD = __import__("re").compile(r"\b(frei|free|kostenlos|kostenfrei|gratis|umsonst)\b", __import__("re").I)
+_FREE_NOT = __import__("re").compile(r"barriere|rollstuhl|frei\s+(für|ab|bis)|free\s+(for|to)\b|feel free", __import__("re").I)
+_DONATION_WORD = __import__("re").compile(r"\b(spende|spenden|donation|donations|soli|hutkasse)\b", __import__("re").I)
 
 
 def looks_free(*hints: str) -> bool:
-    blob = " ".join(h for h in hints if h).lower()
-    return any(w in blob for w in _FREE_KEYWORDS)
+    blob = " ".join(h for h in hints if h).strip()
+    if _FREE_STRONG.search(blob):
+        return True
+    return len(blob) <= _SHORT and bool(_FREE_WORD.search(blob)) and not _FREE_NOT.search(blob)
 
 
 def looks_donation(*hints: str) -> bool:
-    blob = " ".join(h for h in hints if h).lower()
-    return any(w in blob for w in _DONATION_KEYWORDS)
+    blob = " ".join(h for h in hints if h).strip()
+    if _DONATION_STRONG.search(blob):
+        return True
+    return len(blob) <= _SHORT and bool(_DONATION_WORD.search(blob))
 
 
 import re as _re

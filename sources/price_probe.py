@@ -16,9 +16,10 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 
-from .base import looks_free, looks_donation, detect_price
+from .base import looks_free, looks_donation, detect_price, _FREE_STRONG
 
 _CACHE = Path(__file__).resolve().parent.parent / "docs" / ".price_cache.json"
+_CACHE_V = 2           # bump to re-check every page after a logic fix
 _TICKET = re.compile(
     r"\b(tickets?|vorverkauf|vvk\b|abendkasse|karten|admission|eintrittskarten|"
     r"eintritt:? ?\d|ausverkauft|sold out)\b", re.I)
@@ -29,9 +30,12 @@ _CTX.verify_mode = ssl.CERT_NONE
 
 def _load() -> dict:
     try:
-        return json.loads(_CACHE.read_text("utf-8"))
+        cache = json.loads(_CACHE.read_text("utf-8"))
     except Exception:
-        return {}
+        cache = {}
+    if cache.get("_v") != _CACHE_V:          # old answers came from looser rules
+        cache = {"_v": _CACHE_V}
+    return cache
 
 
 def _save(cache: dict) -> None:
@@ -51,21 +55,116 @@ FREE_MARK = "\u2063structured-free\u2063"
 PAID_MARK = "\u2063structured-paid\u2063"
 
 
-def _fetch_text(url: str) -> str:
+def _fetch_html(url: str) -> str:
     req = urllib.request.Request(
         url, headers={"User-Agent": "Mozilla/5.0 (compatible; berlin-events/1.0)"})
-    html = urllib.request.urlopen(req, timeout=12, context=_CTX).read().decode("utf-8", "ignore")
-    mark = FREE_MARK if _STRUCT_FREE.search(html) else (PAID_MARK if _STRUCT_PAID.search(html) else "")
-    html = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
-    return mark + re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))[:200000]
+    return urllib.request.urlopen(req, timeout=12, context=_CTX).read().decode("utf-8", "ignore")
 
 
-def _classify(text: str):
-    """Return {is_free, price, price_value} or None if the page gives no signal."""
-    if text.startswith(FREE_MARK):
+def _plain(html: str) -> str:
+    t = re.sub(r"<[^>]+>", " ", html)
+    for a, b in (("&nbsp;", " "), ("&euro;", "€"), ("&#8364;", "€"), ("&amp;", "&"), ("&#8211;", "–")):
+        t = t.replace(a, b)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+# The event's own price field: event-calendar plugins put it in an element whose
+# class says cost/price (The Events Calendar: "tribe-events-cost"), and most
+# hand-made pages write "Eintritt: …" / "Preis: …" / "Tickets: …".
+_PRICE_EL = re.compile(
+    r"<(\w+)[^>]*class=\"[^\"]*(?:cost|price|preis|eintritt|ticket-?info|admission)[^\"]*\"[^>]*>(.*?)</\1>",
+    re.I | re.S)
+_PRICE_LABEL = re.compile(
+    r"\b(eintritt|eintrittspreis|preis|preise|kosten|kostenbeitrag|teilnahmegebühr|gebühr|"
+    r"price|prices|cost|admission|entry|tickets?)\s*:\s*([^|]{1,80}?)(?=\s{2,}|\s+[A-ZÄÖÜ][a-zäöü]+:|$|[|])",
+    re.I)
+# Menus, headers, footers, sidebars and forms are site-wide chrome (a "Spenden"
+# link, a "free newsletter"), never about this event.
+_CHROME = re.compile(r"<(nav|header|footer|aside|form)\b.*?</\1>", re.I | re.S)
+
+
+def _snippet(s: str):
+    """Classify a short price field's text ("Free / 50€" = free: the cheapest way in)."""
+    if not s:
+        return None
+    if looks_free(s) or re.search(r"(^|\s)0\s?(€|eur)|€\s?0([.,]00)?\b", s, re.I):
         return {"is_free": True, "price": None, "price_value": None}
-    if text.startswith(PAID_MARK):
+    disp, val = detect_price(s)
+    if val is not None and val > 0:
+        return {"is_free": False, "price": disp, "price_value": val}
+    if looks_donation(s):
+        return {"is_free": True, "price": "Donation", "price_value": None}
+    return None
+
+
+def _meetup(html: str, url: str):
+    """Meetup pages: a ticket fee is in feeSettings; no fee = free to attend,
+    unless the organiser's own description names a price (e.g. a €5 quiz)."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        return None
+    try:
+        data = json.loads(m.group(1))
+    except Exception:
+        return None
+    want = re.search(r"/events/(\d+)", url or "")
+    found = []
+    stack = [data]
+    while stack:
+        o = stack.pop()
+        if isinstance(o, dict):
+            if o.get("__typename") == "Event" and "feeSettings" in o:
+                found.append(o)
+            stack.extend(o.values())
+        elif isinstance(o, list):
+            stack.extend(o)
+    ev = next((o for o in found if want and str(o.get("id")) == want.group(1)), found[0] if found else None)
+    if not ev:
+        return None
+    fee = ev.get("feeSettings")
+    if isinstance(fee, dict) and fee.get("amount"):
+        try:
+            v = float(fee["amount"])
+            return {"is_free": v <= 0, "price": f"€{v:g}" if v > 0 else None,
+                    "price_value": v if v > 0 else None}
+        except Exception:
+            return {"is_free": False, "price": None, "price_value": None}
+    desc = ev.get("description") or ""
+    for lm in _PRICE_LABEL.finditer(desc):
+        res = _snippet(lm.group(2))
+        if res:
+            return res
+    if looks_free(desc):
+        return {"is_free": True, "price": None, "price_value": None}
+    disp, val = detect_price(desc)
+    if val is not None:
+        return {"is_free": False, "price": disp, "price_value": val}
+    return {"is_free": True, "price": None, "price_value": None}
+
+
+def _classify_html(html: str, url: str = ""):
+    """Return {is_free, price, price_value} or None if the page gives no signal."""
+    if "meetup.com/" in (url or ""):
+        res = _meetup(html, url)
+        if res:
+            return res
+    if _STRUCT_FREE.search(html):
+        return {"is_free": True, "price": None, "price_value": None}
+    if _STRUCT_PAID.search(html):
         return {"is_free": False, "price": None, "price_value": None}
+    body = re.sub(r"<(script|style|noscript)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
+    body = _CHROME.sub(" ", body)
+    # 1) the event's own price field
+    for m in _PRICE_EL.finditer(body):
+        res = _snippet(_plain(m.group(2))[:120])
+        if res:
+            return res
+    text = _plain(body)[:200000]
+    for m in _PRICE_LABEL.finditer(text):
+        res = _snippet(m.group(2))
+        if res:
+            return res
+    # 2) the page's own words, about entry (not a plot that says "kostenlos")
     if looks_free(text):
         return {"is_free": True, "price": None, "price_value": None}
     if looks_donation(text):
@@ -75,6 +174,12 @@ def _classify(text: str):
         return {"is_free": False, "price": disp, "price_value": val}
     if _TICKET.search(text):
         return {"is_free": False, "price": None, "price_value": None}   # ticketed, price unknown
+    # 3) nothing about this event itself: a venue-wide "Eintritt frei" in the
+    #    page header (e.g. a municipal gallery) still counts — but only that
+    #    exact kind of phrase, never a bare "Spenden" menu link.
+    whole = _plain(re.sub(r"<(script|style|noscript)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I))
+    if _FREE_STRONG.search(whole):
+        return {"is_free": True, "price": None, "price_value": None}
     return None                                                          # unresolved
 
 
@@ -92,7 +197,7 @@ def resolve_prices(events: list, max_workers: int = 16) -> dict:
 
     def work(url):
         try:
-            return url, _classify(_fetch_text(url)), True
+            return url, _classify_html(_fetch_html(url), url), True
         except Exception:
             return url, None, False          # fetch failed -> do NOT cache, retry next run
 
