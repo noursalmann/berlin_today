@@ -317,6 +317,15 @@ def main() -> int:
     events = [e for e in events if e.kind != "notice"       # job ads, notices: not events
               and not getattr(e, "out_of_season", False)]    # "May–October only" listings in winter
     notices = before_notice - len(events)
+    # Not for her, so not on the site at all (her decision, Dec 2026): events for
+    # kids/families, for older people, for one specific group, and advice & support.
+    # German-learning events aimed at newcomers are kept: they are for her.
+    before_aud = len(events)
+    events = [e for e in events
+              if e.kind != "support"
+              and e.audience not in ("kids", "seniors")
+              and not (e.audience == "group" and e.kind != "german")]
+    not_for_her = before_aud - len(events)
     events = translate_events(events, enabled=cfg.get("translate", True),
                               budget=int(cfg.get("translate_budget_per_run", 400)))
     events.sort(key=lambda e: e.start)
@@ -352,7 +361,7 @@ def main() -> int:
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Wrote {len(events)} events ({n_rec} recurring, {len(events)-n_rec} one-off), "
           f"{len(always_free)} always-free, {len(manual_check)} manual-check "
-          f"→ {OUT.relative_to(ROOT)}  [dropped {dropped} paid/unknown, {non_berlin} non-Berlin, {stale} past/undated, {notices} not-events; price-probe: {pstats.get('freed',0)} freed / {pstats.get('ticketed',0)+pstats.get('unresolved',0)} dropped of {pstats.get('checked',0)}]")
+          f"→ {OUT.relative_to(ROOT)}  [dropped {dropped} paid/unknown, {non_berlin} non-Berlin, {stale} past/undated, {notices} not-events, {not_for_her} kids/older people/specific groups/advice; price-probe: {pstats.get('freed',0)} freed / {pstats.get('ticketed',0)+pstats.get('unresolved',0)} dropped of {pstats.get('checked',0)}]")
     return 0
 
 

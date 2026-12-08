@@ -8,7 +8,7 @@ an adult one. This module answers four questions per event:
 
     title     clear English title (names of people/works/venues kept as-is)
     kind      exhibition | music | talk | film | theatre | workshop | tour |
-              party | market | festival | sport | meetup | support | notice
+              party | market | festival | sport | meetup | german | support | notice
     audience  everyone | kids | seniors | group | women | men
     summary   one short plain-English sentence, restating only what the
               listing says — nothing invented
@@ -42,7 +42,7 @@ _CACHE = Path(__file__).resolve().parent.parent / "docs" / ".classify_cache.json
 _CTX = ssl.create_default_context()
 
 KINDS = ("exhibition", "music", "talk", "film", "theatre", "workshop", "tour",
-         "party", "market", "festival", "sport", "meetup", "support", "notice")
+         "party", "market", "festival", "sport", "meetup", "german", "support", "notice")
 AUDIENCES = ("everyone", "kids", "seniors", "group", "women", "men")
 
 _ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
@@ -56,7 +56,7 @@ For EACH numbered listing return one JSON object with these keys:
               venues and organisations exactly as written. No dates, times, prices or emoji.
               At most 70 characters.
   "kind":     exactly one of: exhibition, music, talk, film, theatre, workshop, tour,
-              party, market, festival, sport, meetup, support, notice
+              party, market, festival, sport, meetup, german, support, notice
   "audience": exactly one of: everyone, kids, seniors, group, women, men
   "summary":  one or two short plain-English sentences, at most 160 characters, that
               tell a reader what this actually is and what happens there — the thing
@@ -78,7 +78,9 @@ Meaning of "kind":
   market     = flea market, fair, swap meet, food market
   festival   = festival or street fair with a mixed programme
   sport      = sport, yoga, running, hiking, dance class, movement
-  meetup     = social meetup, language café, game night, regulars' table, breakfast club
+  meetup     = social meetup, game night, regulars' table, breakfast club
+  german     = German language practice: Sprachcafé / language café, language exchange
+               or tandem, German conversation group, free German class
   support    = advice, counselling, consultation hours, self-help group,
                information session about a service
   notice     = NOT an event: job advert, call for applications, opening-hours notice,
@@ -219,10 +221,20 @@ _RULE_AUD = [
                  r"alleinerziehend|\beltern(?:café|treff|gruppe)?\b|parents|co-parenting|"
                  r"regenbogenfamili|rainbow famil|nur für mitglieder|members only")),
 ]
+# German practice: Sprachcafés, language exchanges, tandems, German classes.
+# Also used after labelling, so events cached as "meetup" move to "german".
+GERMAN_RX = _R(r"sprach\s?-?caf|sprachtreff|sprachtandem|sprach-?austausch|sprachstammtisch|"
+               r"language\s?-?caf|language exchange|language tandem|tandem\s?-?(treff|partner|abend|meetup)|"
+               r"deutsch\s?-?(lernen|üben|kurs|konversation|stammtisch|café|cafe|treff|sprechen|unterricht)|"
+               r"deutsch als fremdsprache|deutsch für (anfänger|alle|einsteiger)|"
+               r"german (language|conversation|class|course|practice|lessons?|speaking|learning)|"
+               r"learn(ing)? german|practi[cs]e (your )?german|speak(ing)? german|improve (your )?german|"
+               r"german-\w+ (language )?exchange|sprach- und begegnungscaf|deutsch verbessern")
 _RULE_KIND = [
     ("support", _R(r"beratung|sprechstunde|selbsthilfe|consultation|counsel+ing|advice|"
                    r"informationsabend|info-?abend|infoveranstaltung|telefonberatung|"
                    r"asylrecht|rechtsberatung")),
+    ("german", GERMAN_RX),
     ("market", _R(r"flohmar|trödel|troedel|antikmarkt|kleidertausch|tauschmarkt|basar|"
                   r"bazar|wochenmarkt|designmarkt|streetfood|food market|\bmarkt\b|market\b")),
     ("film", _R(r"\bfilm|\bkino\b|cinema|screening|matinee|\bomu\b|\bomdu\b")),
@@ -358,6 +370,9 @@ def classify_events(events: list, cfg: dict) -> dict:
             e.title_orig = e.title
             e.title = res["title"]
             e.translated = True
+        if e.kind not in ("notice", "support") and any(
+                GERMAN_RX.search(x or "") for x in (e.title, getattr(e, "title_orig", None), e.summary)):
+            e.kind = "german"              # Sprachcafés etc. get their own section
         e.category = e.kind                # one taxonomy everywhere
         if res.get("months"):
             try:

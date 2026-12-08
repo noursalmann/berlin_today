@@ -127,10 +127,6 @@
   .mrow .nm2{font-weight:700;color:var(--head)}
   .sect{margin:26px 2px 0;font-size:16px;font-weight:800;color:var(--head);
         padding-bottom:7px;border-bottom:1px solid var(--line)}
-  /* the hidden-events switch: says what is hidden and how many, one click to show */
-  .hidebar{margin-top:9px;font-size:12.5px;color:var(--muted);font-weight:600}
-  .hidebar button{border:0;background:none;font:inherit;font-weight:700;color:var(--accent);
-                  cursor:pointer;padding:0 0 0 4px;text-decoration:underline}
   .mgroup{margin:22px 2px 6px;font-size:14px;font-weight:800;color:var(--head)}
   .mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 18px}
   .mrow{font-size:13.5px;padding:5px 0;border-bottom:1px solid var(--line);
@@ -165,7 +161,6 @@
     <div class="row2">
       <div class="chips" id="cats"></div>
     </div>
-    <div class="hidebar" id="hidebar"></div>
   </div>
 </section>
 
@@ -181,24 +176,20 @@ const KINDS=[
   ["tour","Guided tours","#7A8B3C"],      ["party","Parties","#7B5EA7"],
   ["market","Markets & fairs","#A5781F"], ["festival","Festivals","#C24F5B"],
   ["sport","Sport & outdoors","#2F8A87"], ["meetup","Meetups","#4E8BC4"],
-  ["support","Advice & support","#78757F"],["misc","Unsorted","#A09CA8"]];
+  ["german","German learning","#1F1F1F"],["misc","Unsorted","#A09CA8"]];
 const KIND=Object.fromEntries(KINDS.map(([id,label,c])=>[id,{label,c}]));
 const kindOf=ev=>KIND[ev.kind]?ev.kind:"misc";
-const WHO={kids:"Kids & families",seniors:"Older people",group:"A specific group",
-           women:"Women only",men:"Men only"};
+const WHO={group:"A specific group",women:"Women only",men:"Men only"};
 
-/* Hidden by default (your choice): kids, older people, single-group events,
-   advice & support. One click shows them; nothing is deleted. */
-const HIDE_AUD=new Set(["kids","seniors","group"]);
-const HIDE_KIND=new Set(["support"]);
-const isHidden=ev=>HIDE_AUD.has(ev.audience)||HIDE_KIND.has(ev.kind);
+/* Events for kids, older people, one specific group, and advice & support are
+   removed when the data is built (aggregate.py) — they never reach this page. */
 
 const DOW3=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 const DOWFULL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 const _DOWMAP={su:0,mo:1,tu:2,we:3,th:4,fr:5,sa:6};
 const PER_DAY=8;
 
-const state={tab:"today",kinds:new Set(),q:"",expanded:new Set(),showHidden:false};
+const state={tab:"today",kinds:new Set(),q:"",expanded:new Set()};
 let DATA={events:[],always_free:[],manual_check:[]};
 let MY=null;            // docs/my_list.json — her own list
 
@@ -208,8 +199,7 @@ const bTime=iso=>new Date(iso).toLocaleTimeString("en-GB",{hour:"2-digit",minute
 const bDateL=iso=>new Date(iso).toLocaleDateString("en-GB",{day:"2-digit",month:"short",timeZone:"Europe/Berlin"});
 const todayISO=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Berlin"});
 
-function matches(ev,includeHidden){
-  if(!includeHidden&&isHidden(ev))return false;
+function matches(ev){
   if(state.kinds.size&&!state.kinds.has(kindOf(ev)))return false;
   if(state.q){
     const hay=[ev.title,ev.title_orig,ev.summary,ev.venue,ev.area,ev.source].filter(Boolean).join(" ").toLowerCase();
@@ -284,25 +274,25 @@ function weekWindow(){const a=new Date();a.setHours(0,0,0,0);const b=new Date(a)
 const WEEKLY=/^(Every week\b|Weekly\b|Every (Mon|Tue|Wed|Thu|Fri|Sat|Sun)(, (Mon|Tue|Wed|Thu|Fri|Sat|Sun))*( —|$))/;
 const isWeekly=ev=>!!ev.recurring&&WEEKLY.test(ev.recurrence||"");
 const datesOf=ev=>(ev.dates&&ev.dates.length)?ev.dates:[bDate(ev.start)];
-function dated(inc){
+function dated(){
   const out=[];
   for(const e of DATA.events){
-    if(isWeekly(e)||!matches(e,inc))continue;
+    if(isWeekly(e)||!matches(e))continue;
     for(const iso of datesOf(e))
       out.push(iso===bDate(e.start)?e:Object.assign({},e,{start:iso+e.start.slice(10),_moved:true,_orig:e}));
   }
   return out;
 }
 const POOLS={
-  today:inc=>{const iso=todayISO(),dow=new Date().getDay();
-    return {ones:dated(inc).filter(e=>bDate(e.start)===iso),
-            regs:DATA.events.filter(e=>isWeekly(e)&&matches(e,inc)&&recurDows(e).includes(dow)
+  today:()=>{const iso=todayISO(),dow=new Date().getDay();
+    return {ones:dated().filter(e=>bDate(e.start)===iso),
+            regs:DATA.events.filter(e=>isWeekly(e)&&matches(e)&&recurDows(e).includes(dow)
                                      &&(!e.dates||e.dates.includes(iso)))};},  // e.g. no lunch concert in the Christmas break
-  week:inc=>{const[a,b]=weekWindow();
-    return {ones:dated(inc).filter(e=>new Date(e.start)>=a&&new Date(e.start)<=b),regs:[]};},
-  regular:inc=>({ones:[],regs:DATA.events.filter(e=>isWeekly(e)&&matches(e,inc))}),
+  week:()=>{const[a,b]=weekWindow();
+    return {ones:dated().filter(e=>new Date(e.start)>=a&&new Date(e.start)<=b),regs:[]};},
+  regular:()=>({ones:[],regs:DATA.events.filter(e=>isWeekly(e)&&matches(e))}),
 };
-const poolSize=(tab,inc)=>{const p=POOLS[tab](inc);return p.ones.length+p.regs.length;};
+const poolSize=tab=>{const p=POOLS[tab]();return p.ones.length+p.regs.length;};
 
 /* ---------------- her own list (docs/my_list.json) ---------------- */
 function compileItem(it){
@@ -354,14 +344,14 @@ function weekItems(dow){const w=(MY&&MY.week||[]).find(x=>x.day===dow);return w?
 function nextDates(it,dow,limit){
   if(!it.match)return {list:[],anyDay:false};
   const now=Date.now(),seen=new Set();
-  const all=dated(true).filter(ev=>!isHidden(ev)&&itemMatches(compileItem(it),ev)&&new Date(ev.start).getTime()>now-3*36e5)
+  const all=dated().filter(ev=>itemMatches(compileItem(it),ev)&&new Date(ev.start).getTime()>now-3*36e5)
     .sort((a,b)=>a.start.localeCompare(b.start))
     .filter(ev=>{const k=ev.title+ev.start;if(seen.has(k))return false;seen.add(k);return true;});
   const onDay=all.filter(ev=>new Date(ev.start).getDay()===dow);
   return onDay.length?{list:onDay.slice(0,limit),anyDay:false}:{list:all.slice(0,limit),anyDay:true};
 }
 function coveredByRegular(it,dow){
-  return !!it.match&&DATA.events.some(ev=>isWeekly(ev)&&!isHidden(ev)&&recurDows(ev).includes(dow)&&itemMatches(compileItem(it),ev));
+  return !!it.match&&DATA.events.some(ev=>isWeekly(ev)&&recurDows(ev).includes(dow)&&itemMatches(compileItem(it),ev));
 }
 function listCard(it,dow,todayISO){
   const name=it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>`:esc(it.label);
@@ -398,7 +388,7 @@ function listCardsFor(dow,todayISO){
   return weekItems(dow).filter(it=>{
     if(state.q&&!(it.label+" "+(it.about||"")).toLowerCase().includes(state.q))return false;
     if(coveredByRegular(it,dow))return false;
-    if(todayISO&&it.match&&dated(true).some(ev=>!isHidden(ev)&&bDate(ev.start)===todayISO&&itemMatches(compileItem(it),ev)))return false;
+    if(todayISO&&it.match&&dated().some(ev=>bDate(ev.start)===todayISO&&itemMatches(compileItem(it),ev)))return false;
     return true;
   }).map(it=>listCard(it,dow,todayISO));
 }
@@ -413,7 +403,7 @@ const mineFirst=(cmp,dow)=>(a,b)=>(listRank(b,dow)-listRank(a,dow))||cmp(a,b);
 
 /* ---------------- views ---------------- */
 function viewToday(){
-  const {ones,regs}=POOLS.today(state.showHidden), dow=new Date().getDay(), iso=todayISO();
+  const {ones,regs}=POOLS.today(), dow=new Date().getDay(), iso=todayISO();
   const mine=listCardsFor(dow,iso);
   setCount(ones.length+regs.length,"on today");
   if(!ones.length&&!regs.length&&!mine.length)return empty("Nothing today","Nothing matches. Try another type, or look at This week.");
@@ -424,7 +414,7 @@ function viewToday(){
   return h;
 }
 function viewWeek(){
-  const {ones}=POOLS.week(state.showHidden);
+  const {ones}=POOLS.week();
   setCount(ones.length,"in the next 7 days");
   if(!ones.length)return empty("Nothing this week","No one-off events match.");
   const byDay={};for(const e of ones)(byDay[bDate(e.start)]||=[]).push(e);
@@ -436,7 +426,7 @@ function viewWeek(){
   return h;
 }
 function regularsByDow(){
-  const {regs}=POOLS.regular(state.showHidden);
+  const {regs}=POOLS.regular();
   const byDow={};for(const e of regs)for(const d of recurDows(e))(byDow[d]||=[]).push(e);
   return {regs,byDow};
 }
@@ -477,7 +467,7 @@ function mySourceRows(){
   return out;
 }
 function myRow(it){
-  const n=it.match?DATA.events.filter(ev=>!isHidden(ev)&&itemMatches(compileItem(it),ev)).length:0;
+  const n=it.match?DATA.events.filter(ev=>itemMatches(compileItem(it),ev)).length:0;
   const name=it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>`
            :it.tab?`<a href="#" data-gotab="${esc(it.tab)}">${esc(it.label)}</a>`:`<span class="nm2">${esc(it.label)}</span>`;
   const bits=[];
@@ -512,24 +502,12 @@ function viewManual(){
   return h;
 }
 
-/* the hidden-events line: always says exactly what is hidden, and how many */
-function hideBar(){
-  const bar=document.getElementById("hidebar");
-  if(!POOLS[state.tab]){bar.innerHTML="";return;}
-  const n=poolSize(state.tab,true)-poolSize(state.tab,false);
-  if(!n){bar.innerHTML="";return;}
-  bar.innerHTML=state.showHidden
-    ?`Showing everything, including ${n} for kids, specific groups and advice &amp; support. <button id="hidetoggle">Hide them again</button>`
-    :`${n} hidden: for kids, older people, specific groups, or advice &amp; support. <button id="hidetoggle">Show them</button>`;
-}
-
 const empty=(h,b)=>`<div class="state"><b>${esc(h)}</b>${esc(b)}</div>`;
 function setCount(n,kind){document.getElementById("count").textContent=`${n} ${kind}`;}
 function render(){
   const v={today:viewToday,week:viewWeek,regular:viewRegular,free:viewFree,manual:viewManual}[state.tab];
   document.getElementById("cats").style.display=POOLS[state.tab]?"flex":"none";
   document.getElementById("feed").innerHTML=v();
-  hideBar();
 }
 
 /* ---------------- opening hours (OSM syntax subset) ---------------- */
@@ -566,9 +544,6 @@ function icsFor(ev){
 document.addEventListener("click",e=>{
   const gt=e.target.closest("[data-gotab]");
   if(gt){e.preventDefault();const b=document.querySelector(`.tab[data-tab="${gt.dataset.gotab}"]`);if(b)b.click();return;}
-  if(e.target.id==="hidetoggle"){state.showHidden=!state.showHidden;state.expanded.clear();
-    if(!state.showHidden)for(const k of HIDE_KIND)state.kinds.delete(k);
-    buildKindChips();render();tabCounts();return;}
   const exp=e.target.closest("[data-exp]");
   if(exp){const k=exp.dataset.exp;state.expanded.has(k)?state.expanded.delete(k):state.expanded.add(k);render();return;}
   const b=e.target.closest(".cal");if(!b)return;
@@ -592,7 +567,6 @@ function buildKindChips(){
   const present=new Set(DATA.events.map(kindOf));
   for(const [id,label,c] of KINDS){
     if(!present.has(id))continue;
-    if(HIDE_KIND.has(id)&&!state.showHidden)continue;
     const b=document.createElement("button");
     b.className="chip";b.setAttribute("aria-pressed",state.kinds.has(id)?"true":"false");
     b.innerHTML=`<span class="dot" style="--c:${c}"></span>${esc(label)}`;
@@ -605,11 +579,10 @@ function buildKindChips(){
 document.getElementById("search").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase();render();});
 
 function tabCounts(){
-  const inc=state.showHidden;
-  document.getElementById("nToday").textContent=poolSize("today",inc);
-  document.getElementById("nWeek").textContent=poolSize("week",inc);
+  document.getElementById("nToday").textContent=poolSize("today");
+  document.getElementById("nWeek").textContent=poolSize("week");
   let mineN=0;for(let d=0;d<7;d++)mineN+=listCardsFor(d,null).length;
-  document.getElementById("nReg").textContent=poolSize("regular",inc)+mineN;
+  document.getElementById("nReg").textContent=poolSize("regular")+mineN;
   document.getElementById("nFree").textContent=DATA.always_free.length;
   document.getElementById("nManual").textContent=DATA.manual_check.length+myItemCount();
 }
