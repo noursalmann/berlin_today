@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T19:10:56.345322+00:00",
+ "generated_at": "2026-12-08T19:49:39.752681+00:00",
  "count": 756,
  "counts": {
   "events": 756,
   "recurring": 228,
   "oneoff": 528,
   "always_free": 15,
-  "manual_check": 206
+  "manual_check": 203
  },
  "sources": {
   "cal:Berlin regulars": 6,
@@ -18848,7 +18848,7 @@
    "area": "Friedrichshain-Kreuzberg",
    "category": "music",
    "is_free": false,
-   "price": "€4.70",
+   "price": "€4.7",
    "price_value": 4.7,
    "image": null,
    "description": null,
@@ -22252,13 +22252,6 @@
    "reason": "event listings"
   },
   {
-   "id": 12,
-   "name": "Meetup Berlin",
-   "url": "https://meetup.com/find/?location=de--berlin",
-   "group": "Listings & aggregators (find free events)",
-   "reason": "event listings"
-  },
-  {
    "id": 8,
    "name": "Mit Vergnügen",
    "url": "https://mitvergnuegen.com",
@@ -22395,13 +22388,6 @@
    "id": 138,
    "name": "Freiluftkino Kreuzberg",
    "url": "https://freiluftkino-kreuzberg.de",
-   "group": "More cinemas (cheap; some free screenings)",
-   "reason": "no calendar feed"
-  },
-  {
-   "id": 133,
-   "name": "Il Kino",
-   "url": "https://ilkino.de",
    "group": "More cinemas (cheap; some free screenings)",
    "reason": "no calendar feed"
   },
@@ -22656,13 +22642,6 @@
    "url": "https://loophole.berlin",
    "group": "More music venues & live-music spaces (several free jams / donation nights)",
    "reason": "site blocks automatic reading"
-  },
-  {
-   "id": 119,
-   "name": "Privatclub",
-   "url": "https://privatclub-berlin.de",
-   "group": "More music venues & live-music spaces (several free jams / donation nights)",
-   "reason": "no calendar feed"
   },
   {
    "id": 126,
