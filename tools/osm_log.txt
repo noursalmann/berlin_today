@@ -1,0 +1,179 @@
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+museum: 251 from https://overpass-api.de/api/interpreter
+gallery: 508 from https://overpass-api.de/api/interpreter
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 2: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 3: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass.private.coffee/api/interpreter try 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 3: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://maps.mail.ru/osm/tools/overpass/api/interpreter try 1: HTTPError: HTTP Error 504: Gateway Time-out <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+attraction: 231 from https://maps.mail.ru/osm/tools/overpass/api/interpreter
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+memorial: 4425 from https://overpass-api.de/api/interpreter
+park: 418 from https://overpass-api.de/api/interpreter
+worship: 409 from https://overpass-api.de/api/interpreter
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+library: 150 from https://overpass-api.de/api/interpreter
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 2: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 3: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass.private.coffee/api/interpreter try 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 3: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://maps.mail.ru/osm/tools/overpass/api/interpreter try 1: HTTPError: HTTP Error 504: Gateway Time-out <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+https://maps.mail.ru/osm/tools/overpass/api/interpreter try 2: HTTPError: HTTP Error 504: Gateway Timeout <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" lan
+market: 101 from https://maps.mail.ru/osm/tools/overpass/api/interpreter
+https://overpass-api.de/api/interpreter try 1: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 2: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass-api.de/api/interpreter try 3: HTTPError: HTTP Error 502: Bad Gateway # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a short interval, then retry.
+If the request fails again, double the wait time and retry again.
+
+## F
+https://overpass.private.coffee/api/interpreter try 1: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 2: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://overpass.private.coffee/api/interpreter try 3: JSONDecodeError: Expecting value: line 1 column 1 (char 0) 
+https://maps.mail.ru/osm/tools/overpass/api/interpreter try 1: HTTPError: HTTP Error 504: Gateway Timeout <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" lan
+viewpoint: 52 from https://maps.mail.ru/osm/tools/overpass/api/interpreter
+total 6516
