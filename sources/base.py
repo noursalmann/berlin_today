@@ -75,7 +75,12 @@ _FREE_STRONG = __import__("re").compile(
     r"|\bfree\s+(event|concert|screening|show|talk|tour|guided tour|workshop|lecture|reading|"
     r"film|class|session|meetup|party)s?\b"
     r"|\b(is|are|it's)\s+free\b(?!\s+(for|to|of)\b)|\bfor\s+free\b|\bumsonst\s+und\s+draußen\b"
-    r"|\bohne\s+eintritt\b", __import__("re").I)
+    r"|\bohne\s+eintritt\b"
+    r"|\b(teilnahme|kosten)(pauschale|gebühr|beitrag|kosten)?\s*:?\s*(keine|keiner|entfällt|0\s?€|0,00\s?€)\b"
+    r"|\b(die\s+|der\s+|das\s+)?(veranstaltung|teilnahme|lesung|führung|vorführung|konzert|ausstellung|"
+    r"filmvorführung|vortrag|workshop|diskussion|event)\s+(ist|sind)\s+(kostenlos|kostenfrei|gratis|frei)\b" + _NOT_FOR_ALL +
+    r"|\b(the\s+)?(event|participation|entry|admission|talk|screening|concert|workshop)\s+is\s+free(\s+of\s+charge)?\b",
+    __import__("re").I)
 _DONATION_STRONG = __import__("re").compile(
     r"\b(gegen|auf)\s+spende|\bspendenbasi|\bspende\s+(erbeten|erwünscht|willkommen|empfohlen)"
     r"|\bspenden\s+(erbeten|erwünscht|willkommen)|\bum\s+(eine\s+)?spende\s+wird\s+gebeten"

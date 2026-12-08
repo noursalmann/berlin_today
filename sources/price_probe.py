@@ -19,7 +19,7 @@ import urllib.request
 from .base import looks_free, looks_donation, detect_price, _FREE_STRONG
 
 _CACHE = Path(__file__).resolve().parent.parent / "docs" / ".price_cache.json"
-_CACHE_V = 2           # bump to re-check every page after a logic fix
+_CACHE_V = 3           # bump to re-check every page after a logic fix
 _TICKET = re.compile(
     r"\b(tickets?|vorverkauf|vvk\b|abendkasse|karten|admission|eintrittskarten|"
     r"eintritt:? ?\d|ausverkauft|sold out)\b", re.I)

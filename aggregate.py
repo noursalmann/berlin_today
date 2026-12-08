@@ -36,7 +36,8 @@ except Exception:
 from sources.base import Event, dedupe, berlin_status, berlin_district
 from sources import (resident_advisor, ics_feeds, rss_feeds, html_scrapers,
                      directory_feed, price_probe, site_extract, verify,
-                     gratis_in_berlin, classify, her_sites, describe)
+                     gratis_in_berlin, classify, her_sites, describe,
+                     foundation_events)
 from sources.translate import translate_events
 
 ROOT = Path(__file__).parent
@@ -90,6 +91,8 @@ def collect(cfg: dict, ics_list: list[dict], rss_list: list[dict],
     # nights, Philharmonie lunch concerts): read with small dedicated readers.
     if cfg.get("her_sites", True):
         events += _run("her own places", her_sites.fetch)
+    if cfg.get("foundation_events", True):
+        events += _run("foundations (FES, RLS)", lambda: foundation_events.fetch(horizon))
 
     # Sites with no feed at all (the old "manual check" list): discover their
     # programme page and extract events from the HTML.
