@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add tools/osm_places_raw.json
+          git add tools/osm_log.txt tools/osm_places_raw.json 2>/dev/null || git add tools/osm_log.txt
           if git diff --cached --quiet; then echo "No changes."; else
             git commit -m "OSM places snapshot"
             git pull --rebase --autostash -X theirs origin main
