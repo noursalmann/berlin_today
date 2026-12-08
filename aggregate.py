@@ -146,6 +146,34 @@ def _within_budget(e, max_price: float) -> bool:
     return True
 
 
+# Online-only events: the title says so, the "venue" is a link / Zoom / online,
+# or the description says it happens online. "Book online", "articles online"
+# etc. don't count — only wording about where the event itself takes place.
+_ONLINE_TITLE = re.compile(
+    r"\bwebinars?\b|\bonline\b|\bzoom\b|\bvirtual\b(?! reality)|\bvirtuell(?!e realität)|\bdigital(e|es)? (talk|lecture|reading|"
+    r"event|veranstaltung|lesung|vortrag|führung|tour)\b|from home\b|von zu hause|\bvia teams\b|"
+    r"\bgoogle meet\b|\bonline-", re.I)
+_ONLINE_VENUE = re.compile(r"^\s*(online|zoom|virtual|virtuell|digital|internet|web)\b|https?://|"
+                           r"\bzoom\b|google meet|\bteams\b|livestream only", re.I)
+_ONLINE_TEXT = re.compile(
+    r"\b(on|via|over|per|über|auf) (zoom|google meet|ms teams|microsoft teams|teams|jitsi|discord|webex)\b|"
+    r"\bwebinar\b|\bonline[- ](event|only|meeting|session|talk|lecture|course|class|workshop|"
+    r"conversation|book club|reading|seminar|veranstaltung|vortrag|lesung|kurs|treffen)\b|"
+    r"\b(held|takes place|happens|runs|stattfindet|findet) online\b|\bonline statt\b|"
+    r"\bjoin from home\b|\bvon zu hause\b", re.I)
+_ON_SITE = re.compile(r"\bhybrid\b|\bon site\b|\bon-site\b|\bin person\b|\bin-person\b|\bvor ort\b|"
+                      r"\bpräsenz", re.I)
+
+
+def _online_only(e) -> bool:
+    titles = " ".join(filter(None, [e.title, getattr(e, "title_orig", None)]))
+    text = " ".join(filter(None, [getattr(e, "summary", None), e.description]))
+    if _ON_SITE.search(text) or _ON_SITE.search(titles):
+        return False
+    return bool(_ONLINE_TITLE.search(titles) or _ONLINE_VENUE.search(e.venue or "")
+                or _ONLINE_TEXT.search(text))
+
+
 def _upcoming(e, now, window_days: int) -> bool:
     """Keep an event only if it is really happening soon.
 
@@ -326,6 +354,11 @@ def main() -> int:
               and e.audience not in ("kids", "seniors")
               and not (e.audience == "group" and e.kind != "german")]
     not_for_her = before_aud - len(events)
+    # On-site only (her decision, Dec 2026): no webinars, Zoom talks, online clubs.
+    # An event that is on site AND streamed ("hybrid", "on site, also streamed") stays.
+    before_online = len(events)
+    events = [e for e in events if not _online_only(e)]
+    online_only = before_online - len(events)
     events = translate_events(events, enabled=cfg.get("translate", True),
                               budget=int(cfg.get("translate_budget_per_run", 400)))
     events.sort(key=lambda e: e.start)
@@ -361,7 +394,7 @@ def main() -> int:
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Wrote {len(events)} events ({n_rec} recurring, {len(events)-n_rec} one-off), "
           f"{len(always_free)} always-free, {len(manual_check)} manual-check "
-          f"→ {OUT.relative_to(ROOT)}  [dropped {dropped} paid/unknown, {non_berlin} non-Berlin, {stale} past/undated, {notices} not-events, {not_for_her} kids/older people/specific groups/advice; price-probe: {pstats.get('freed',0)} freed / {pstats.get('ticketed',0)+pstats.get('unresolved',0)} dropped of {pstats.get('checked',0)}]")
+          f"→ {OUT.relative_to(ROOT)}  [dropped {dropped} paid/unknown, {non_berlin} non-Berlin, {stale} past/undated, {notices} not-events, {not_for_her} kids/older people/specific groups/advice, {online_only} online-only; price-probe: {pstats.get('freed',0)} freed / {pstats.get('ticketed',0)+pstats.get('unresolved',0)} dropped of {pstats.get('checked',0)}]")
     return 0
 
 

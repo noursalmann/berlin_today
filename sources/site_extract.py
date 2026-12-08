@@ -164,6 +164,16 @@ def parse_jsonld(html: str) -> list[dict]:
         loc = node.get("location") or {}
         if isinstance(loc, list):
             loc = loc[0] if loc else {}
+        # On-site only: skip webinars / online events (Meetup marks them this way).
+        mode = str(node.get("eventAttendanceMode") or "")
+        if "OnlineEventAttendanceMode" in mode or (
+                isinstance(loc, dict) and "VirtualLocation" in str(loc.get("@type") or "")):
+            continue
+        # Berlin only: skip events whose address names another town.
+        a = loc.get("address") if isinstance(loc, dict) else None
+        town = (a.get("addressLocality") or "") if isinstance(a, dict) else ""
+        if town and "berlin" not in town.lower():
+            continue
         venue = loc.get("name") if isinstance(loc, dict) else None
         addr = loc.get("address") if isinstance(loc, dict) else None
         if isinstance(addr, dict):
