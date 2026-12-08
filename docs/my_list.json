@@ -50,7 +50,7 @@
     {
      "label": "Chess",
      "url": "https://www.meetup.com/strangerchess/",
-     "about": "Your list doesn't say where. One option: StrangerChess, a chess meetup for all levels — boards and clocks provided, no registration.",
+     "about": "Place missing. One option: StrangerChess, a chess meetup for all levels — boards and clocks provided, no registration.",
      "when": "Every day, 19:00–22:00 (StrangerChess)",
      "where": "LUZII Café & Deli, Rosa-Luxemburg-Str. 13 (U2 Rosa-Luxemburg-Platz)",
      "cost_missing": "Not stated on their page (it's a café)",
@@ -63,7 +63,7 @@
     },
     {
      "label": "Jazz",
-     "about": "Your list doesn't say where — below are jazz events the site found on Wednesdays.",
+     "about": "Place missing. Below: jazz events on Wednesdays.",
      "match": {
       "titles": [
        "\\bjazz"
@@ -161,7 +161,7 @@
    "items": [
     {
      "label": "Bike training",
-     "about": "Your list doesn't say which group or where."
+     "about": "Group and place missing."
     },
     {
      "label": "Museums",

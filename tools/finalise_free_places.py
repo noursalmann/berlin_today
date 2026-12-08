@@ -68,6 +68,17 @@ LANDMARK_NOTES = {
 SKIP_GALLERY = re.compile(r"shop|goldschmiede|kids|museum of future|zemin|q gallery|colory|palaispopulaire|alfred ehrhardt", re.I)
 SKIP_LIBRARY = {"Kunstbibliothek"}            # reading room needs a card
 HOURS_OK = 0.5
+# Always free = places you'd normally expect to pay for (her rule, 8 Dec 2026):
+# museums, exhibitions, memorials with exhibitions, non-profit art spaces and
+# free activities. No parks, markets, libraries, churches, open-air landmarks
+# or commercial (selling) galleries.
+KEEP_KINDS = {"museum", "memorial", "gallery"}
+OPEN_AIR = {"East Side Gallery", "Denkmal für die ermordeten Juden Europas"}
+NONPROFIT = {"Aedes Gallery", "European Roma Institute for Arts and Culture", "Galerie im Körnerpark", "GEDOK Berlin",
+             "GISELA Freier Kunstraum Lichtenberg", "gr_und", "HilbertRaum", "Kommunale Galerie Berlin",
+             "Kulturhaus Baumschulenweg", "KVOST", "neue Gesellschaft für bildende Kunst (nGbK)",
+             "Neuer Berliner Kunstverein", "Raum für drastische Maßnahmen", "Savvy Contemporary", "Scherben e.V.",
+             "Spore-Haus", "station urbaner kulturen/nGbK Hellersdorf"}
 
 
 def maps(p):
@@ -100,6 +111,8 @@ def main():
     out = []
     for p in rows:
         k, name = p["kind"], p["name"]
+        if k not in KEEP_KINDS or name in OPEN_AIR or (k == "gallery" and name not in NONPROFIT):
+            continue
         ok_site = p.get("site") == "ok"
         hm = p.get("hours_match")
         disp, hours, note = None, p["opening_hours"], None

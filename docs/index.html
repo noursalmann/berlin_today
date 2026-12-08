@@ -12,14 +12,14 @@
      event wears a U-Bahn-style line badge. Everything else is white paper and
      black type, so the badges and "Free" are what the eye finds first. */
   :root{
-    --yellow:#F0D722; --paper:#F2F3F5; --card:#FFFFFF; --black:#000000;
+    --yellow:#F0D722; --paper:#F3F3F1; --card:#FFFFFF; --black:#000000;
     --ink:#232323; --grey:#5E5E63; --line:#DFE0E3; --line2:#C9CACF;
     --free:#0B6B3A; --free-bg:#DDF4E6; --warn:#8A5A00; --warn-bg:#FFF1CC;
     --head:'Bricolage Grotesque','Figtree',system-ui,sans-serif;
     --body:'Figtree',system-ui,-apple-system,sans-serif;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
+  body{margin:0;background:#FFFFFF;color:var(--ink);font-family:var(--body);
        font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   a:hover{text-decoration-thickness:2px}
@@ -69,62 +69,49 @@
   .daybar .d2{font-size:15px;color:var(--grey);font-weight:600}
   .daybar .n{margin-left:auto;font-size:13px;color:var(--grey);font-weight:700}
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
-  .ev{background:var(--card);border:1.5px solid var(--line);border-radius:14px;
-      padding:14px 16px 12px;display:flex;flex-direction:column;gap:9px;height:100%}
-  .ev:hover{border-color:var(--line2)}
-  .ev .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-  .ev .title{font-family:var(--head);font-size:18px;font-weight:600;color:var(--black);line-height:1.22;letter-spacing:-.005em}
-  .ev .title a{text-decoration:none}
-  .ev .title a:hover{text-decoration:underline}
-  .ev .summary{font-size:14px;color:var(--ink);line-height:1.45}
-  .ev .summary.nodesc{color:var(--grey);font-style:italic}
-  .rows{display:grid;grid-template-columns:52px 1fr;gap:4px 10px;align-items:baseline;margin:0}
-  .rows dt{font-size:13px;font-weight:600;color:var(--grey)}
-  .rows dd{margin:0;font-size:14px;color:var(--ink);font-weight:600;line-height:1.4}
-  .rows dd.who{color:var(--warn)}
-  .pill{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px}
-  .pill.free{background:var(--free-bg);color:var(--free)}
-  /* the U-Bahn line badge: one colour per kind of event */
-  .line{display:inline-flex;align-items:center;font-size:12px;font-weight:700;color:#fff;
-        background:var(--c,#555);border-radius:5px;padding:2px 7px;white-space:nowrap;flex:none;line-height:1.35}
-  .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;
-        margin-top:auto;padding-top:9px;border-top:1px solid var(--line)}
-  .src{font-size:12.5px;color:var(--grey);font-weight:500;white-space:nowrap;
-       overflow:hidden;text-overflow:ellipsis}
-  .cal{border:1.5px solid var(--line2);background:none;font:inherit;font-size:12.5px;
-       font-weight:700;color:var(--black);border-radius:999px;padding:3px 11px;cursor:pointer;flex:none}
-  .cal:hover{border-color:var(--black)}
-
+  /* lists, one column per type: the type's colour is the rule under its name */
+  .board{columns:290px;column-gap:36px;margin-top:2px}
+  .board.free{columns:250px;column-gap:32px}
+  .kb{margin:0 0 22px}
+  .kh{display:flex;align-items:center;gap:8px;font-family:var(--head);font-weight:800;font-size:16px;
+      color:var(--black);padding:4px 0 6px;border-bottom:3px solid var(--c);break-after:avoid;break-inside:avoid}
+  .kh .sq{width:12px;height:12px;border-radius:3px;background:var(--c);flex:none}
+  .kh .n{margin-left:auto;font-family:var(--body);font-size:12.5px;font-weight:700;color:var(--grey)}
+  .row{display:grid;grid-template-columns:46px 1fr 24px;gap:0 8px;padding:8px 0 9px;
+       border-bottom:1px solid var(--line);break-inside:avoid}
+  .row .t{font-weight:800;font-size:13.5px;color:var(--black);font-variant-numeric:tabular-nums;padding-top:1px}
+  .ti{font-weight:700;font-size:15px;color:var(--black);text-decoration:none;line-height:1.3}
+  a.ti:hover{text-decoration:underline}
+  .row .m,.prow .m{font-size:13px;color:var(--grey);font-weight:500;margin-top:2px;line-height:1.4}
+  .row .m b{color:var(--ink);font-weight:700}
+  .row .m b.free,.row .m .free{color:var(--free)}
+  .row .m .who{color:var(--warn);font-weight:700}
+  .row .m a,.prow .m a{color:var(--grey);text-decoration:underline;text-decoration-color:var(--line2)}
+  .row .d{font-size:13.5px;color:var(--ink);margin-top:3px;line-height:1.42;
+          display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .row .cal{border:none;background:none;color:var(--grey);cursor:pointer;padding:1px;border-radius:5px;
+            width:24px;height:24px;display:flex;align-items:center;justify-content:center}
+  .row .cal:hover{color:var(--black);background:var(--paper)}
+  .row.mine .t{color:#A87A00}
+  .row .miss{color:var(--warn);font-weight:700}
+  .row .nx{font-size:13px;margin-top:3px}
+  .row .nx a{color:var(--black);font-weight:700;text-decoration:none}
+  .row .nx a:hover{text-decoration:underline}
+  .row .nx .v{color:var(--grey)}
+  .prow{display:grid;grid-template-columns:9px 1fr;gap:0 10px;padding:6px 0 7px;border-bottom:1px solid var(--line);break-inside:avoid}
+  .prow .ti{font-size:14.5px}
+  .dot{width:9px;height:9px;border-radius:50%;margin-top:6px;border:1.5px solid var(--line2)}
+  .dot.open{background:#14A85A;border-color:#14A85A}
+  .dot.closed{background:transparent}
   .more{margin:12px 0 2px;border:1.5px solid var(--line2);background:var(--card);font:inherit;
         font-weight:700;font-size:14px;color:var(--black);border-radius:999px;
         padding:9px 14px;cursor:pointer;width:100%}
   .more:hover{border-color:var(--black)}
 
   /* always free */
-  .badge{font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;white-space:nowrap}
-  .badge.open{background:var(--free-bg);color:var(--free)}
-  .badge.closed{background:#EEE;color:var(--grey)}
-  .place{background:var(--card);border:1.5px solid var(--line);border-radius:14px;
-         padding:12px 15px;display:flex;flex-direction:column;gap:6px}
-  .place .pr{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-  .place .nm{font-family:var(--head);font-size:17px;font-weight:600;color:var(--black);text-decoration:none;line-height:1.25}
-  .place .nm:hover{text-decoration:underline}
-  .place .what{font-size:14px;color:var(--ink)}
-  .place .meta{display:grid;grid-template-columns:52px 1fr;gap:3px 10px;font-size:14px}
-  .place .meta span:nth-child(odd){color:var(--grey);font-weight:600;font-size:13px}
-  .place .meta span:nth-child(even){font-weight:600}
-  .place .bot{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:auto;padding-top:4px}
-  .place .bot a.cal{text-decoration:none}
 
   /* her own list, shown inside the normal tabs */
   .star{font-size:12.5px;font-weight:700;color:var(--warn);white-space:nowrap}
-  .ev.mine{border-color:#E9C84A;background:#FFFCEB}
-  .rows dd.miss{color:var(--warn);font-weight:700}
-  .rows dd .nx{display:block}
-  .rows dd .nx a{text-decoration:none;font-weight:700;color:var(--black)}
-  .rows dd .nx a:hover{text-decoration:underline}
-  .rows dd .nx .v{color:var(--grey);font-weight:500}
   .mrow.my{align-items:baseline}
   .mrow.my>a,.mrow.my>.nm2{flex:none;max-width:48%}
   .mrow .mr{flex:1;min-width:0;text-align:right;display:flex;flex-direction:column;gap:1px}
@@ -143,7 +130,6 @@
   .state{font-size:15px;color:var(--grey);padding:44px 4px;max-width:52ch}
   .state b{display:block;color:var(--black);font-family:var(--head);font-size:22px;margin-bottom:6px}
   @media (max-width:620px){
-    .grid{grid-template-columns:1fr}
     .controls{position:static}
     .tablist,.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
                     margin:0 calc(-1*clamp(16px,3vw,32px));padding:2px clamp(16px,3vw,32px)}
@@ -206,7 +192,7 @@ const WHO={group:"A specific group",women:"Women only",men:"Men only"};
 const DOW3=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 const DOWFULL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 const _DOWMAP={su:0,mo:1,tu:2,we:3,th:4,fr:5,sa:6};
-const PER_DAY=8;
+const PER_DAY=40;
 
 const state={tab:"today",kinds:new Set(),q:"",expanded:new Set()};
 let DATA={events:[],always_free:[],manual_check:[]};
@@ -232,46 +218,46 @@ function recurDows(ev){
   return found.length?found:[new Date(ev.start).getDay()];
 }
 
-/* ---------------- card ---------------- */
-function card(ev,opts){
+/* ---------------- one event = one row in a list ---------------- */
+const CAL_SVG=`<svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 8h15M6.5 2.5v3M13.5 2.5v3M10 10.5v4.5M7.75 12.75h4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+function costTxt(ev){
+  if(ev.is_free===true)return `<b class="free">${ev.price&&/donat|spende/i.test(ev.price)?esc(ev.price):"Free"}</b>`;
+  return ev.price?`<b>${esc(ev.price)}</b>`:"";
+}
+function row(ev,opts){
   opts=opts||{};
   const allDay=(ev.date_source||"").endsWith("allday");
   const at=opts.when||ev.start;
-  const to=(!allDay&&!opts.when&&!ev._moved&&ev.end)?` – ${bTime(ev.end)}`:"";
-  const when=allDay?(ev.date_source==="daypage-allday"?"Times on the event page":"All day")
-                  :`${bTime(at)}${to}`;
-  const whereTxt=[ev.venue,ev.area].filter(Boolean).map(esc).join(", ");
-  const where=whereTxt?`<dt>Where</dt><dd>${whereTxt}</dd>`:"";
-  const cost=ev.is_free===true?`<dd><span class="pill free">${ev.price&&/donat|spende/i.test(ev.price)?esc(ev.price):"Free"}</span></dd>`
-            :(ev.price?`<dd>${esc(ev.price)}</dd>`:`<dd>On the event page</dd>`);
+  const to=(!allDay&&!opts.when&&!ev._moved&&ev.end)?`–${bTime(ev.end)}`:"";
+  const time=allDay?"All day":bTime(at);
   const cad=ev.recurrence||"Regularly";
-  const repeats=((ev.recurring||ev.recurrence)&&!(opts.inDayGroup&&/^Every week\b/.test(cad)))
-    ?`<dt>Repeats</dt><dd>${esc(cad)}</dd>`:"";
-  const who=(ev.audience&&ev.audience!=="everyone"&&WHO[ev.audience])
-    ?`<dt>Who</dt><dd class="who">${WHO[ev.audience]}</dd>`:"";
-  const k=KIND[kindOf(ev)];
+  const meta=[costTxt(ev),
+    [ev.venue,ev.area].filter(Boolean).map(esc).join(", "),
+    to?`until ${esc(to.slice(1))}`:"",
+    ev.date_source==="daypage-allday"?"times on the event page":"",
+    ((ev.recurring||ev.recurrence)&&!(opts.inDayGroup&&/^Every week\b/.test(cad)))?esc(cad):"",
+    (ev.audience&&ev.audience!=="everyone"&&WHO[ev.audience])?`<span class="who">${WHO[ev.audience]}</span>`:""
+  ].filter(Boolean).join(" · ");
   const tip=ev.title_orig?` title="Original: ${esc(ev.title_orig)}"`:"";
-  const title=ev.url?`<a href="${esc(ev.url)}" target="_blank" rel="noopener"${tip}>${esc(ev.title)}</a>`
-                    :`<span${tip}>${esc(ev.title)}</span>`;
   const lm=listMatch(ev);
-  return `<article class="ev">
-    <div class="top"><div class="title">${title}</div><span class="line" style="--c:${k.c}">${esc(k.label)}</span></div>
-    ${ev.summary?`<div class="summary">${esc(ev.summary)}</div>`
-                :`<div class="summary nodesc">No description yet. Open the title for details.</div>`}
-    <dl class="rows">
-      <dt>When</dt><dd>${when}</dd>
-      ${repeats}
-      ${where}
-      <dt>Cost</dt>${cost}
-      ${who}
-    </dl>
-    <div class="foot">
-      <span class="src">${lm?`<span class="star">★ ${esc(lm.label)}</span>, `:""}from ${esc((ev.source||"").replace(/^cal:|^rss:|^web:|^gib:/,""))}</span>
-      <button class="cal" type="button" data-ics="${esc(ev.id||"")}"${ev._moved?` data-when="${esc(ev.start)}"`:""}>Add to calendar</button>
-    </div>
-  </article>`;
+  const star=lm?`<span class="star" title="${esc(lm.label)}">★ </span>`:"";
+  const title=ev.url?`<a class="ti" href="${esc(ev.url)}" target="_blank" rel="noopener"${tip}>${esc(ev.title)}</a>`
+                    :`<span class="ti"${tip}>${esc(ev.title)}</span>`;
+  return `<div class="row"><span class="t">${time}</span>
+    <div class="b"><div>${star}${title}</div>${meta?`<div class="m">${meta}</div>`:""}${ev.summary?`<div class="d">${esc(ev.summary)}</div>`:""}</div>
+    <button class="cal" type="button" title="Add to calendar" aria-label="Add ${esc(ev.title)} to calendar" data-ics="${esc(ev.id||"")}"${ev._moved?` data-when="${esc(ev.start)}"`:""}>${CAL_SVG}</button>
+  </div>`;
 }
-const grid=html=>`<div class="grid">${html}</div>`;
+/* a day = its events as lists, one column per type */
+function board(list,inDayGroup,extra){
+  const by=new Map();
+  for(const ev of list){const k=kindOf(ev);if(!by.has(k))by.set(k,[]);by.get(k).push(ev);}
+  let h=`<div class="board">`;
+  if(extra&&extra.length)h+=`<section class="kb" style="--c:#C99A00"><div class="kh"><span class="sq"></span>★ Starred<span class="n">${extra.length}</span></div>${extra.join("")}</section>`;
+  for(const [id] of KINDS){const evs=by.get(id);if(!evs)continue;const k=KIND[id];
+    h+=`<section class="kb" style="--c:${k.c}"><div class="kh"><span class="sq"></span>${esc(k.label)}<span class="n">${evs.length}</span></div>${evs.map(ev=>row(ev,{inDayGroup})).join("")}</section>`;}
+  return h+`</div>`;
+}
 function dayBlock(key,label,sub,list,inDayGroup,extra){
   extra=extra||[];
   const open=state.expanded.has(key);
@@ -279,7 +265,7 @@ function dayBlock(key,label,sub,list,inDayGroup,extra){
   const total=list.length+extra.length;
   let h=`<div class="daybar"><span class="d1">${esc(label)}</span>`
       +(sub?`<span class="d2">${esc(sub)}</span>`:"")+`<span class="n">${total}</span></div>`;
-  h+=grid(extra.join("")+shown.map(ev=>card(ev,{inDayGroup})).join(""));
+  h+=board(shown,inDayGroup,extra);
   if(total>PER_DAY)
     h+=`<button class="more" data-exp="${esc(key)}">${open?"Show fewer":`Show all ${total}`}</button>`;
   return h;
@@ -373,33 +359,30 @@ function coveredByRegular(it,dow){
   return !!it.match&&DATA.events.some(ev=>isWeekly(ev)&&recurDows(ev).includes(dow)&&itemMatches(compileItem(it),ev));
 }
 function listCard(it,dow,todayISO){
-  const name=it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>`:esc(it.label);
-  const miss=t=>`<dd class="miss">${esc(t)}</dd>`;
+  const name=it.url?`<a class="ti" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.label)}</a>`:`<span class="ti">${esc(it.label)}</span>`;
+  const miss=t=>`<span class="miss">${esc(t)}</span>`;
   const got=nextDates(it,dow,3);
   const nx=got.list.filter(ev=>!todayISO||bDate(ev.start)!==todayISO);
   const day=DOWFULL[dow];
-  // with real dates below, each date carries its own place and price
-  const when=it.when?`<dd>${esc(it.when)}</dd>`
-            :nx.length?(got.anyDay?miss(`Nothing found on a ${day} — other dates below`):`<dd>${day}s — dates below</dd>`)
-            :miss(`${day} — time ${MISSING.toLowerCase()}`);
-  const where=it.where?(it.tab?`<dd><a href="#" data-gotab="${esc(it.tab)}">${esc(it.where)}</a></dd>`:`<dd>${esc(it.where)}</dd>`)
-             :(it.where_missing?miss(it.where_missing):nx.length?"":miss(MISSING));
-  const cost=it.cost?`<dd>${esc(it.cost)}</dd>`:it.tab?`<dd class="free">Free</dd>`
-            :(it.cost_missing?miss(it.cost_missing):nx.length?"":miss(MISSING));
-  const link=(it.url||it.tab||nx.length)?"":`<dt>Link</dt>${miss(MISSING)}`;
-  const next=nx.length?`<dt>${got.anyDay?"Other days":"Next"}</dt><dd>${nx.map(ev=>{
+  const when=it.when?esc(it.when)
+            :nx.length?(got.anyDay?miss(`Nothing on a ${day}, other dates below`):"")
+            :miss(`Time ${MISSING.toLowerCase()}`);
+  const where=it.where?(it.tab?`<a href="#" data-gotab="${esc(it.tab)}">${esc(it.where)}</a>`:esc(it.where))
+             :(it.where_missing?miss(it.where_missing):nx.length?"":miss(`Place ${MISSING.toLowerCase()}`));
+  const cost=it.cost?esc(it.cost):it.tab?`<b class="free">Free</b>`
+            :(it.cost_missing?miss(it.cost_missing):nx.length?"":miss(`Price ${MISSING.toLowerCase()}`));
+  const link=(it.url||it.tab||nx.length)?"":miss(`Link ${MISSING.toLowerCase()}`);
+  const meta=[cost,where,when,link].filter(Boolean).join(" · ");
+  const next=nx.map(ev=>{
       const allDay=(ev.date_source||"").endsWith("allday");
       const t=`${DOW3[new Date(ev.start).getDay()]} ${bDateL(ev.start)}${allDay?"":", "+bTime(ev.start)}`;
       const ti=ev.url?`<a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.title)}</a>`:esc(ev.title);
-      const cost=ev.is_free===true?(ev.price&&/donat/i.test(ev.price)?ev.price:"free"):(/not listed/i.test(ev.price||"")?"":(ev.price||""));
-      const bits=[ev.venue,cost].filter(Boolean).map(esc).join(" · ");
-      return `<span class="nx">${esc(t)} · ${ti}${bits?` <span class="v">· ${bits}</span>`:""}</span>`;}).join("")}</dd>`:"";
-  return `<article class="ev mine">
-    <div class="title">${name}</div>
-    ${it.about?`<div class="summary">${esc(it.about)}</div>`:""}
-    <dl class="rows"><dt>When</dt>${when}${where?`<dt>Where</dt>${where}`:""}${cost?`<dt>Cost</dt>${cost}`:""}${link}${next}</dl>
-    <div class="foot"><span class="src"><span class="star">★ Your list</span></span></div>
-  </article>`;
+      const c=ev.is_free===true?(ev.price&&/donat/i.test(ev.price)?ev.price:"free"):(/not listed/i.test(ev.price||"")?"":(ev.price||""));
+      const bits=[ev.venue,c].filter(Boolean).map(esc).join(", ");
+      return `<div class="nx">${esc(t)}: ${ti}${bits?` <span class="v">(${bits})</span>`:""}</div>`;}).join("");
+  return `<div class="row mine"><span class="t">${it.when&&/\d{1,2}[:.]\d{2}/.test(it.when)?esc(it.when.match(/\d{1,2}[:.]\d{2}/)[0].replace(".",":")):"★"}</span>
+    <div class="b"><div>${name}</div>${meta?`<div class="m">${meta}</div>`:""}${it.about?`<div class="d">${esc(it.about)}</div>`:""}${next}</div><span></span>
+  </div>`;
 }
 /* cards for her items on a weekday; in Today, skip items already on today's list */
 function listCardsFor(dow,todayISO){
@@ -412,7 +395,7 @@ function listCardsFor(dow,todayISO){
   }).map(it=>listCard(it,dow,todayISO));
 }
 /* her events first, then by time */
-/* order: what your list names for that weekday, then other matches from your list, then the rest */
+/* order: starred items named for that weekday, then other starred matches, then the rest */
 function listRank(ev,dow){
   if(!listMatch(ev))return 0;
   const d=dow==null?new Date(ev.start).getDay():dow;
@@ -457,7 +440,7 @@ function viewRegular(){
     if(!list.length&&!mine.length)continue;
     list.sort(mineFirst((a,b)=>bTime(a.start).localeCompare(bTime(b.start)),d));
     h+=dayBlock("r-"+d,`Every ${DOWFULL[d]}`,"",list,true,mine);}
-  setCount(regs.length,"weekly regulars"+(mineN?` + ${mineN} from your list`:""));
+  setCount(regs.length+mineN,"weekly regulars");
   if(!regs.length&&!mineN)return empty("No regulars","Nothing matches.");
   return h;
 }
@@ -465,7 +448,7 @@ function viewRegular(){
    an "Open now" switch; hours are written out in full on every card. */
 const PLACE_KINDS=[
   ["museum","Museums","#224F86"],["memorial","Memorials & history","#5E5E63"],
-  ["gallery","Galleries & art spaces","#7A5A9C"],["park","Parks & gardens","#16683D"],
+  ["gallery","Art spaces","#7A5A9C"],["park","Parks & gardens","#16683D"],
   ["church","Churches","#7E5330"],["library","Libraries","#3A73A0"],
   ["market","Markets","#B65508"],["landmark","Landmarks & views","#C93A17"]];
 const PKIND=Object.fromEntries(PLACE_KINDS.map(([id,label,c])=>[id,{label,c}]));
@@ -487,17 +470,24 @@ function hoursLines(oh){
      .replace(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\b/,"$2 $1")
      .replace(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/,m=>m));
 }
-function placeCard(p){
-  const k=PKIND[pkindOf(p)], os=openState(p.opening_hours);
-  const badge=os?`<span class="badge ${os.cls}">${os.text}</span>`:"";
-  const where=[p.address,p.area].filter(Boolean).map(esc).join(", ");
-  const hrs=hoursLines(p.opening_hours).map(esc).join("<br>");
-  return `<div class="place">
-    <div class="pr"><a class="nm" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a><span class="line" style="--c:${k.c}">${esc(k.label)}</span></div>
-    ${p.note?`<div class="what">${esc(p.note)}</div>`:""}
-    <div class="meta">${where?`<span>Where</span><span>${where}</span>`:""}${hrs?`<span>Hours</span><span>${hrs}</span>`:""}</div>
-    ${(badge||p.map)?`<div class="bot">${badge}${p.map?`<a class="cal" href="${esc(p.map)}" target="_blank" rel="noopener">Map</a>`:""}</div>`:""}
-  </div>`;
+/* today's hours for a place, e.g. "10:00–18:00", "closed today", "open 24 hours" */
+function todayHours(oh){
+  const r=ohToday(oh);
+  if(!r)return null;
+  if(r.allDay)return "open 24 hours";
+  if(!r.iv||!r.iv.length)return "closed today";
+  const f=m=>`${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;
+  return "today "+r.iv.map(([a,b])=>`${f(a)}–${b>=1440?"24:00":f(b)}`).join(", ");
+}
+function placeRow(p){
+  const os=openState(p.opening_hours), th=todayHours(p.opening_hours);
+  const full=hoursLines(p.opening_hours).join("\n");
+  const area=p.area||"";
+  const where=p.map?`<a href="${esc(p.map)}" target="_blank" rel="noopener" title="Open map">${esc(area||"Map")}</a>`:esc(area);
+  const tip=[p.note,full].filter(Boolean).join("\n\n");
+  return `<div class="prow"><span class="dot ${os?os.cls:""}" title="${os?esc(os.text):""}"></span>
+    <div><a class="ti" href="${esc(p.url||p.map||"#")}" target="_blank" rel="noopener" title="${esc(tip)}">${esc(p.name)}</a>
+    <div class="m">${[where,th?esc(th):esc(hoursLines(p.opening_hours)[0]||"")].filter(Boolean).join(" · ")}</div></div></div>`;
 }
 function freeChips(){
   const box=document.getElementById("cats");box.innerHTML="";
@@ -516,13 +506,12 @@ function viewFree(){
     &&(!state.q||[p.name,p.area,p.address,p.note,PKIND[pkindOf(p)].label].filter(Boolean).join(" ").toLowerCase().includes(state.q)));
   setCount(rows.length,rows.length===1?"free place":"free places");
   if(!rows.length)return empty("Nothing here","No places match. Turn off a filter or clear the search.");
-  const order=Object.fromEntries(PLACE_KINDS.map(([id],i)=>[id,i]));
-  rows.sort((a,b)=>(order[pkindOf(a)]-order[pkindOf(b)])||a.name.localeCompare(b.name,"de"));
-  let h="",cur=null,buf=[];
-  const flush=()=>{if(buf.length)h+=`<div class="daybar"><span class="d1">${esc(PKIND[cur].label)}</span><span class="n">${buf.length}</span></div><div class="grid">${buf.join("")}</div>`;buf=[];};
-  for(const p of rows){const k=pkindOf(p);if(k!==cur){flush();cur=k;}buf.push(placeCard(p));}
-  flush();
-  return h;
+  const by=new Map();for(const p of rows){const k=pkindOf(p);if(!by.has(k))by.set(k,[]);by.get(k).push(p);}
+  let h=`<div class="board free">`;
+  for(const [id,label,c] of PLACE_KINDS){const ps=by.get(id);if(!ps)continue;
+    ps.sort((a,b)=>a.name.localeCompare(b.name,"de"));
+    h+=`<section class="kb" style="--c:${c}"><div class="kh"><span class="sq"></span>${esc(label)}<span class="n">${ps.length}</span></div>${ps.map(placeRow).join("")}</section>`;}
+  return h+`</div>`;
 }
 /* her sources, as she grouped them, with what the site has from each — or what is missing */
 function mySourceRows(){
@@ -554,7 +543,7 @@ function viewManual(){
   if(!rows.length&&!nMine)return empty("Nothing to check","No sites match.");
   let h="";
   if(nMine){
-    h+=`<div class="sect">★ Your list</div>`;
+    h+=`<div class="sect">★ Starred</div>`;
     for(const [g,items] of mine){
       h+=`<div class="mgroup">${esc(g)}</div><div class="mlist">`+items.map(myRow).join("")+`</div>`;
     }
@@ -590,24 +579,21 @@ function berlinNow(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/B
 const _MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
 const _MONRX="(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)";
 function _inRange(x,a,b,n){return a<=b?(x>=a&&x<=b):(x>=a||x<=b);}
-function openState(oh){
+/* what today's rules say: {allDay} | {iv:[[from,to],…]} (empty = closed) | null if unreadable */
+function ohToday(oh){
   if(!oh)return null;
   try{let s=oh.trim().replace(/(\d{2}:\d{2})\s*,\s*(?=(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g,"$1; ");
-    if(/^24\/7$/.test(s))return{cls:"open",text:"Open now"};
+    if(/^24\/7$/.test(s))return{allDay:true};
     const now=berlinNow();let applies=false,iv=null,unknown=false;
     for(let rule of s.split(";")){rule=rule.trim();if(!rule)continue;
-      // month or date selector
       let m=rule.match(new RegExp(`^(${_MONRX})(?:\\s+(\\d{1,2}))?(?:\\s*-\\s*(${_MONRX})?\\s*(\\d{1,2})?)?\\s*:?\\s+(.*)$`,"i"));
       if(m&&!/^(Mo|Tu|We|Th|Fr|Sa|Su)\b/.test(rule)){
-        const m1=_MON[m[1].toLowerCase()],m2=m[3]?_MON[m[3].toLowerCase()]:(m[4]&&!m[2]?m1:m1);
-        if(m[2]){ // date or date range
-          const d1=+m[2],d2=m[4]?+m[4]:d1,mEnd=m[3]?m2:m1;
-          const cur=now.month*100+now.day,from=m1*100+d1,to=mEnd*100+d2;
-          if(!_inRange(cur,from,to))continue;
-        } else if(!_inRange(now.month,m1,m[3]?m2:m1))continue;
+        const m1=_MON[m[1].toLowerCase()],m2=m[3]?_MON[m[3].toLowerCase()]:m1;
+        if(m[2]){const d1=+m[2],d2=m[4]?+m[4]:d1;
+          if(!_inRange(now.month*100+now.day,m1*100+d1,m2*100+d2))continue;
+        } else if(!_inRange(now.month,m1,m2))continue;
         rule=m[5].trim();
       }
-      // weekday selector (missing = every day)
       let days=null;const w=rule.match(/^((?:Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:\s*[-,]\s*(?:Mo|Tu|We|Th|Fr|Sa|Su|PH))*)\s*:?\s*(.*)$/);
       if(w){days=new Set();let onlyPH=true;
         for(const part of w[1].split(",")){const r=part.trim().match(/^(Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:\s*-\s*(Mo|Tu|We|Th|Fr|Sa|Su))?$/);if(!r||r[1]==="PH")continue;onlyPH=false;
@@ -616,16 +602,24 @@ function openState(oh){
         if(onlyPH)continue;rule=w[2].trim();}
       if(days&&!days.has(now.dow))continue;
       if(/^(off|closed)$/i.test(rule)){applies=true;iv=[];continue;}
+      if(/^24\/7$/.test(rule)){applies=true;iv=[[0,1440]];continue;}
       const spans=[];let ok=true;
       for(const tr of rule.split(",")){const t=tr.trim().match(/^(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})\+?$/);if(!t){ok=false;break;}
         spans.push([(+t[1])*60+(+t[2]),(+t[3])*60+(+t[4])]);}
       if(!ok){unknown=true;continue;}
       applies=true;iv=spans;
     }
-    if(!applies)return unknown?null:{cls:"closed",text:"Closed now"};
-    if((iv||[]).some(([a,b])=>b>a?(now.mins>=a&&now.mins<b):(now.mins>=a||now.mins<b)))return{cls:"open",text:"Open now"};
-    return{cls:"closed",text:"Closed now"};
+    if(!applies)return unknown?null:{iv:[]};
+    if(iv.length===1&&iv[0][0]===0&&iv[0][1]>=1440)return{allDay:true};
+    return{iv,now:now.mins};
   }catch(e){return null;}
+}
+function openState(oh){
+  const r=ohToday(oh);if(!r)return null;
+  if(r.allDay)return{cls:"open",text:"Open now"};
+  const mins=r.now!=null?r.now:berlinNow().mins;
+  if(r.iv.some(([a,b])=>b>a?(mins>=a&&mins<b):(mins>=a||mins<b)))return{cls:"open",text:"Open now"};
+  return{cls:"closed",text:"Closed now"};
 }
 
 /* ---------------- calendar export ---------------- */
