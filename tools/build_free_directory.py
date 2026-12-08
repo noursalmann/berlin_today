@@ -5,6 +5,7 @@ exhibitions, memorials with exhibitions, non-profit art spaces and free
 activities. Sources, each checked on the place's own website:
   tools/portal_free_museums.tsv  – museumsportal-berlin.de, filter "Eintritt frei"
   tools/free_places_extra.tsv    – district galleries, art spaces, activities
+  tools/galleries.tsv            – INDEX Berlin + berliner-galerien.de (galleries, art spaces)
   tools/free_places_checked.json – non-profit art spaces from OpenStreetMap whose
                                    own sites show the same hours (see NONPROFIT)
 """
@@ -14,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from sources.base import berlin_district  # noqa: E402
 OUT = ROOT / "free_places.json"
 NONPROFIT = {"Aedes Gallery", "European Roma Institute for Arts and Culture", "Galerie im Körnerpark", "GEDOK Berlin",
              "GISELA Freier Kunstraum Lichtenberg", "gr_und", "HilbertRaum", "Kommunale Galerie Berlin",
@@ -41,13 +43,15 @@ def tsv(path):
         if not line.strip() or line.startswith("#"):
             continue
         k, name, street, zipc, area, lat, lon, url, oh, note = [x.strip() for x in line.split("|")]
-        out.append({"name": name, "kind": k, "address": f"{street}, {zipc}", "area": area or None,
+        addr = f"{street}, {zipc}" if zipc else street
+        out.append({"name": name, "kind": k, "address": addr, "area": area or (berlin_district(addr, "") if zipc else None),
                     "opening_hours": oh, "url": url, "map": maps(lat, lon, street, zipc), "note": note})
     return out
 
 
 def main():
-    places = tsv(ROOT / "tools" / "portal_free_museums.tsv") + tsv(ROOT / "tools" / "free_places_extra.tsv")
+    places = (tsv(ROOT / "tools" / "portal_free_museums.tsv") + tsv(ROOT / "tools" / "free_places_extra.tsv")
+              + tsv(ROOT / "tools" / "galleries.tsv"))
     checked = json.loads((ROOT / "tools" / "free_places_checked.json").read_text("utf-8"))
     for p in checked:
         if p["name"] in NONPROFIT:
@@ -57,7 +61,7 @@ def main():
                            "map": maps(p.get("lat"), p.get("lon"), p.get("address") or "", ""), "note": NOTES.get(p["name"], "")})
     seen, final = set(), []
     for p in places:
-        key = re.sub(r"[^a-z]", "", p["name"].lower())[:18]
+        key = re.sub(r"[^a-z0-9]", "", (p["name"] + (p.get("address") or "")[:6]).lower())
         if key in seen:
             continue
         seen.add(key)

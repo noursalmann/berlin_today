@@ -1,0 +1,1462 @@
+[
+ {
+  "name": "Bärenzwinger",
+  "url": "https://www.indexberlin.com/venues/list/208/barenzwinger",
+  "lat": "52.512816",
+  "lon": "13.414473",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.baerenzwinger.berlin",
+  "addr": null,
+  "desc": "Bärenzwinger // im Köllnischen Park Mitte 10179 Berlin // www.baerenzwinger.berlin"
+ },
+ {
+  "name": "BASTIAN",
+  "url": "https://www.indexberlin.com/venues/list/767/bastian",
+  "lat": "52.4539501",
+  "lon": "13.2717085",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–5pm",
+  "web": "http://www.bastian-gallery.com",
+  "addr": null,
+  "desc": "BASTIAN // Taylorstr. 1 Dahlem 14195 Berlin // www.bastian-gallery.com"
+ },
+ {
+  "name": "Galerie Guido W. Baudach",
+  "url": "https://www.indexberlin.com/venues/list/492/galerie-guido-w-baudach",
+  "lat": "52.50080490",
+  "lon": "13.36298370",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm Winter break from December 23, 2026 until January 9, 2027.",
+  "web": "http://www.guidowbaudach.com",
+  "addr": null,
+  "desc": "Galerie Guido W. Baudach // Pohlstr. 67 Tiergarten 10785 Berlin // www.guidowbaudach.com"
+ },
+ {
+  "name": "Berlinische Galerie",
+  "url": "https://www.indexberlin.com/venues/list/883/berlinische-galerie",
+  "lat": "52.50347900",
+  "lon": "13.39822674",
+  "hours": "Opening Hours: Wednesday–Monday 10am–6pm",
+  "web": "http://www.berlinischegalerie.de",
+  "addr": null,
+  "desc": "Berlinische Galerie // Alte Jakobstr. 124-128 Kreuzberg 10969 Berlin // www.berlinischegalerie.de"
+ },
+ {
+  "name": "Between Bridges Residency Space",
+  "url": "https://www.indexberlin.com/venues/list/38791/between-bridges-residency-space",
+  "lat": "52.5032922",
+  "lon": "13.3454915",
+  "hours": "Opening Hours: Friday–Saturday 12–6pm by appointment",
+  "web": "https://www.betweenbridges.net/de",
+  "addr": null,
+  "desc": "Between Bridges Residency Space // Keithstr. 15 Schöneberg 10787 Berlin // https://www.betweenbridges.net/de"
+ },
+ {
+  "name": "Boros Collection",
+  "url": "https://www.indexberlin.com/venues/list/740/boros-collection",
+  "lat": "52.52333450",
+  "lon": "13.38388920",
+  "hours": "Opening Hours: Check website for further information.",
+  "web": "http://www.sammlung-boros.de",
+  "addr": null,
+  "desc": "Boros Collection // Bunker, Reinhardtstr. 20 Mitte 10117 Berlin // www.sammlung-boros.de"
+ },
+ {
+  "name": "Galerie Isabella Bortolozzi",
+  "url": "https://www.indexberlin.com/venues/list/869/galerie-isabella-bortolozzi",
+  "lat": "52.50547028",
+  "lon": "13.36555958",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm and by appointment.",
+  "web": "http://www.bortolozzi.com",
+  "addr": null,
+  "desc": "Galerie Isabella Bortolozzi // Schöneberger Ufer 61 Tiergarten 10785 Berlin // www.bortolozzi.com"
+ },
+ {
+  "name": "BQ",
+  "url": "https://www.indexberlin.com/venues/list/720/bq",
+  "lat": "52.52625656",
+  "lon": "13.41214371",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.bqberlin.de",
+  "addr": null,
+  "desc": "BQ // Weydingerstr. 10 Mitte 10178 Berlin // www.bqberlin.de"
+ },
+ {
+  "name": "Galerie Buchholz",
+  "url": "https://www.indexberlin.com/venues/list/779/galerie-buchholz",
+  "lat": "52.50070953",
+  "lon": "13.32664967",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm Special Opening Hours during Gallery Weekend Berlin: May 2: 11am–6pm May 3: 11am–6pm",
+  "web": "http://www.galeriebuchholz.de",
+  "addr": null,
+  "desc": "Galerie Buchholz // Fasanenstr. 30/31 Charlottenburg 10719 Berlin // www.galeriebuchholz.de"
+ },
+ {
+  "name": "Buchmann Galerie",
+  "url": "https://www.indexberlin.com/venues/list/867/buchmann-galerie",
+  "lat": "52.50717163",
+  "lon": "13.39266968",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm In August, the gallery will be open by appointment only.",
+  "web": "http://www.buchmanngalerie.com",
+  "addr": null,
+  "desc": "Buchmann Galerie // Charlottenstr. 13 / Buchmann Box – Charlottenstr. 75 Mitte 10969 Berlin // www.buchmanngalerie.com"
+ },
+ {
+  "name": "Bureau Mueller @ FMP",
+  "url": "https://www.indexberlin.com/venues/list/331/bureau-mueller-fmp",
+  "lat": "52.5127354",
+  "lon": "13.4401668",
+  "hours": "Opening Hours: Saturday 12–6pm and by appointment Special opening hours Berlin Art Week 2026, September 9 – September 12, open 12 noon – 6 p.m.",
+  "web": "http://www.fmp-label.de",
+  "addr": null,
+  "desc": "Bureau Mueller @ FMP // FMP-Publishing // Franz-Mehring-Platz 1 // Erdgeschoß, Raum: 012 Friedrichshain 10243 Berlin // www.fmp-label.de"
+ },
+ {
+  "name": "C/O Berlin",
+  "url": "https://www.indexberlin.com/venues/list/835/c-o-berlin",
+  "lat": "52.50662994",
+  "lon": "13.33067036",
+  "hours": "Opening Hours: Monday–Sunday 11am–8pm",
+  "web": "http://www.co-berlin.org",
+  "addr": null,
+  "desc": "C/O Berlin // Hardenbergstr. 22-24 Charlottenburg 10623 Berlin // www.co-berlin.org // please visit the website for further program"
+ },
+ {
+  "name": "Capitain Petzel",
+  "url": "https://www.indexberlin.com/venues/list/777/capitain-petzel",
+  "lat": "52.51998138",
+  "lon": "13.42533970",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.capitainpetzel.de",
+  "addr": null,
+  "desc": "Capitain Petzel // Karl-Marx-Allee 45 Mitte 10178 Berlin // www.capitainpetzel.de"
+ },
+ {
+  "name": "carlier | gebauer",
+  "url": "https://www.indexberlin.com/venues/list/975/carlier-gebauer",
+  "lat": "52.50582123",
+  "lon": "13.39387989",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.carliergebauer.com",
+  "addr": null,
+  "desc": "carlier | gebauer  // Markgrafenstr. 67 Kreuzberg 10969 Berlin // www.carliergebauer.com // Winter break: December 23, 2023 until January 8, 2024."
+ },
+ {
+  "name": "CCA Berlin – Center for Contemporary Arts",
+  "url": "https://www.indexberlin.com/venues/list/20964/cca-berlin-center-for-contemporary-arts",
+  "lat": "52.504818",
+  "lon": "13.335082",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.cca.berlin",
+  "addr": null,
+  "desc": "CCA Berlin – Center for Contemporary Arts // Kaiser-Wilhelm-Gedächtniskirche, Foyergebäude, Breitscheidplatz Charlottenburg 10789 Berlin // www.cca.berlin"
+ },
+ {
+  "name": "ChertLüdde",
+  "url": "https://www.indexberlin.com/venues/list/728/chertludde",
+  "lat": "52.486964",
+  "lon": "13.3566281",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm",
+  "web": "http://www.chertluedde.com",
+  "addr": null,
+  "desc": "ChertLüdde // Hauptstr. 18 //  Schöneberg 10827 Berlin // www.chertluedde.com"
+ },
+ {
+  "name": "Mehdi Chouakri",
+  "url": "https://www.indexberlin.com/venues/list/237/mehdi-chouakri",
+  "lat": "52.5791869",
+  "lon": "13.3626377",
+  "hours": "Opening Hours: Open by appointment only",
+  "web": "http://www.mehdi-chouakri.com",
+  "addr": null,
+  "desc": "Mehdi Chouakri // Wilhelm Hallen,  // Kopenhagener Str. 60 - 72 //  Reinickendorf 13407 Berlin // www.mehdi-chouakri.com"
+ },
+ {
+  "name": "Mehdi Chouakri",
+  "url": "https://www.indexberlin.com/venues/list/973/mehdi-chouakri",
+  "lat": "52.49795914",
+  "lon": "13.32730770",
+  "hours": "Opening Hours: Closed until further notice.",
+  "web": "http://www.mehdi-chouakri.com",
+  "addr": null,
+  "desc": "Mehdi Chouakri // Fasanenplatz / Fasanenstr. 61 Wilmersdorf 10719 Berlin // www.mehdi-chouakri.com"
+ },
+ {
+  "name": "Contemporary Fine Arts",
+  "url": "https://www.indexberlin.com/venues/list/260/contemporary-fine-arts",
+  "lat": "52.50376129",
+  "lon": "13.32365990",
+  "hours": "Opening Hours: Tuesday–Friday 10am–6pm Saturday 12–6pm",
+  "web": "http://www.cfa-berlin.com",
+  "addr": null,
+  "desc": "Contemporary Fine Arts // Grolmanstr. 32/33 Charlottenburg 10623 Berlin // www.cfa-berlin.com"
+ },
+ {
+  "name": "Crone Berlin",
+  "url": "https://www.indexberlin.com/venues/list/134/crone-berlin",
+  "lat": "52.5008497",
+  "lon": "13.3265131",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm",
+  "web": "http://www.galeriecrone.com",
+  "addr": null,
+  "desc": "Crone Berlin // Fasanenstr. 29 Charlottenburg 10719 Berlin // www.galeriecrone.com"
+ },
+ {
+  "name": "DAS MINSK Kunsthaus in Potsdam",
+  "url": "https://www.indexberlin.com/venues/list/23270/das-minsk-kunsthaus-in-potsdam",
+  "lat": "52.3894001",
+  "lon": "13.0610097",
+  "hours": "Opening Hours: Wednesday–Monday 10am–7pm",
+  "web": "http://www.dasminsk.de",
+  "addr": null,
+  "desc": "DAS MINSK Kunsthaus in Potsdam // Max-Planck-Str. 17 //  Potsdam 14473 Berlin // www.dasminsk.de"
+ },
+ {
+  "name": "Deutscher Künstlerbund",
+  "url": "https://www.indexberlin.com/venues/list/175/deutscher-kunstlerbund",
+  "lat": "52.50582123",
+  "lon": "13.39387989",
+  "hours": "Opening Hours: Tuesday–Friday 2–6pm",
+  "web": "http://www.kuenstlerbund.de",
+  "addr": null,
+  "desc": "Deutscher Künstlerbund // Markgrafenstr. 67 Kreuzberg 10969 Berlin // www.kuenstlerbund.de"
+ },
+ {
+  "name": "Galerie Volker Diehl",
+  "url": "https://www.indexberlin.com/venues/list/941/galerie-volker-diehl",
+  "lat": "52.5043672",
+  "lon": "13.318908",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm On Saturdays, the gallery is open by appointment only. The gallery remains closed from December 24, 2026 until January 4, 2027.",
+  "web": "http://www.galerievolkerdiehl.com",
+  "addr": null,
+  "desc": "Galerie Volker Diehl // Niebuhrstr. 2 //  Charlottenburg 10629 Berlin // www.galerievolkerdiehl.com"
+ },
+ {
+  "name": "DITTRICH & SCHLECHTRIEM",
+  "url": "https://www.indexberlin.com/venues/list/252/dittrich-schlechtriem",
+  "lat": "52.5283466",
+  "lon": "13.4098659",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm",
+  "web": "http://www.dittrich-schlechtriem.com",
+  "addr": null,
+  "desc": "DITTRICH & SCHLECHTRIEM // Linienstr. 40 Mitte 10119 Berlin // www.dittrich-schlechtriem.com"
+ },
+ {
+  "name": "E-WERK Luckenwalde",
+  "url": "https://www.indexberlin.com/venues/list/17298/e-werk-luckenwalde",
+  "lat": "52.0836768",
+  "lon": "13.1542049",
+  "hours": "Opening Hours: Saturday–Sunday 12–6pm",
+  "web": "http://www.kunststrom.com",
+  "addr": null,
+  "desc": "E-WERK Luckenwalde // Rudolf-Breitscheid-Str. 73 //  Luckenwalde 14943 Berlin // www.kunststrom.com"
+ },
+ {
+  "name": "Ebensperger",
+  "url": "https://www.indexberlin.com/venues/list/29/ebensperger",
+  "lat": "52.5276885",
+  "lon": "13.3383945",
+  "hours": "Opening Hours: Saturday 12–6pm",
+  "web": "http://www.ebensperger.net",
+  "addr": null,
+  "desc": "Ebensperger // Arminiusmarkthalle, Arminiusstr. 2-4 Moabit 10551 Berlin // www.ebensperger.net"
+ },
+ {
+  "name": "Edition Block",
+  "url": "https://www.indexberlin.com/venues/list/454/edition-block",
+  "lat": "52.49451828",
+  "lon": "13.33446026",
+  "hours": "Opening Hours: Wednesday–Friday 11am–6pm and by appointment.",
+  "web": "http://www.editionblock.de",
+  "addr": null,
+  "desc": "Edition Block // Prager Str. 5 Schöneberg 10779 Berlin // www.editionblock.de"
+ },
+ {
+  "name": "KIF – Kunst im Fenster",
+  "url": "https://www.indexberlin.com/venues/list/31069/kif-kunst-im-fenster",
+  "lat": "52.4996417",
+  "lon": "13.3319586",
+  "hours": "Opening Hours: daily 11am – 11pm",
+  "web": null,
+  "addr": null,
+  "desc": "KIF – Kunst im Fenster // Edition Block, Schaperstraße 11 Charlottenburg 10719 Berlin"
+ },
+ {
+  "name": "Galerie EIGEN + ART Berlin",
+  "url": "https://www.indexberlin.com/venues/list/939/galerie-eigen-art-berlin",
+  "lat": "52.52692032",
+  "lon": "13.39712048",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.eigen-art.com",
+  "addr": null,
+  "desc": "Galerie EIGEN + ART Berlin // Auguststr. 26 Mitte 10117 Berlin // www.eigen-art.com"
+ },
+ {
+  "name": "EIGEN + ART Lab",
+  "url": "https://www.indexberlin.com/venues/list/605/eigen-art-lab",
+  "lat": "52.52721024",
+  "lon": "13.38891983",
+  "hours": "Opening Hours: Thursday–Friday 2–6pm Saturday 11am–6pm",
+  "web": "http://www.eigen-art-lab.com",
+  "addr": null,
+  "desc": "EIGEN + ART Lab // Torstr. 220 Mitte 10115 Berlin // www.eigen-art-lab.com"
+ },
+ {
+  "name": "Galerie Kai Erdmann",
+  "url": "https://www.indexberlin.com/venues/list/38393/galerie-kai-erdmann",
+  "lat": "52.4950698",
+  "lon": "13.2980357",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": "http://www.galeriekaierdmann.de",
+  "addr": null,
+  "desc": "Galerie Kai Erdmann // Schweidnitzer Str. 17 Wilmersdorf 10709 Berlin // www.galeriekaierdmann.de"
+ },
+ {
+  "name": "Konrad Fischer Galerie",
+  "url": "https://www.indexberlin.com/venues/list/789/konrad-fischer-galerie",
+  "lat": "52.50949478",
+  "lon": "13.40520954",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.konradfischergalerie.de",
+  "addr": null,
+  "desc": "Konrad Fischer Galerie // Neue Grünstr. 12 Mitte 10179 Berlin // www.konradfischergalerie.de // Winterbreak: December 21, 2023 until January 9, 2024."
+ },
+ {
+  "name": "Galerie Thomas Fischer",
+  "url": "https://www.indexberlin.com/venues/list/524/galerie-thomas-fischer",
+  "lat": "52.5276158",
+  "lon": "13.4051437",
+  "hours": "Opening Hours: Thursday–Saturday 12–6pm Winter break: December 21, 2026 until January 6, 2027",
+  "web": "http://www.galeriethomasfischer.de",
+  "addr": null,
+  "desc": "Galerie Thomas Fischer  // Mulackstr. 14 Mitte 10119 Berlin // www.galeriethomasfischer.de"
+ },
+ {
+  "name": "Fluentum",
+  "url": "https://www.indexberlin.com/venues/list/104/fluentum",
+  "lat": "52.45144272",
+  "lon": "13.27391911",
+  "hours": "Opening Hours: Friday–Saturday 12–5pm",
+  "web": "http://www.fluentum.org",
+  "addr": null,
+  "desc": "Fluentum // Clayallee 174 Dahlem 14195 Berlin // www.fluentum.org"
+ },
+ {
+  "name": "Fotografiska",
+  "url": "https://www.indexberlin.com/venues/list/29505/fotografiska",
+  "lat": "52.5257798",
+  "lon": "13.3887826",
+  "hours": "Opening Hours: Monday–Sunday 10am–11pm",
+  "web": "http://www.fotografiska.com/berlin",
+  "addr": null,
+  "desc": "Fotografiska // Oranienburger Str. 54 Mitte 10117 Berlin // www.fotografiska.com/berlin"
+ },
+ {
+  "name": "Lars Friedrich",
+  "url": "https://www.indexberlin.com/venues/list/446/lars-friedrich",
+  "lat": "52.50526810",
+  "lon": "13.32736015",
+  "hours": "Opening Hours: Wednesday 12–4pm Thursday–Saturday 1–6pm",
+  "web": "http://www.larsfriedrich.net",
+  "addr": null,
+  "desc": "Lars Friedrich // Kantstr. 154 A Charlottenburg 10623 Berlin // www.larsfriedrich.net"
+ },
+ {
+  "name": "Galerie Friese",
+  "url": "https://www.indexberlin.com/venues/list/15586/galerie-friese",
+  "lat": "52.49788910470062",
+  "lon": "13.327883086293633",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 12–4pm",
+  "web": "http://www.galeriefriese.de",
+  "addr": null,
+  "desc": "Galerie Friese  // Meierottostr. 1 Charlottenburg 10719 Berlin // www.galeriefriese.de"
+ },
+ {
+  "name": "Future Gallery",
+  "url": "https://www.indexberlin.com/venues/list/530/future-gallery",
+  "lat": "52.50556946",
+  "lon": "13.36592960",
+  "hours": "Opening Hours: Thursday–Saturday 1–6pm",
+  "web": "http://www.future.gallery ",
+  "addr": null,
+  "desc": "Future Gallery // Schöneberger Ufer 59 Tiergarten 10785 Berlin // www.future.gallery "
+ },
+ {
+  "name": "Galerie Edu",
+  "url": "https://www.indexberlin.com/venues/list/45727/galerie-edu",
+  "lat": "52.4659391",
+  "lon": "13.4847088",
+  "hours": "Opening Hours: Tuesday–Friday 2–5pm",
+  "web": "http://www.galerie-edu.de",
+  "addr": null,
+  "desc": "Galerie Edu // Mörikestr. 10 Treptow 12437 Berlin // www.galerie-edu.de"
+ },
+ {
+  "name": "Galerie im Körnerpark",
+  "url": "https://www.indexberlin.com/venues/list/516/galerie-im-kornerpark",
+  "lat": "52.47060776",
+  "lon": "13.43619823",
+  "hours": "Opening Hours: Monday–Sunday 10am–8pm",
+  "web": "http://www.galerie-im-koernerpark.de ",
+  "addr": null,
+  "desc": "Galerie im Körnerpark // Schierker Str. 8 Neukölln 12051 Berlin // www.galerie-im-koernerpark.de "
+ },
+ {
+  "name": "Galerie im Turm",
+  "url": "https://www.indexberlin.com/venues/list/194/galerie-im-turm",
+  "lat": "52.51659012",
+  "lon": "13.45275021",
+  "hours": "Opening Hours: Saturday–Sunday 2–7pm Monday–Friday 12–6pm",
+  "web": "http://www.galerie-im-turm.net",
+  "addr": null,
+  "desc": "Galerie im Turm // Frankfurter Tor 1 Friedrichshain 10243 Berlin // www.galerie-im-turm.net"
+ },
+ {
+  "name": "Studio | Galerie Nord",
+  "url": "https://www.indexberlin.com/venues/list/554/studio-galerie-nord",
+  "lat": "52.52666855",
+  "lon": "13.33434391",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.galerienord.berlin",
+  "addr": null,
+  "desc": "Studio | Galerie Nord // Turmstr. 75 Tiergarten 10551 Berlin // www.galerienord.berlin"
+ },
+ {
+  "name": "Galerie Wedding – Raum für zeitgenössische Kunst",
+  "url": "https://www.indexberlin.com/venues/list/320/galerie-wedding-raum-fur-zeitgenossische-kunst",
+  "lat": "52.54750443",
+  "lon": "13.35624123",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.galeriewedding.de",
+  "addr": null,
+  "desc": "Galerie Wedding – Raum für zeitgenössische Kunst // Müllerstr. 146/47 Wedding 13353 Berlin // www.galeriewedding.de"
+ },
+ {
+  "name": "Georg Kolbe Museum",
+  "url": "https://www.indexberlin.com/venues/list/505/georg-kolbe-museum",
+  "lat": "52.50993729",
+  "lon": "13.25484276",
+  "hours": "Opening Hours: Wednesday–Monday 11am–6pm",
+  "web": "http://www.georg-kolbe-museum.de",
+  "addr": null,
+  "desc": "Georg Kolbe Museum // Sensburger Allee 25 Westend 14055 Berlin // www.georg-kolbe-museum.de"
+ },
+ {
+  "name": "max goelitz",
+  "url": "https://www.indexberlin.com/venues/list/28462/max-goelitz",
+  "lat": "52.5069712",
+  "lon": "13.3914743",
+  "hours": "Opening Hours: Thursday–Saturday 1–6pm",
+  "web": "http://www.maxgoelitz.com",
+  "addr": null,
+  "desc": "max goelitz // Rudi-Dutschke-Str. 26 Kreuzberg 10969 Berlin // www.maxgoelitz.com"
+ },
+ {
+  "name": "Gropius Bau",
+  "url": "https://www.indexberlin.com/venues/list/831/gropius-bau",
+  "lat": "52.50735855",
+  "lon": "13.38410091",
+  "hours": "Opening Hours: Saturday–Sunday 10am–7pm Monday 12–7pm Wednesday–Thursday 12–7pm Friday 12–8pm",
+  "web": "http://www.gropiusbau.de",
+  "addr": null,
+  "desc": "Gropius Bau // Niederkirchnerstr. 7 Kreuzberg 10963 Berlin // www.gropiusbau.de"
+ },
+ {
+  "name": "Robert Grunenberg",
+  "url": "https://www.indexberlin.com/venues/list/37225/robert-grunenberg",
+  "lat": "52.5055496",
+  "lon": "13.3239987",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm",
+  "web": "http://www.robertgrunenberg.com",
+  "addr": null,
+  "desc": "Robert Grunenberg // Kantstr. 147 Charlottenburg 10623 Berlin // www.robertgrunenberg.com"
+ },
+ {
+  "name": "Gutshaus Steglitz",
+  "url": "https://www.indexberlin.com/venues/list/20412/gutshaus-steglitz",
+  "lat": "52.4547861",
+  "lon": "13.3177899",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.berlin.de/kultur-steglitz-zehlendorf",
+  "addr": null,
+  "desc": "Gutshaus Steglitz // Schlossstr. 48 //  Steglitz 12165 Berlin // www.berlin.de/kultur-steglitz-zehlendorf"
+ },
+ {
+  "name": "Galerie Michael Haas",
+  "url": "https://www.indexberlin.com/venues/list/676/galerie-michael-haas",
+  "lat": "52.50444031",
+  "lon": "13.31797981",
+  "hours": "Opening Hours: Monday–Friday 9am–6pm",
+  "web": "http://www.galeriemichaelhaas.de",
+  "addr": null,
+  "desc": "Galerie Michael Haas // Niebuhrstr. 5 Charlottenburg 10629 Berlin // www.galeriemichaelhaas.de"
+ },
+ {
+  "name": "Hamburger Bahnhof – Nationalgalerie der Gegenwart",
+  "url": "https://www.indexberlin.com/venues/list/967/hamburger-bahnhof-nationalgalerie-der-gegenwart",
+  "lat": "52.52909851",
+  "lon": "13.37092018",
+  "hours": "Opening Hours: Saturday–Sunday 11am–6pm Tuesday–Wednesday 10am–6pm Friday 10am–6pm Thursday 10am–8pm",
+  "web": "http://www.smb.museum/hbf",
+  "addr": null,
+  "desc": "Hamburger Bahnhof – Nationalgalerie der Gegenwart // Invalidenstr. 50/51 Tiergarten 10557 Berlin // www.smb.museum/hbf"
+ },
+ {
+  "name": "haubrok foundation",
+  "url": "https://www.indexberlin.com/venues/list/817/haubrok-foundation",
+  "lat": "52.5256281",
+  "lon": "13.4941593",
+  "hours": "Opening Hours: On Sundays as part of a guided tour, starting at 4 pm, after prior registration.",
+  "web": "http://www.haubrok.org",
+  "addr": null,
+  "desc": "haubrok foundation // FAHRBEREITSCHAFT, Herzbergstr. 40–43  Lichtenberg 10365 Berlin // www.haubrok.org"
+ },
+ {
+  "name": "HAUNT",
+  "url": "https://www.indexberlin.com/venues/list/13856/haunt",
+  "lat": "52.50359344",
+  "lon": "13.36177254",
+  "hours": "Opening Hours: Wednesday–Saturday 2–6pm online and by appointment: rsvp@frontviews.de Winter Break: 23 Dec 2026 – 5 Jan 2027",
+  "web": "http://www.frontviews.de",
+  "addr": null,
+  "desc": "HAUNT // Kluckstr. 23a / Hof Tiergarten 10785 Berlin // www.frontviews.de"
+ },
+ {
+  "name": "Haus am Kleistpark",
+  "url": "https://www.indexberlin.com/venues/list/206/haus-am-kleistpark",
+  "lat": "52.49057007",
+  "lon": "13.35733986",
+  "hours": "Opening Hours: Tuesday–Sunday 11am–6pm",
+  "web": "http://www.hausamkleistpark.de",
+  "addr": null,
+  "desc": "Haus am Kleistpark // Grunewaldstr. 6–7 Schöneberg 10823 Berlin // www.hausamkleistpark.de"
+ },
+ {
+  "name": "Haus am Lützowplatz",
+  "url": "https://www.indexberlin.com/venues/list/538/haus-am-lutzowplatz",
+  "lat": "52.50437164",
+  "lon": "13.35373974",
+  "hours": "Opening Hours: Tuesday–Sunday 11am–6pm",
+  "web": "http://www.hal-berlin.de",
+  "addr": null,
+  "desc": "Haus am Lützowplatz // Lützowplatz 9 Tiergarten 10785 Berlin // www.hal-berlin.de"
+ },
+ {
+  "name": "Haus am Waldsee",
+  "url": "https://www.indexberlin.com/venues/list/851/haus-am-waldsee",
+  "lat": "52.44202042",
+  "lon": "13.23834038",
+  "hours": "Opening Hours: Tuesday–Sunday 11am–6pm",
+  "web": "http://www.hausamwaldsee.de",
+  "addr": null,
+  "desc": "Haus am Waldsee // Argentinische Allee 30 Zehlendorf 14163 Berlin // www.hausamwaldsee.de"
+ },
+ {
+  "name": "Haverkampf Leistenschneider",
+  "url": "https://www.indexberlin.com/venues/list/216/haverkampf-leistenschneider",
+  "lat": "52.50268555",
+  "lon": "13.31867886",
+  "hours": "Opening Hours: Wednesday–Friday 11am–6pm Saturday 11am–4pm The gallery remains closed from December 21, 2026 until January 6, 2027.",
+  "web": "http://www.haverkampfleistenschneider.com",
+  "addr": null,
+  "desc": "Haverkampf Leistenschneider // Mommsenstr. 67 Charlottenburg 10629 Berlin // www.haverkampfleistenschneider.com"
+ },
+ {
+  "name": "Galerie Max Hetzler I",
+  "url": "https://www.indexberlin.com/venues/list/652/galerie-max-hetzler-i",
+  "lat": "52.50399780",
+  "lon": "13.31999588",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.maxhetzler.com",
+  "addr": null,
+  "desc": "Galerie Max Hetzler I // Bleibtreustr. 45 Charlottenburg 10623 Berlin // www.maxhetzler.com"
+ },
+ {
+  "name": "Galerie Max Hetzler II",
+  "url": "https://www.indexberlin.com/venues/list/929/galerie-max-hetzler-ii",
+  "lat": "52.5019746",
+  "lon": "13.3662125",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.maxhetzler.com",
+  "addr": null,
+  "desc": "Galerie Max Hetzler II // Potsdamer Str. 77-87 Tiergarten 10785 Berlin // www.maxhetzler.com"
+ },
+ {
+  "name": "Sammlung Hoffmann",
+  "url": "https://www.indexberlin.com/venues/list/961/sammlung-hoffmann",
+  "lat": "52.52593994",
+  "lon": "13.40063000",
+  "hours": "Opening Hours: Private tours by appointment every Saturday between 10–4pm. Sammlung Hoffmann remains closed during the month of August.",
+  "web": "http://www.sammlung-hoffmann.de",
+  "addr": null,
+  "desc": "Sammlung Hoffmann // Sophienstr. 21, 2. zentraler Hof, Aufgang C Mitte 10178 Berlin // www.sammlung-hoffmann.de // the collection is closed from 21.12.2020 - 08.01.2021"
+ },
+ {
+  "name": "Hua International",
+  "url": "https://www.indexberlin.com/venues/list/13852/hua-international",
+  "lat": "52.50214767",
+  "lon": "13.36603451",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment.",
+  "web": "http://www.hua-international.com",
+  "addr": null,
+  "desc": "Hua International // Potsdamer Str. 81b Tiergarten 10785 Berlin // www.hua-international.com"
+ },
+ {
+  "name": "ifa-Galerie Berlin",
+  "url": "https://www.indexberlin.com/venues/list/621/ifa-galerie-berlin",
+  "lat": "52.52653122",
+  "lon": "13.38988018",
+  "hours": "Opening Hours: Tuesday–Wednesday 2–6pm Friday–Sunday 2–6pm Thursday 2–8pm",
+  "web": "http://www.untietotie.org/#home",
+  "addr": null,
+  "desc": "ifa-Galerie Berlin // Linienstr. 139/140 Mitte 10115 Berlin // www.untietotie.org/#home // Closed from 30 December 2022 until 1 January 2023."
+ },
+ {
+  "name": "Les Vitrines – Institut français Berlin",
+  "url": "https://www.indexberlin.com/venues/list/82/les-vitrines-institut-francais-berlin",
+  "lat": "52.50196838",
+  "lon": "13.32488346",
+  "hours": "Opening Hours: The vitrines are visible 24/7",
+  "web": "http://www.institutfrancais.de/berlin",
+  "addr": null,
+  "desc": "Les Vitrines – Institut français Berlin // Kurfürstendamm 211 Charlottenburg 10719 Berlin // www.institutfrancais.de/berlin"
+ },
+ {
+  "name": "Anton Janizewski",
+  "url": "https://www.indexberlin.com/venues/list/32626/anton-janizewski",
+  "lat": "52.5262418",
+  "lon": "13.4122295",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": "http://www.antonjanizewski.com",
+  "addr": null,
+  "desc": "Anton Janizewski // Weydingerstr. 10 Mitte 10178 Berlin // www.antonjanizewski.com"
+ },
+ {
+  "name": "Galerie Judin",
+  "url": "https://www.indexberlin.com/venues/list/625/galerie-judin",
+  "lat": "52.50204086",
+  "lon": "13.36561966",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.galeriejudin.com",
+  "addr": null,
+  "desc": "Galerie Judin // Potsdamer Str. 83 Tiergarten 10785 Berlin // www.galeriejudin.com"
+ },
+ {
+  "name": "Galerie Judin",
+  "url": "https://www.indexberlin.com/venues/list/38228/galerie-judin",
+  "lat": "52.4979843",
+  "lon": "13.3597419",
+  "hours": "Opening Hours: Tuesday–Sunday 11am–6pm",
+  "web": "http://www.galeriejudin.com/",
+  "addr": null,
+  "desc": "Galerie Judin  // Bülowstr. 18 Schöneberg 10783 Berlin // www.galeriejudin.com/"
+ },
+ {
+  "name": "Jüdisches Museum Berlin",
+  "url": "https://www.indexberlin.com/venues/list/805/judisches-museum-berlin",
+  "lat": "52.50197220",
+  "lon": "13.39497280",
+  "hours": "Opening Hours: Tuesday–Sunday 10am–6pm",
+  "web": "http://www.jmberlin.de",
+  "addr": null,
+  "desc": "Jüdisches Museum Berlin // Lindenstr. 9–14 Kreuzberg 10969 Berlin // www.jmberlin.de"
+ },
+ {
+  "name": "kajetan",
+  "url": "https://www.indexberlin.com/venues/list/24068/kajetan",
+  "lat": "52.5084869",
+  "lon": "13.3207441",
+  "hours": "Opening Hours: Thursday–Saturday 12–6pm and by appointment. Charlottenwalk: 27 November, 2026, 6–9pm",
+  "web": "http://www.kajetan.berlin",
+  "addr": null,
+  "desc": "kajetan // Grolmanstr. 58 Charlottenburg 10623 Berlin // www.kajetan.berlin"
+ },
+ {
+  "name": "Kicken Berlin",
+  "url": "https://www.indexberlin.com/venues/list/923/kicken-berlin",
+  "lat": "52.51060104",
+  "lon": "13.29664993",
+  "hours": "Opening Hours: Please contact the gallery for current visiting hours.",
+  "web": "http://www.kicken-gallery.com",
+  "addr": null,
+  "desc": "Kicken Berlin // Kaiserdamm 118 Charlottenburg 14057 Berlin // www.kicken-gallery.com"
+ },
+ {
+  "name": "KINDL – Zentrum für zeitgenössische Kunst",
+  "url": "https://www.indexberlin.com/venues/list/284/kindl-zentrum-fur-zeitgenossische-kunst",
+  "lat": "52.47883606",
+  "lon": "13.43082237",
+  "hours": "Opening Hours: Thursday–Sunday 12–6pm Wednesday 12–8pm",
+  "web": "http://www.kindl-berlin.de",
+  "addr": null,
+  "desc": "KINDL – Zentrum für zeitgenössische Kunst // Am Sudhaus 3 Neukölln 12053 Berlin // www.kindl-berlin.de"
+ },
+ {
+  "name": "Klemm's",
+  "url": "https://www.indexberlin.com/venues/list/674/klemm-s",
+  "lat": "52.51133",
+  "lon": "13.39702",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": "http://www.klemms-berlin.com",
+  "addr": null,
+  "desc": "Klemm's // Leipziger Str. 58 Mitte 10117 Berlin // www.klemms-berlin.com"
+ },
+ {
+  "name": "Galerie Russi Klenner",
+  "url": "https://www.indexberlin.com/venues/list/13849/galerie-russi-klenner",
+  "lat": "52.50321198",
+  "lon": "13.41337585",
+  "hours": "Opening Hours: Wednesday–Friday 12–6pm Saturday 11am–4pm",
+  "web": "http://www.russiklenner.de",
+  "addr": null,
+  "desc": "Galerie Russi Klenner // Luckauer Str. 16 Kreuzberg 10969 Berlin // www.russiklenner.de"
+ },
+ {
+  "name": "Klosterruine Berlin",
+  "url": "https://www.indexberlin.com/venues/list/72/klosterruine-berlin",
+  "lat": "52.51837158",
+  "lon": "13.41234016",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.klosterruine.berlin",
+  "addr": null,
+  "desc": "Klosterruine Berlin // Klosterstr. 73a Mitte 10179 Berlin // www.klosterruine.berlin"
+ },
+ {
+  "name": "KOW",
+  "url": "https://www.indexberlin.com/venues/list/34971/kow",
+  "lat": "52.500088",
+  "lon": "13.3598222",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm The gallery remains closed from August 8 until September 1, 2026.",
+  "web": "http://www.kow-berlin.com",
+  "addr": null,
+  "desc": "KOW // Frobenstr. 1 Tiergarten 10783 Berlin // www.kow-berlin.com"
+ },
+ {
+  "name": "Kraupa-Tuskany Zeidler",
+  "url": "https://www.indexberlin.com/venues/list/603/kraupa-tuskany-zeidler",
+  "lat": "52.49685287",
+  "lon": "13.41832256",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.k-t-z.com",
+  "addr": null,
+  "desc": "Kraupa-Tuskany Zeidler // Regina-Jonas-Str. 41/43  Kreuzberg 10999 Berlin // www.k-t-z.com"
+ },
+ {
+  "name": "Künstlerhaus Bethanien",
+  "url": "https://www.indexberlin.com/venues/list/829/kunstlerhaus-bethanien",
+  "lat": "52.49691010",
+  "lon": "13.41872025",
+  "hours": "Opening Hours: Wednesday–Sunday 2–7pm",
+  "web": "http://www.bethanien.de",
+  "addr": null,
+  "desc": "Künstlerhaus Bethanien // Regina-Jonas-Str. 41–43, Estrace Kottbusser Str. 10 //  Kreuzberg 10999 Berlin // www.bethanien.de"
+ },
+ {
+  "name": "Kunst Raum Mitte",
+  "url": "https://www.indexberlin.com/venues/list/35164/kunst-raum-mitte",
+  "lat": "52.5267745",
+  "lon": "13.3962032",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.kunstraummitte.berlin",
+  "addr": null,
+  "desc": "Kunst Raum Mitte // Auguststr. 21 Mitte 10117 Berlin // www.kunstraummitte.berlin"
+ },
+ {
+  "name": "KW Institute for Contemporary Art",
+  "url": "https://www.indexberlin.com/venues/list/965/kw-institute-for-contemporary-art",
+  "lat": "52.52684021",
+  "lon": "13.39488029",
+  "hours": "Opening Hours: Wednesday 11am–7pm Friday–Monday 11am–7pm",
+  "web": "http://www.kw-berlin.de",
+  "addr": null,
+  "desc": "KW Institute for Contemporary Art // Auguststr. 69 Mitte 10117 Berlin // www.kw-berlin.de"
+ },
+ {
+  "name": "Kunstquartier Bethanien – Studio 1",
+  "url": "https://www.indexberlin.com/venues/list/556/kunstquartier-bethanien-studio-1",
+  "lat": "52.50349045",
+  "lon": "13.42496967",
+  "hours": "Opening Hours: Tuesday–Sunday 2–7pm",
+  "web": "http://www.kunstquartier-bethanien.de",
+  "addr": null,
+  "desc": "Kunstquartier Bethanien – Studio 1  // Mariannenplatz 2 Kreuzberg 10997 Berlin // www.kunstquartier-bethanien.de"
+ },
+ {
+  "name": "Kunstraum Kreuzberg/Bethanien",
+  "url": "https://www.indexberlin.com/venues/list/837/kunstraum-kreuzberg-bethanien",
+  "lat": "52.50349045",
+  "lon": "13.42496967",
+  "hours": "Opening Hours: Monday–Sunday 10am–8pm",
+  "web": "http://www.kunstraumkreuzberg.de",
+  "addr": null,
+  "desc": "Kunstraum Kreuzberg/Bethanien // Mariannenplatz 2 Kreuzberg 10997 Berlin // www.kunstraumkreuzberg.de"
+ },
+ {
+  "name": "Kunstverein am Rosa–Luxemburg–Platz",
+  "url": "https://www.indexberlin.com/venues/list/309/kunstverein-am-rosa-luxemburg-platz",
+  "lat": "52.5272273",
+  "lon": "13.4103406",
+  "hours": "Opening Hours: Thursday–Saturday 2–6pm and by appointment.",
+  "web": "http://www.rosa-luxemburg-platz.net",
+  "addr": null,
+  "desc": "Kunstverein am Rosa–Luxemburg–Platz // Rosa-Luxemburg-Str. 45 Mitte 10178 Berlin // www.rosa-luxemburg-platz.net"
+ },
+ {
+  "name": "KVOST - Kunstverein Ost",
+  "url": "https://www.indexberlin.com/venues/list/76/kvost-kunstverein-ost",
+  "lat": "52.51028442",
+  "lon": "13.39785576",
+  "hours": "Opening Hours: Wednesday–Saturday 2–6pm",
+  "web": "http://www.kvost.de",
+  "addr": null,
+  "desc": "KVOST - Kunstverein Ost // Leipziger Str. 47 / Entrance Jerusalemer Str. Mitte 10117 Berlin // www.kvost.de"
+ },
+ {
+  "name": "KWADRAT",
+  "url": "https://www.indexberlin.com/venues/list/763/kwadrat",
+  "lat": "52.49551773",
+  "lon": "13.43127346",
+  "hours": "Opening Hours: Wednesday–Friday 1–7pm",
+  "web": "http://www.kwadrat.org",
+  "addr": null,
+  "desc": "KWADRAT // Reichenberger Str. 125 / HH Kreuzberg 10999 Berlin // www.kwadrat.org"
+ },
+ {
+  "name": "Tanya Leighton",
+  "url": "https://www.indexberlin.com/venues/list/724/tanya-leighton",
+  "lat": "52.49995041",
+  "lon": "13.36452961",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 1–6pm and by appointment.",
+  "web": "http://www.tanyaleighton.com",
+  "addr": null,
+  "desc": "Tanya Leighton // Kurfürstenstr. 24/25  Tiergarten 10785 Berlin // www.tanyaleighton.com"
+ },
+ {
+  "name": "alexander levy",
+  "url": "https://www.indexberlin.com/venues/list/189/alexander-levy",
+  "lat": "52.5240785",
+  "lon": "13.3510849",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm",
+  "web": "http://www.alexanderlevy.net",
+  "addr": null,
+  "desc": "alexander levy // Alt-Moabit 110 //  Moabit 10559 Berlin // www.alexanderlevy.net"
+ },
+ {
+  "name": "LEVY",
+  "url": "https://www.indexberlin.com/venues/list/23742/levy",
+  "lat": "52.5240785",
+  "lon": "13.3510849",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm",
+  "web": "http://www.levy-galerie.de",
+  "addr": null,
+  "desc": "LEVY  // Alt-Moabit 110 10559 Berlin // www.levy-galerie.de"
+ },
+ {
+  "name": "LOOCK Galerie",
+  "url": "https://www.indexberlin.com/venues/list/771/loock-galerie",
+  "lat": "52.5295737",
+  "lon": "13.3971966",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment. The gallery remains closed from 9 November until 13 November, 2026.",
+  "web": "http://www.loock-galerie.de",
+  "addr": null,
+  "desc": "LOOCK Galerie // Ackerstr. 171 //  Mitte 10115 Berlin // www.loock-galerie.de"
+ },
+ {
+  "name": "LOUCHE OPS",
+  "url": "https://www.indexberlin.com/venues/list/24146/louche-ops",
+  "lat": "52.4961143",
+  "lon": "13.3412049",
+  "hours": "Opening Hours: Saturday 1–6pm and by appointment.",
+  "web": "http://www.louche-ops.org",
+  "addr": null,
+  "desc": "LOUCHE OPS // Viktoria Luise Platz 6 //  Schöneberg 10777 Berlin // www.louche-ops.org"
+ },
+ {
+  "name": "Michel Majerus Estate",
+  "url": "https://www.indexberlin.com/venues/list/510/michel-majerus-estate",
+  "lat": "52.53427124",
+  "lon": "13.41991043",
+  "hours": "Opening Hours: Saturday 11am–6pm and by appointment",
+  "web": "http://www.michelmajerus.com",
+  "addr": null,
+  "desc": "Michel Majerus Estate // Knaackstr. 12 Prenzlauer Berg 10405 Berlin // www.michelmajerus.com"
+ },
+ {
+  "name": "Laura Mars Gallery",
+  "url": "https://www.indexberlin.com/venues/list/518/laura-mars-gallery",
+  "lat": "52.49446487",
+  "lon": "13.36722946",
+  "hours": "Opening Hours: Wednesday–Friday 1–7pm Saturday 1–6pm The gallery remains closed from December 19, 2026 until January 12, 2027.",
+  "web": "http://www.lauramars.de",
+  "addr": null,
+  "desc": "Laura Mars Gallery // Bülowstr. 52 Schöneberg 10783 Berlin // www.lauramars.de"
+ },
+ {
+  "name": "Galerie Max Mayer",
+  "url": "https://www.indexberlin.com/venues/list/39777/galerie-max-mayer",
+  "lat": "52.5096337",
+  "lon": "13.3247148",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm",
+  "web": "http://www.maxmayer.net",
+  "addr": null,
+  "desc": "Galerie Max Mayer // Hardenbergstr. 9A, 3. Hof Charlottenburg 10623 Berlin // www.maxmayer.net"
+ },
+ {
+  "name": "Meyer Riegger",
+  "url": "https://www.indexberlin.com/venues/list/745/meyer-riegger",
+  "lat": "52.49964142",
+  "lon": "13.33047771",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm The gallery remains closed from 21 December, 2026 until 10 January, 2027.",
+  "web": "http://www.meyer-riegger.de",
+  "addr": null,
+  "desc": "Meyer Riegger // Schaperstr. 14 Charlottenburg 10719 Berlin // www.meyer-riegger.de"
+ },
+ {
+  "name": "Mies van der Rohe Haus",
+  "url": "https://www.indexberlin.com/venues/list/404/mies-van-der-rohe-haus",
+  "lat": "52.54934692",
+  "lon": "13.49077129",
+  "hours": "Opening Hours: As the exhibition Matt Browning: A Screen of Trees is shaped by the changing conditions of natural light, we will adjust our opening hours in response to the time of sunset. From 1 to 30 November 2026 Tuesday – Sunday, 10 am – 4 pm Closed on Mondays",
+  "web": "http://www.miesvanderrohehaus.de",
+  "addr": null,
+  "desc": "Mies van der Rohe Haus // Oberseestr. 60 Lichtenberg 13053 Berlin // www.miesvanderrohehaus.de"
+ },
+ {
+  "name": "Miettinen Collection",
+  "url": "https://www.indexberlin.com/venues/list/584/miettinen-collection",
+  "lat": "52.50117874",
+  "lon": "13.33807755",
+  "hours": "Opening Hours: Saturday 12–6pm",
+  "web": "http://www.miettinen-collection.de",
+  "addr": null,
+  "desc": "Miettinen Collection  // Marburger Str. 3 Charlottenburg 10789 Berlin // www.miettinen-collection.de"
+ },
+ {
+  "name": "Galerie Molitor",
+  "url": "https://www.indexberlin.com/venues/list/25023/galerie-molitor",
+  "lat": "52.5003946",
+  "lon": "13.3598864",
+  "hours": "Opening Hours: Wednesday–Saturday 11am–6pm The gallery remains closed from August 20 and August 22, 2026. Extended hours for Berlin Art Week: Friday and Saturday, 11am — 6pm Sunday, 12 — 6pm",
+  "web": "http://www.galeriemolitor.com",
+  "addr": null,
+  "desc": "Galerie Molitor  // Kurfürstenstr. 143 Tiergarten 10785 Berlin // www.galeriemolitor.com"
+ },
+ {
+  "name": "MOUNTAINS",
+  "url": "https://www.indexberlin.com/venues/list/38/mountains",
+  "lat": "52.5261397",
+  "lon": "13.4117645",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment.",
+  "web": "http://www.mountains.gallery",
+  "addr": null,
+  "desc": "MOUNTAINS // Weydingerstr. 6 //  Mitte 10178 Berlin // www.mountains.gallery"
+ },
+ {
+  "name": "Galerie Nagel Draxler",
+  "url": "https://www.indexberlin.com/venues/list/911/galerie-nagel-draxler",
+  "lat": "52.52605820",
+  "lon": "13.41147995",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 12–6pm",
+  "web": "http://www.nagel-draxler.de",
+  "addr": null,
+  "desc": "Galerie Nagel Draxler // Weydingerstr. 2/4 Mitte 10178 Berlin // www.nagel-draxler.de"
+ },
+ {
+  "name": "Nagel Draxler Kabinett",
+  "url": "https://www.indexberlin.com/venues/list/20831/nagel-draxler-kabinett",
+  "lat": "52.5262372",
+  "lon": "13.4109092",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 12–6pm Special Opening Hours during Berlin Art Week: Sunday 12–6pm",
+  "web": "http://www.nagel-draxler.de",
+  "addr": null,
+  "desc": "Nagel Draxler Kabinett // Rosa-Luxemburg-Str. 33 Mitte 10178 Berlin // www.nagel-draxler.de"
+ },
+ {
+  "name": "Galerie Neu",
+  "url": "https://www.indexberlin.com/venues/list/607/galerie-neu",
+  "lat": "52.52721405",
+  "lon": "13.39127731",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.galerieneu.net",
+  "addr": null,
+  "desc": "Galerie Neu // Linienstr. 119 ABC Mitte 10115 Berlin // www.galerieneu.net"
+ },
+ {
+  "name": "neue Gesellschaft für bildende Kunst",
+  "url": "https://www.indexberlin.com/venues/list/849/neue-gesellschaft-fur-bildende-kunst",
+  "lat": "52.5220052",
+  "lon": "13.4094168",
+  "hours": "Opening Hours: For exhibition opening hours and venues see ngbk.de",
+  "web": "http://www.ngbk.de",
+  "addr": null,
+  "desc": "neue Gesellschaft für bildende Kunst // nGbK am Alex, Karl-Liebknecht-Str. 11/13 Mitte 10178 Berlin // www.ngbk.de"
+ },
+ {
+  "name": "Neue Nationalgalerie",
+  "url": "https://www.indexberlin.com/venues/list/887/neue-nationalgalerie",
+  "lat": "52.50658035",
+  "lon": "13.36732960",
+  "hours": "Opening Hours: Tuesday–Wednesday 10am–6pm Friday–Sunday 10am–6pm Thursday 10am–8pm",
+  "web": "http://www.smb.museum/nng",
+  "addr": null,
+  "desc": "Neue Nationalgalerie // Potsdamer Str. 50 Tiergarten 10785 Berlin // www.smb.museum/nng"
+ },
+ {
+  "name": "Neuer Berliner Kunstverein",
+  "url": "https://www.indexberlin.com/venues/list/963/neuer-berliner-kunstverein",
+  "lat": "52.52790833",
+  "lon": "13.38603020",
+  "hours": "Opening Hours: Tuesday–Wednesday 12–6pm Friday–Sunday 12–6pm Thursday 12–8pm The opening hours may vary per exhibition. Please visit the website of Neuer Berliner Kunstverein for detailed opening hours.",
+  "web": "http://www.nbk.org",
+  "addr": null,
+  "desc": "Neuer Berliner Kunstverein // Chausseestr. 128/129 Mitte 10115 Berlin // www.nbk.org"
+ },
+ {
+  "name": "neugerriemschneider",
+  "url": "https://www.indexberlin.com/venues/list/909/neugerriemschneider",
+  "lat": "52.52767944",
+  "lon": "13.39406967",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm and by appointment.",
+  "web": "http://+49 (0)30 288 772 77",
+  "addr": null,
+  "desc": "neugerriemschneider // Linienstr. 155 Mitte 10115 Berlin // +49 (0)30 288 772 77"
+ },
+ {
+  "name": "neugerriemschneider",
+  "url": "https://www.indexberlin.com/venues/list/21687/neugerriemschneider",
+  "lat": "52.5314115",
+  "lon": "13.4106797",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm and by appointment.",
+  "web": "http://+49 (0)30 288 772 77",
+  "addr": null,
+  "desc": "neugerriemschneider // Christinenstr. 18-19, Haus 9 Mitte 10119 Berlin // +49 (0)30 288 772 77"
+ },
+ {
+  "name": "Neun Kelche",
+  "url": "https://www.indexberlin.com/venues/list/19418/neun-kelche",
+  "lat": "52.5604791",
+  "lon": "13.4604364",
+  "hours": "Opening Hours: December 12, 2026, and January 9 / 16 / 23, 2027, from 3–7 pm or by appointment.",
+  "web": "http://www.neunkelche.de",
+  "addr": null,
+  "desc": "Neun Kelche   // Pasedagplatz 3-4 (Zugang über 'An der Industriebahn')    Weißensee 13088 Berlin // www.neunkelche.de"
+ },
+ {
+  "name": "New Toni",
+  "url": "https://www.indexberlin.com/venues/list/18/new-toni",
+  "lat": "52.53142929",
+  "lon": "13.42630959",
+  "hours": "Opening Hours: For the detailed opening hours please visit the website of New Toni.",
+  "web": "http://www.new-toni.press",
+  "addr": null,
+  "desc": "New Toni // Immanuelkirchstr. 15 Prenzlauer Berg 10405 Berlin // www.new-toni.press // instagram.com/newtonipress"
+ },
+ {
+  "name": "Newton Foundation / Museum für Fotografie",
+  "url": "https://www.indexberlin.com/venues/list/823/newton-foundation-museum-fur-fotografie",
+  "lat": "52.50799179",
+  "lon": "13.33185005",
+  "hours": "Opening Hours: Tuesday–Wednesday 11am–7pm Friday–Sunday 11am–7pm Thursday 11am–8pm",
+  "web": "http://www.helmutnewton.com",
+  "addr": null,
+  "desc": "Newton Foundation / Museum für Fotografie // Jebensstr. 2 Charlottenburg 10623 Berlin // www.helmutnewton.com"
+ },
+ {
+  "name": "Museum Nikolaikirche",
+  "url": "https://www.indexberlin.com/venues/list/136/museum-nikolaikirche",
+  "lat": "52.51668930",
+  "lon": "13.40788364",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.stadtmuseum.de",
+  "addr": null,
+  "desc": "Museum Nikolaikirche // Nikolaikirchplatz Mitte 10178 Berlin // www.stadtmuseum.de"
+ },
+ {
+  "name": "Dorothée Nilsson Gallery",
+  "url": "https://www.indexberlin.com/venues/list/28382/dorothee-nilsson-gallery",
+  "lat": "52.5035628",
+  "lon": "13.3665419",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment.",
+  "web": "http://www.dorotheenilsson.com",
+  "addr": null,
+  "desc": "Dorothée Nilsson Gallery // Potsdamer Str. 65 Tiergarten 10785 Berlin // www.dorotheenilsson.com"
+ },
+ {
+  "name": "Nizza",
+  "url": "https://www.indexberlin.com/venues/list/38733/nizza",
+  "lat": "52.4950698",
+  "lon": "13.2980357",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": "http://www.nizza.berlin",
+  "addr": null,
+  "desc": "Nizza // Schweidnitzer Str. 17 10709 Berlin // www.nizza.berlin"
+ },
+ {
+  "name": "Galerie Nordenhake",
+  "url": "https://www.indexberlin.com/venues/list/907/galerie-nordenhake",
+  "lat": "52.5088018",
+  "lon": "13.3242994",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 12–6pm",
+  "web": "http://www.nordenhake.com",
+  "addr": null,
+  "desc": "Galerie Nordenhake // Goethestr. 2–3 Charlottenburg 10623 Berlin // www.nordenhake.com"
+ },
+ {
+  "name": "Galerie Georg Nothelfer",
+  "url": "https://www.indexberlin.com/venues/list/29357/galerie-georg-nothelfer",
+  "lat": "52.5069894",
+  "lon": "13.3505665",
+  "hours": "Opening Hours: Wednesday–Friday 12–7pm Saturday 12–6pm and by appointment. Winter Break: December 23, 2026 – January 2, 2027",
+  "web": "http://www.galerie-nothelfer.de",
+  "addr": null,
+  "desc": "Galerie Georg Nothelfer // Corneliusstr. 3 Mitte 10787 Berlin // www.galerie-nothelfer.de"
+ },
+ {
+  "name": "OFFICE IMPART",
+  "url": "https://www.indexberlin.com/venues/list/31967/office-impart",
+  "lat": "52.5295021",
+  "lon": "13.3370577",
+  "hours": "Opening Hours: Wednesday–Friday 3–6pm and by appointment",
+  "web": "http://www.officeimpart.com",
+  "addr": null,
+  "desc": "OFFICE IMPART // Waldenserstr. 2-4 Moabit 10551 Berlin // www.officeimpart.com"
+ },
+ {
+  "name": "PalaisPopulaire",
+  "url": "https://www.indexberlin.com/venues/list/983/palaispopulaire",
+  "lat": "52.51663589",
+  "lon": "13.39621639",
+  "hours": "Opening Hours: Wednesday 11am–6pm Friday–Monday 11am–6pm Thursday 11am–7pm",
+  "web": "http://www.db-palaispopulaire.de",
+  "addr": null,
+  "desc": "PalaisPopulaire // Unter den Linden 5 Mitte 10117 Berlin // www.db-palaispopulaire.de"
+ },
+ {
+  "name": "Persons Projects",
+  "url": "https://www.indexberlin.com/venues/list/89/persons-projects",
+  "lat": "52.506500",
+  "lon": "13.397944",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm From August 1 until August 15, 2026, the gallery will be open by appointment only.",
+  "web": "http://www.personsprojects.com",
+  "addr": null,
+  "desc": "Persons Projects // Lindenstr. 35 Kreuzberg 10969 Berlin // www.personsprojects.com"
+ },
+ {
+  "name": "Galeria Plan B",
+  "url": "https://www.indexberlin.com/venues/list/670/galeria-plan-b",
+  "lat": "52.519368",
+  "lon": "13.427043",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm Winter Break: 21 December 2026 – 9 January 2027",
+  "web": "http://www.plan-b.ro",
+  "addr": null,
+  "desc": "Galeria Plan B // Strausberger Platz 1 //  Friedrichshain 10243 Berlin // www.plan-b.ro"
+ },
+ {
+  "name": "præsent",
+  "url": "https://www.indexberlin.com/venues/list/46719/praesent",
+  "lat": "52.5434831",
+  "lon": "13.3758179",
+  "hours": "Opening Hours: Saturday 12–4pm and by appointment",
+  "web": "http://www.praesent.info",
+  "addr": null,
+  "desc": "præsent // Gerichtstr. 12-13 Wedding 13347 Berlin // www.praesent.info"
+ },
+ {
+  "name": "Prater Galerie",
+  "url": "https://www.indexberlin.com/venues/list/21913/prater-galerie",
+  "lat": "52.5398561",
+  "lon": "13.4107187",
+  "hours": null,
+  "web": "http://www.pratergalerie.de",
+  "addr": null,
+  "desc": "Prater Galerie // Kastanienallee 7–9 Prenzlauer Berg 10435 Berlin // www.pratergalerie.de"
+ },
+ {
+  "name": "PSM",
+  "url": "https://www.indexberlin.com/venues/list/680/psm",
+  "lat": "52.505648",
+  "lon": "13.365738",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm",
+  "web": "http://www.psm-gallery.com",
+  "addr": null,
+  "desc": "PSM // Schöneberger Ufer 61 Tiergarten 10785 Berlin // www.psm-gallery.com"
+ },
+ {
+  "name": "Schiefe Zähne",
+  "url": "https://www.indexberlin.com/venues/list/144/schiefe-zahne",
+  "lat": "52.5004042",
+  "lon": "13.3637222",
+  "hours": "Opening Hours: Wednesday–Friday 1–6pm Saturday 1–4pm",
+  "web": "http://www.schiefe-zaehne.com",
+  "addr": null,
+  "desc": "Schiefe Zähne // Potsdamer Str. 103 Tiergarten 10785 Berlin // www.schiefe-zaehne.com"
+ },
+ {
+  "name": "Schinkel Pavillon",
+  "url": "https://www.indexberlin.com/venues/list/691/schinkel-pavillon",
+  "lat": "52.5163036",
+  "lon": "13.3968946",
+  "hours": "Opening Hours: Saturday–Sunday 11am–7pm Thursday–Friday 2–7pm",
+  "web": "http://www.schinkelpavillon.de",
+  "addr": null,
+  "desc": "Schinkel Pavillon // Oberwallstr. 32 Mitte 10117 Berlin // www.schinkelpavillon.de // Open on 31 December 2022 from 11am until 7pm. Close on 1 January 2023."
+ },
+ {
+  "name": "Esther Schipper",
+  "url": "https://www.indexberlin.com/venues/list/901/esther-schipper",
+  "lat": "52.50168610",
+  "lon": "13.36582088",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.estherschipper.com",
+  "addr": null,
+  "desc": "Esther Schipper // Potsdamer Str. 81 E Tiergarten 10785 Berlin // www.estherschipper.com"
+ },
+ {
+  "name": "Schloss Biesdorf",
+  "url": "https://www.indexberlin.com/venues/list/41937/schloss-biesdorf",
+  "lat": "52.5098165",
+  "lon": "13.5576729",
+  "hours": "Opening Hours: Wednesday–Thursday 10am–6pm Saturday–Monday 10am–6pm Friday 12–9pm",
+  "web": "http://www.schlossbiesdorf.de",
+  "addr": null,
+  "desc": "Schloss Biesdorf // Alt-Biesdorf 55 12683 Berlin // www.schlossbiesdorf.de"
+ },
+ {
+  "name": "Galerie Thomas Schulte",
+  "url": "https://www.indexberlin.com/venues/list/853/galerie-thomas-schulte",
+  "lat": "52.51012039",
+  "lon": "13.39208031",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm",
+  "web": "http://www.galeriethomasschulte.de",
+  "addr": null,
+  "desc": "Galerie Thomas Schulte // Charlottenstr. 24 Mitte 10117 Berlin // www.galeriethomasschulte.de"
+ },
+ {
+  "name": "Galerie Thomas Schulte",
+  "url": "https://www.indexberlin.com/venues/list/35013/galerie-thomas-schulte",
+  "lat": "52.5021483",
+  "lon": "13.3660343",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": null,
+  "addr": null,
+  "desc": "Galerie Thomas Schulte // Potsdamer Str. 81b, 1st floor, not barrier-free //  Schöneberg 10785 Berlin"
+ },
+ {
+  "name": "Schwartzsche Villa",
+  "url": "https://www.indexberlin.com/venues/list/184/schwartzsche-villa",
+  "lat": "52.45692444",
+  "lon": "13.31937885",
+  "hours": "Opening Hours: Monday–Sunday 10am–6pm",
+  "web": "http://www.schwartzsche-villa.de",
+  "addr": null,
+  "desc": "Schwartzsche Villa // Grunewaldstr. 55 Steglitz 12165 Berlin // www.schwartzsche-villa.de"
+ },
+ {
+  "name": "SEXAUER Showroom",
+  "url": "https://www.indexberlin.com/venues/list/14963/sexauer-showroom",
+  "lat": "52.5074948",
+  "lon": "13.3214413",
+  "hours": "Opening Hours: No fixed opening hours. The exhibition can be seen during the day and at night from the street. Visits by appointment.",
+  "web": "http://www.sexauer.eu",
+  "addr": null,
+  "desc": "SEXAUER Showroom // Grolmanstr. 53 Charlottenburg 10623 Berlin // www.sexauer.eu"
+ },
+ {
+  "name": "Société",
+  "url": "https://www.indexberlin.com/venues/list/532/societe",
+  "lat": "52.50009918",
+  "lon": "13.31527424",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.societeberlin.com",
+  "addr": null,
+  "desc": "Société // Wielandstr. 26 Charlottenburg 10707 Berlin // www.societeberlin.com // During the summer the gallery will be open: // Mon–Fri: 10am–6pm // Saturdays by appointment only"
+ },
+ {
+  "name": "soft power",
+  "url": "https://www.indexberlin.com/venues/list/24425/soft-power",
+  "lat": "52.4928902",
+  "lon": "13.3960431",
+  "hours": "Opening Hours: Thursday–Saturday 3–7pm and by appointment",
+  "web": "http://www.softpower.world",
+  "addr": null,
+  "desc": "soft power // Fürbringerstr. 11 Kreuzberg 10961 Berlin // www.softpower.world"
+ },
+ {
+  "name": "Soy Capitán",
+  "url": "https://www.indexberlin.com/venues/list/601/soy-capitan",
+  "lat": "52.5062275",
+  "lon": "13.3980673",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment.",
+  "web": "http://www.soycapitan.de",
+  "addr": null,
+  "desc": "Soy Capitán // Lindenstr. 34 Kreuzberg 10969 Berlin // www.soycapitan.de // Summer break: August 6 until September, 2023"
+ },
+ {
+  "name": "Spore Initiative",
+  "url": "https://www.indexberlin.com/venues/list/30533/spore-initiative",
+  "lat": "52.4716108",
+  "lon": "13.4288041",
+  "hours": "Opening Hours: Saturday–Sunday 12–8pm Thursday–Friday 3–8pm",
+  "web": "http://www.spore-initiative.org",
+  "addr": null,
+  "desc": "Spore Initiative // Hermannstr. 86 Neukölln 12051 Berlin // www.spore-initiative.org"
+ },
+ {
+  "name": "Spreepark Art Space",
+  "url": "https://www.indexberlin.com/venues/list/32595/spreepark-art-space",
+  "lat": "52.4816229",
+  "lon": "13.4939337",
+  "hours": "Opening Hours: Wednesday–Sunday 11am–6pm",
+  "web": "http://www.spreepark-artspace.de",
+  "addr": null,
+  "desc": "Spreepark Art Space // Kiehnwerder Allee 2 Treptow 12437 Berlin // www.spreepark-artspace.de"
+ },
+ {
+  "name": "Sprüth Magers",
+  "url": "https://www.indexberlin.com/venues/list/773/spruth-magers",
+  "lat": "52.52413177",
+  "lon": "13.39713955",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.spruethmagers.com",
+  "addr": null,
+  "desc": "Sprüth Magers // Oranienburger Str. 18 Mitte 10178 Berlin // www.spruethmagers.com"
+ },
+ {
+  "name": "St. Matthäus-Kirche",
+  "url": "https://www.indexberlin.com/venues/list/163/st-matthaus-kirche",
+  "lat": "52.50816345",
+  "lon": "13.36758804",
+  "hours": "Opening Hours: Tuesday–Sunday 11am–6pm",
+  "web": "http://www.stiftung-stmatthaeus.de",
+  "addr": null,
+  "desc": "St. Matthäus-Kirche // Matthäikirchplatz Tiergarten 10785 Berlin // www.stiftung-stmatthaeus.de"
+ },
+ {
+  "name": "Walter Storms Galerie",
+  "url": "https://www.indexberlin.com/venues/list/45498/walter-storms-galerie",
+  "lat": "52.5022169",
+  "lon": "13.3658771",
+  "hours": "Opening Hours: Thursday–Saturday 12–6pm and by appointment",
+  "web": "http://www.storms-galerie.de",
+  "addr": null,
+  "desc": "Walter Storms Galerie // Potsdamer Str. 81A Tiergarten Berlin // www.storms-galerie.de"
+ },
+ {
+  "name": "Studio Hanniball",
+  "url": "https://www.indexberlin.com/venues/list/28594/studio-hanniball",
+  "lat": "52.5430652",
+  "lon": "13.4148661",
+  "hours": "Opening Hours: Tuesday 2–6pm Friday–Saturday 2–6pm and by appointment",
+  "web": "http://www.studio-hanniball.de",
+  "addr": null,
+  "desc": "Studio Hanniball // Pappelallee 15 Prenzlauer Berg 10437 Berlin // www.studio-hanniball.de"
+ },
+ {
+  "name": "Super Super Markt",
+  "url": "https://www.indexberlin.com/venues/list/42129/super-super-markt",
+  "lat": "52.5331928",
+  "lon": "13.3990591",
+  "hours": "Opening Hours: Wednesday–Friday 11am–6pm Saturday 2–6pm and by appointment",
+  "web": "http://www.super-super-markt.com",
+  "addr": null,
+  "desc": "Super Super Markt // Brunnenstr. 22 Mitte 10119 Berlin // www.super-super-markt.com"
+ },
+ {
+  "name": "Galerie Barbara Thumm",
+  "url": "https://www.indexberlin.com/venues/list/897/galerie-barbara-thumm",
+  "lat": "52.50513458",
+  "lon": "13.39400768",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm",
+  "web": "http://www.bthumm.de ",
+  "addr": null,
+  "desc": "Galerie Barbara Thumm // Markgrafenstr. 68, Passage Kreuzberg 10969 Berlin // www.bthumm.de "
+ },
+ {
+  "name": "Trautwein Herleth",
+  "url": "https://www.indexberlin.com/venues/list/895/trautwein-herleth",
+  "lat": "52.49691010",
+  "lon": "13.41872025",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.trautweinherleth.de",
+  "addr": null,
+  "desc": "Trautwein Herleth // Regina-Jonas-Str. 41/43 Kreuzberg 10999 Berlin // www.trautweinherleth.de"
+ },
+ {
+  "name": "Villa Schöningen",
+  "url": "https://www.indexberlin.com/venues/list/18345/villa-schoningen",
+  "lat": "52.4135988",
+  "lon": "13.0877662",
+  "hours": "Opening Hours: Friday–Sunday 11am–5pm",
+  "web": "http://www.villa-schoeningen.de",
+  "addr": null,
+  "desc": "Villa Schöningen  // Berliner Str. 86 //  Potsdam 14467 Berlin // www.villa-schoeningen.de"
+ },
+ {
+  "name": "Galerie Tanja Wagner",
+  "url": "https://www.indexberlin.com/venues/list/580/galerie-tanja-wagner",
+  "lat": "52.50138855",
+  "lon": "13.36213398",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.tanjawagner.com",
+  "addr": null,
+  "desc": "Galerie Tanja Wagner // Pohlstr. 64 Tiergarten 10785 Berlin // www.tanjawagner.com"
+ },
+ {
+  "name": "Wentrup",
+  "url": "https://www.indexberlin.com/venues/list/871/wentrup",
+  "lat": "52.50930023",
+  "lon": "13.32325649",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.wentrupgallery.com",
+  "addr": null,
+  "desc": "Wentrup // Knesebeckstr. 95 Charlottenburg 10623 Berlin // www.wentrupgallery.com"
+ },
+ {
+  "name": "Galerie Michael Werner",
+  "url": "https://www.indexberlin.com/venues/list/43007/galerie-michael-werner",
+  "lat": "52.5103804",
+  "lon": "13.3236505",
+  "hours": "Opening Hours: Tuesday–Friday 11am–6pm Saturday 10am–4pm",
+  "web": "http://www.michaelwerner.de",
+  "addr": null,
+  "desc": "Galerie Michael Werner // Hardenbergstr. 9A Charlottenburg 10623 Berlin // www.michaelwerner.de"
+ },
+ {
+  "name": "Barbara Wien",
+  "url": "https://www.indexberlin.com/venues/list/646/barbara-wien",
+  "lat": "52.50550079",
+  "lon": "13.36503983",
+  "hours": "Opening Hours: Wednesday–Saturday 12–6pm and by appointment. The gallery will be closed from August 5 until August 18, 2026.",
+  "web": "http://www.barbarawien.de",
+  "addr": null,
+  "desc": "Barbara Wien // Schöneberger Ufer 65, 3rd Floor Tiergarten 10785 Berlin // www.barbarawien.de"
+ },
+ {
+  "name": "Shahin Zarinbal",
+  "url": "https://www.indexberlin.com/venues/list/29450/shahin-zarinbal",
+  "lat": "52.5030909",
+  "lon": "13.4272424",
+  "hours": "Opening Hours: Thursday–Saturday 2–6pm and by appointment.",
+  "web": "http://www.shahinzarinbal.com",
+  "addr": null,
+  "desc": "Shahin Zarinbal // Muskauer Str. 24 Kreuzberg 10997 Berlin // www.shahinzarinbal.com"
+ },
+ {
+  "name": "Zilberman",
+  "url": "https://www.indexberlin.com/venues/list/148/zilberman",
+  "lat": "52.50862885",
+  "lon": "13.32176018",
+  "hours": "Opening Hours: Tuesday–Saturday 11am–6pm",
+  "web": "http://www.zilbermangallery.com",
+  "addr": null,
+  "desc": "Zilberman // Goethestr. 82 Charlottenburg 10623 Berlin // www.zilbermangallery.com"
+ },
+ {
+  "name": "Zwinger Galerie",
+  "url": "https://www.indexberlin.com/venues/list/891/zwinger-galerie",
+  "lat": "52.49264145",
+  "lon": "13.36602974",
+  "hours": "Opening Hours: Tuesday–Saturday 12–6pm",
+  "web": "http://www.zwinger-galerie.de",
+  "addr": null,
+  "desc": "Zwinger Galerie // Mansteinstr. 5 Schöneberg 10783 Berlin // www.zwinger-galerie.de"
+ }
+]

@@ -10,6 +10,1286 @@
   "note": "Free roof terrace above the mall, looking straight into the zoo's monkey enclosure."
  },
  {
+  "name": "68projects by KORNFELD",
+  "kind": "commercial",
+  "address": "Fasanenstr. 68",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.68projects.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Fasanenstr.%2068%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "alexander levy",
+  "kind": "commercial",
+  "address": "Alt-Moabit 110",
+  "area": null,
+  "opening_hours": "We-Sa 11:00-18:00",
+  "url": "http://www.alexanderlevy.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5240785,13.3510849",
+  "note": ""
+ },
+ {
+  "name": "ANAHITA SADIGHI",
+  "kind": "commercial",
+  "address": "Schlüterstr. 16",
+  "area": null,
+  "opening_hours": "Fr 12:00-19:00; Sa 11:00-16:00",
+  "url": "https://www.anahitasadighi.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Schl%C3%BCterstr.%2016%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Anton Janizewski",
+  "kind": "commercial",
+  "address": "Weydingerstr. 10, 10178",
+  "area": "Mitte",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.antonjanizewski.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5262418,13.4122295",
+  "note": ""
+ },
+ {
+  "name": "Barbara Wien",
+  "kind": "commercial",
+  "address": "Schöneberger Ufer 65, 3rd Floor, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.barbarawien.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50550079,13.36503983",
+  "note": ""
+ },
+ {
+  "name": "BASTIAN",
+  "kind": "commercial",
+  "address": "Taylorstr. 1, 14195",
+  "area": "Steglitz-Zehlendorf",
+  "opening_hours": "Tu-Sa 11:00-17:00",
+  "url": "http://www.bastian-gallery.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4539501,13.2717085",
+  "note": ""
+ },
+ {
+  "name": "BBA Gallery",
+  "kind": "commercial",
+  "address": "Köpenicker Str. 96",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://bba-gallery.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=K%C3%B6penicker%20Str.%2096%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "BQ",
+  "kind": "commercial",
+  "address": "Weydingerstr. 10, 10178",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.bqberlin.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52625656,13.41214371",
+  "note": ""
+ },
+ {
+  "name": "Buchmann Galerie",
+  "kind": "commercial",
+  "address": "Charlottenstr. 13 / Buchmann Box – Charlottenstr. 75, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.buchmanngalerie.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50717163,13.39266968",
+  "note": ""
+ },
+ {
+  "name": "CAMERA WORK",
+  "kind": "commercial",
+  "address": "Kantstr. 149",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.camerawork.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Kantstr.%20149%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Capitain Petzel",
+  "kind": "commercial",
+  "address": "Karl-Marx-Allee 45, 10178",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.capitainpetzel.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.51998138,13.42533970",
+  "note": ""
+ },
+ {
+  "name": "carlier / gebauer",
+  "kind": "commercial",
+  "address": "Markgrafenstr. 67, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.carliergebauer.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50582123,13.39387989",
+  "note": ""
+ },
+ {
+  "name": "ChertLüdde",
+  "kind": "commercial",
+  "address": "Hauptstr. 18",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "http://www.chertluedde.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.486964,13.3566281",
+  "note": ""
+ },
+ {
+  "name": "Contemporary Fine Arts",
+  "kind": "commercial",
+  "address": "Grolmanstr. 32/33, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Fr 10:00-18:00; Sa 12:00-18:00",
+  "url": "http://www.cfa-berlin.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50376129,13.32365990",
+  "note": ""
+ },
+ {
+  "name": "Crone Berlin",
+  "kind": "commercial",
+  "address": "Fasanenstr. 29, 10719",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Sa 11:00-18:00",
+  "url": "http://www.galeriecrone.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5008497,13.3265131",
+  "note": ""
+ },
+ {
+  "name": "DITTRICH & SCHLECHTRIEM",
+  "kind": "commercial",
+  "address": "Linienstr. 40, 10119",
+  "area": "Mitte",
+  "opening_hours": "Tu-Fr 11:00-18:00",
+  "url": "http://www.dittrich-schlechtriem.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5283466,13.4098659",
+  "note": ""
+ },
+ {
+  "name": "Dorothée Nilsson Gallery",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 65, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.dorotheenilsson.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5035628,13.3665419",
+  "note": ""
+ },
+ {
+  "name": "Ebensperger",
+  "kind": "commercial",
+  "address": "Arminiusmarkthalle, Arminiusstr. 2-4, 10551",
+  "area": "Mitte",
+  "opening_hours": "Sa 12:00-18:00",
+  "url": "http://www.ebensperger.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5276885,13.3383945",
+  "note": ""
+ },
+ {
+  "name": "Edition Block",
+  "kind": "commercial",
+  "address": "Prager Str. 5, 10779",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Fr 11:00-18:00",
+  "url": "http://www.editionblock.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49451828,13.33446026",
+  "note": ""
+ },
+ {
+  "name": "EIGEN + ART Lab",
+  "kind": "commercial",
+  "address": "Torstr. 220, 10115",
+  "area": "Mitte",
+  "opening_hours": "Th-Fr 14:00-18:00; Sa 11:00-18:00",
+  "url": "http://www.eigen-art-lab.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52721024,13.38891983",
+  "note": ""
+ },
+ {
+  "name": "Esther Schipper",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 81 E, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.estherschipper.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50168610,13.36582088",
+  "note": ""
+ },
+ {
+  "name": "Future Gallery",
+  "kind": "commercial",
+  "address": "Schöneberger Ufer 59, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Th-Sa 13:00-18:00",
+  "url": "http://www.future.gallery",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50556946,13.36592960",
+  "note": ""
+ },
+ {
+  "name": "Galeria Plan B",
+  "kind": "commercial",
+  "address": "Strausberger Platz 1",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00; Dec 21-Jan 09 off",
+  "url": "http://www.plan-b.ro",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.519368,13.427043",
+  "note": ""
+ },
+ {
+  "name": "Galerie Albrecht",
+  "kind": "commercial",
+  "address": "Bleibtreustr. 48",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://www.galeriesusannealbrecht.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Bleibtreustr.%2048%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Anna Probst",
+  "kind": "commercial",
+  "address": "Uhlandstrasse 145",
+  "area": null,
+  "opening_hours": "We-Fr 12:00-18:00; Sa 11:30-16:00",
+  "url": "https://www.galerieannaprobst.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Uhlandstrasse%20145%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Barbara Thumm",
+  "kind": "commercial",
+  "address": "Markgrafenstr. 68, Passage, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.bthumm.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50513458,13.39400768",
+  "note": ""
+ },
+ {
+  "name": "Galerie Bernet Bertram",
+  "kind": "commercial",
+  "address": "Goethestr. 2-3",
+  "area": null,
+  "opening_hours": "We-Fr 14:00-18:00; Sa 12:00-16:00",
+  "url": "https://www.bernet-bertram.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Goethestr.%202-3%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Brusberg Wunderkammer",
+  "kind": "commercial",
+  "address": "Friedbergstr. 29",
+  "area": null,
+  "opening_hours": "Th-Fr 11:00-18:00; Sa 11:00-14:00",
+  "url": "https://www.galerie-brusberg.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Friedbergstr.%2029%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Buchholz",
+  "kind": "commercial",
+  "address": "Fasanenstr. 30/31, 10719",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.galeriebuchholz.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50070953,13.32664967",
+  "note": ""
+ },
+ {
+  "name": "galerie burster",
+  "kind": "commercial",
+  "address": "Markgrafenstrasse 68",
+  "area": null,
+  "opening_hours": "Th-Fr 12:00-18:00; Sa 12:00-16:00",
+  "url": "https://www.galerieburster.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Markgrafenstrasse%2068%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Creative Game",
+  "kind": "commercial",
+  "address": "Jägerstraße 12A",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.galerie-creative-game.com/",
+  "map": "https://www.google.com/maps/search/?api=1&query=J%C3%A4gerstra%C3%9Fe%2012A%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Deschler Berlin",
+  "kind": "commercial",
+  "address": "Auguststr. 61",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://www.deschler-berlin.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Auguststr.%2061%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Dittmar",
+  "kind": "commercial",
+  "address": "Auguststr. 22",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://www.galerie-dittmar.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Auguststr.%2022%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Edu",
+  "kind": "commercial",
+  "address": "Mörikestr. 10, 12437",
+  "area": "Treptow-Köpenick",
+  "opening_hours": "Tu-Fr 14:00-17:00",
+  "url": "http://www.galerie-edu.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4659391,13.4847088",
+  "note": ""
+ },
+ {
+  "name": "Galerie EIGEN + ART Berlin",
+  "kind": "commercial",
+  "address": "Auguststr. 26, 10117",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.eigen-art.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52692032,13.39712048",
+  "note": ""
+ },
+ {
+  "name": "GALERIE FRIEDMANN-HAHN",
+  "kind": "commercial",
+  "address": "Wielandstr. 14",
+  "area": null,
+  "opening_hours": "Tu-Fr 12:00-18:00; Sa 12:00-16:00",
+  "url": "https://www.galeriefriedmann-hahn.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Wielandstr.%2014%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Friese",
+  "kind": "commercial",
+  "address": "Meierottostr. 1, 10719",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 12:00-16:00",
+  "url": "http://www.galeriefriese.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49788910470062,13.327883086293633",
+  "note": ""
+ },
+ {
+  "name": "Galerie Gegen & Lücke",
+  "kind": "commercial",
+  "address": "Rosa-Luxemburg-Straße 35",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "https://www.culterim.de/galerie",
+  "map": "https://www.google.com/maps/search/?api=1&query=Rosa-Luxemburg-Stra%C3%9Fe%2035%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Georg Nothelfer",
+  "kind": "commercial",
+  "address": "Corneliusstr. 3, 10787",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Fr 12:00-19:00; Sa 12:00-18:00; Dec 23-Jan 02 off",
+  "url": "http://www.galerie-nothelfer.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5069894,13.3505665",
+  "note": ""
+ },
+ {
+  "name": "Galerie Gilla Lörcher",
+  "kind": "commercial",
+  "address": "Grolmanstr. 28",
+  "area": null,
+  "opening_hours": "We-Fr 13:00-18:00; Sa 12:00-16:00",
+  "url": "https://www.galeriegillaloercher.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Grolmanstr.%2028%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Guido W. Baudach",
+  "kind": "commercial",
+  "address": "Pohlstr. 67, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 11:00-18:00; Dec 23-Jan 09 off",
+  "url": "http://www.guidowbaudach.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50080490,13.36298370",
+  "note": ""
+ },
+ {
+  "name": "Galerie Horst Dietrich",
+  "kind": "commercial",
+  "address": "Giesebrechtstr. 19",
+  "area": null,
+  "opening_hours": "We-Fr 15:00-19:00; Sa 12:00-15:00",
+  "url": "https://www.galerie-dietrich.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Giesebrechtstr.%2019%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Isabella Bortolozzi",
+  "kind": "commercial",
+  "address": "Schöneberger Ufer 61, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "http://www.bortolozzi.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50547028,13.36555958",
+  "note": ""
+ },
+ {
+  "name": "Galerie Judin (Bülowstr. 18)",
+  "kind": "commercial",
+  "address": "Bülowstr. 18, 10783",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Su 11:00-18:00",
+  "url": "http://www.galeriejudin.com/",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4979843,13.3597419",
+  "note": ""
+ },
+ {
+  "name": "Galerie Judin (Potsdamer Str. 83)",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 83, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.galeriejudin.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50204086,13.36561966",
+  "note": ""
+ },
+ {
+  "name": "Galerie Kai Erdmann",
+  "kind": "commercial",
+  "address": "Schweidnitzer Str. 17, 10709",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.galeriekaierdmann.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4950698,13.2980357",
+  "note": ""
+ },
+ {
+  "name": "Galerie Kremers",
+  "kind": "commercial",
+  "address": "Schmiedehof 17",
+  "area": null,
+  "opening_hours": "We 12:00-18:30; Fr-Sa 12:00-19:00",
+  "url": "https://www.galerie-kremers.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Schmiedehof%2017%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Kuchling",
+  "kind": "commercial",
+  "address": "Karl-Marx-Allee 123",
+  "area": null,
+  "opening_hours": "We-Fr 14:00-19:00; Sa 13:00-18:00",
+  "url": "https://www.galerie-kuchling.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Karl-Marx-Allee%20123%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Martin Mertens",
+  "kind": "commercial",
+  "address": "Linienstr. 148",
+  "area": null,
+  "opening_hours": "We-Sa 13:00-18:00",
+  "url": "https://www.martinmertens.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Linienstr.%20148%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Max Hetzler I",
+  "kind": "commercial",
+  "address": "Bleibtreustr. 45, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.maxhetzler.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50399780,13.31999588",
+  "note": ""
+ },
+ {
+  "name": "Galerie Max Hetzler II",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 77-87, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.maxhetzler.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5019746,13.3662125",
+  "note": ""
+ },
+ {
+  "name": "Galerie Max Mayer",
+  "kind": "commercial",
+  "address": "Hardenbergstr. 9A, 3. Hof, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Sa 11:00-18:00",
+  "url": "http://www.maxmayer.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5096337,13.3247148",
+  "note": ""
+ },
+ {
+  "name": "Galerie Michael Haas",
+  "kind": "commercial",
+  "address": "Niebuhrstr. 5, 10629",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Mo-Fr 09:00-18:00",
+  "url": "http://www.galeriemichaelhaas.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50444031,13.31797981",
+  "note": ""
+ },
+ {
+  "name": "Galerie Michael Werner",
+  "kind": "commercial",
+  "address": "Hardenbergstr. 9A, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 10:00-16:00",
+  "url": "http://www.michaelwerner.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5103804,13.3236505",
+  "note": ""
+ },
+ {
+  "name": "Galerie Molitor",
+  "kind": "commercial",
+  "address": "Kurfürstenstr. 143, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 11:00-18:00",
+  "url": "http://www.galeriemolitor.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5003946,13.3598864",
+  "note": ""
+ },
+ {
+  "name": "Galerie Mond Fine Arts - Frieda Vogel",
+  "kind": "commercial",
+  "address": "Bleibtreustr. 17",
+  "area": null,
+  "opening_hours": "Tu 12:00-18:00; We 12:00-16:00; Th-Fr 12:00-18:00; Sa 12:00-16:00",
+  "url": "https://galeriemond.de/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Bleibtreustr.%2017%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Mutare",
+  "kind": "commercial",
+  "address": "Giesebrechtstr. 12",
+  "area": null,
+  "opening_hours": "We-Fr 13:00-18:00; Sa 11:00-15:00",
+  "url": "https://www.galeriemutare.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Giesebrechtstr.%2012%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Nagel Draxler",
+  "kind": "commercial",
+  "address": "Weydingerstr. 2/4, 10178",
+  "area": "Mitte",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 12:00-18:00",
+  "url": "http://www.nagel-draxler.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52605820,13.41147995",
+  "note": ""
+ },
+ {
+  "name": "Galerie Neu",
+  "kind": "commercial",
+  "address": "Linienstr. 119 ABC, 10115",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.galerieneu.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52721405,13.39127731",
+  "note": ""
+ },
+ {
+  "name": "Galerie Nordenhake",
+  "kind": "commercial",
+  "address": "Goethestr. 2–3, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 12:00-18:00",
+  "url": "http://www.nordenhake.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5088018,13.3242994",
+  "note": ""
+ },
+ {
+  "name": "Galerie Poll",
+  "kind": "commercial",
+  "address": "Gipsstr. 3",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://www.poll-berlin.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Gipsstr.%203%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Russi Klenner",
+  "kind": "commercial",
+  "address": "Luckauer Str. 16, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "We-Fr 12:00-18:00; Sa 11:00-16:00",
+  "url": "http://www.russiklenner.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50321198,13.41337585",
+  "note": ""
+ },
+ {
+  "name": "Galerie Sandau",
+  "kind": "commercial",
+  "address": "Tucholskystr. 38",
+  "area": null,
+  "opening_hours": "Tu-Su 12:00-18:00",
+  "url": "https://www.galerie-sandau.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Tucholskystr.%2038%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Schlagsahne",
+  "kind": "commercial",
+  "address": "Lützowstraße 21",
+  "area": null,
+  "opening_hours": "We-Sa 13:00-18:00",
+  "url": "https://schlagsahne.berlin/",
+  "map": "https://www.google.com/maps/search/?api=1&query=L%C3%BCtzowstra%C3%9Fe%2021%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Sievi",
+  "kind": "commercial",
+  "address": "Gneisenaustr. 112",
+  "area": null,
+  "opening_hours": "We-Fr 14:00-19:00; Sa 11:00-16:00",
+  "url": "https://www.galerie-sievi.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Gneisenaustr.%20112%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "galerie son",
+  "kind": "commercial",
+  "address": "Schinkelplatz 4",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.galerie-son.com/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Schinkelplatz%204%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Springer Berlin",
+  "kind": "commercial",
+  "address": "Fasanenstr. 13",
+  "area": null,
+  "opening_hours": "Tu-Fr 12:00-18:00; Sa 12:00-15:00",
+  "url": "https://www.galeriespringer.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Fasanenstr.%2013%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "GALERIE TAMMEN",
+  "kind": "commercial",
+  "address": "Hedemannstr. 14",
+  "area": null,
+  "opening_hours": "Tu-Sa 13:00-17:00",
+  "url": "https://www.galerie-tammen.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Hedemannstr.%2014%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Galerie Tanja Wagner",
+  "kind": "commercial",
+  "address": "Pohlstr. 64, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.tanjawagner.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50138855,13.36213398",
+  "note": ""
+ },
+ {
+  "name": "Galerie Thomas Fischer",
+  "kind": "commercial",
+  "address": "Mulackstr. 14, 10119",
+  "area": "Mitte",
+  "opening_hours": "Th-Sa 12:00-18:00; Dec 21-Jan 06 off",
+  "url": "http://www.galeriethomasfischer.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5276158,13.4051437",
+  "note": ""
+ },
+ {
+  "name": "Galerie Thomas Schulte (Charlottenstr. 24)",
+  "kind": "commercial",
+  "address": "Charlottenstr. 24, 10117",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "http://www.galeriethomasschulte.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.51012039,13.39208031",
+  "note": ""
+ },
+ {
+  "name": "Galerie Thomas Schulte (Potsdamer Str. 81b)",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 81b, 1st floor, not barrier-free",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "https://www.indexberlin.com/venues/list/35013/galerie-thomas-schulte",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5021483,13.3660343",
+  "note": ""
+ },
+ {
+  "name": "Galerie Volker Diehl",
+  "kind": "commercial",
+  "address": "Niebuhrstr. 2",
+  "area": null,
+  "opening_hours": "Tu-Fr 11:00-18:00; Dec 24-Jan 04 off",
+  "url": "http://www.galerievolkerdiehl.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5043672,13.318908",
+  "note": ""
+ },
+ {
+  "name": "HAUNT",
+  "kind": "commercial",
+  "address": "Kluckstr. 23a / Hof, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 14:00-18:00; Dec 23-Jan 05 off",
+  "url": "http://www.frontviews.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50359344,13.36177254",
+  "note": ""
+ },
+ {
+  "name": "Haverkampf Leistenschneider",
+  "kind": "commercial",
+  "address": "Mommsenstr. 67, 10629",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Fr 11:00-18:00; Sa 11:00-16:00; Dec 21-Jan 06 off",
+  "url": "http://www.haverkampfleistenschneider.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50268555,13.31867886",
+  "note": ""
+ },
+ {
+  "name": "Hilleckes Gallery",
+  "kind": "commercial",
+  "address": "Wielandstr. 30",
+  "area": null,
+  "opening_hours": "Tu 11:00-18:00; We 11:00-15:00; Th-Fr 11:00-18:00; Sa 11:00-15:00",
+  "url": "https://www.hilleckesgallery.art",
+  "map": "https://www.google.com/maps/search/?api=1&query=Wielandstr.%2030%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Hua International",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 81b, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.hua-international.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50214767,13.36603451",
+  "note": ""
+ },
+ {
+  "name": "JARMUSCHEK + PARTNER",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 81 A",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.jarmuschek.de/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Potsdamer%20Str.%2081%20A%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "JRGallery",
+  "kind": "commercial",
+  "address": "Goethestr. 81",
+  "area": null,
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 11:00-16:00",
+  "url": "https://www.jrgallery.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Goethestr.%2081%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "kajetan",
+  "kind": "commercial",
+  "address": "Grolmanstr. 58, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Th-Sa 12:00-18:00",
+  "url": "http://www.kajetan.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5084869,13.3207441",
+  "note": ""
+ },
+ {
+  "name": "Klemm's",
+  "kind": "commercial",
+  "address": "Leipziger Str. 58, 10117",
+  "area": "Mitte",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.klemms-berlin.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.51133,13.39702",
+  "note": ""
+ },
+ {
+  "name": "Konrad Fischer Galerie",
+  "kind": "commercial",
+  "address": "Neue Grünstr. 12, 10179",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.konradfischergalerie.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50949478,13.40520954",
+  "note": ""
+ },
+ {
+  "name": "KORNFELD Galerie Berlin",
+  "kind": "commercial",
+  "address": "Fasanenstr. 26",
+  "area": null,
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "https://www.galeriekornfeld.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Fasanenstr.%2026%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "KOW",
+  "kind": "commercial",
+  "address": "Frobenstr. 1, 10783",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.kow-berlin.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.500088,13.3598222",
+  "note": ""
+ },
+ {
+  "name": "Kraupa-Tuskany Zeidler",
+  "kind": "commercial",
+  "address": "Regina-Jonas-Str. 41/43, 10999",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.k-t-z.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49685287,13.41832256",
+  "note": ""
+ },
+ {
+  "name": "Kunsthandel Wolfgang Werner",
+  "kind": "commercial",
+  "address": "Fasanenstr. 72",
+  "area": null,
+  "opening_hours": "Tu-Fr 10:00-18:00; Sa 11:00-15:00",
+  "url": "https://www.kunsthandel-werner.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Fasanenstr.%2072%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "KWADRAT",
+  "kind": "commercial",
+  "address": "Reichenberger Str. 125 / HH, 10999",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "We-Fr 13:00-19:00",
+  "url": "http://www.kwadrat.org",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49551773,13.43127346",
+  "note": ""
+ },
+ {
+  "name": "Köppe Contemporary",
+  "kind": "commercial",
+  "address": "Knausstr. 19",
+  "area": null,
+  "opening_hours": "Tu-Fr 16:00-19:00; Sa 11:00-17:00",
+  "url": "https://www.villa-koeppe.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Knausstr.%2019%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Lars Friedrich",
+  "kind": "commercial",
+  "address": "Kantstr. 154 A, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We 12:00-16:00; Th-Sa 13:00-18:00",
+  "url": "http://www.larsfriedrich.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50526810,13.32736015",
+  "note": ""
+ },
+ {
+  "name": "Laura Mars Gallery",
+  "kind": "commercial",
+  "address": "Bülowstr. 52, 10783",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Fr 13:00-19:00; Sa 13:00-18:00; Dec 19-Jan 12 off",
+  "url": "http://www.lauramars.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49446487,13.36722946",
+  "note": ""
+ },
+ {
+  "name": "LOOCK Galerie",
+  "kind": "commercial",
+  "address": "Ackerstr. 171",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.loock-galerie.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5295737,13.3971966",
+  "note": ""
+ },
+ {
+  "name": "LOUCHE OPS",
+  "kind": "commercial",
+  "address": "Viktoria Luise Platz 6",
+  "area": null,
+  "opening_hours": "Sa 13:00-18:00",
+  "url": "http://www.louche-ops.org",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4961143,13.3412049",
+  "note": ""
+ },
+ {
+  "name": "max goelitz",
+  "kind": "commercial",
+  "address": "Rudi-Dutschke-Str. 26, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Th-Sa 13:00-18:00",
+  "url": "http://www.maxgoelitz.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5069712,13.3914743",
+  "note": ""
+ },
+ {
+  "name": "Meyer Riegger",
+  "kind": "commercial",
+  "address": "Schaperstr. 14, 10719",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00; Dec 21-Jan 10 off",
+  "url": "http://www.meyer-riegger.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49964142,13.33047771",
+  "note": ""
+ },
+ {
+  "name": "mianki.Gallery",
+  "kind": "commercial",
+  "address": "Kalckreuthstr. 15",
+  "area": null,
+  "opening_hours": "Tu-Fr 14:00-18:00; Sa 11:00-16:00",
+  "url": "https://www.mianki.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Kalckreuthstr.%2015%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Migrant Bird Space",
+  "kind": "commercial",
+  "address": "Koppenplatz 5",
+  "area": null,
+  "opening_hours": "Tu-Sa 13:00-18:00",
+  "url": "https://migrantbirdspace.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Koppenplatz%205%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "MOUNTAINS",
+  "kind": "commercial",
+  "address": "Weydingerstr. 6",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.mountains.gallery",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5261397,13.4117645",
+  "note": ""
+ },
+ {
+  "name": "Nagel Draxler Kabinett",
+  "kind": "commercial",
+  "address": "Rosa-Luxemburg-Str. 33, 10178",
+  "area": "Mitte",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 12:00-18:00",
+  "url": "http://www.nagel-draxler.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5262372,13.4109092",
+  "note": ""
+ },
+ {
+  "name": "neugerriemschneider (Christinenstr. 18-19)",
+  "kind": "commercial",
+  "address": "Christinenstr. 18-19, Haus 9, 10119",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://+49 (0)30 288 772 77",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5314115,13.4106797",
+  "note": ""
+ },
+ {
+  "name": "neugerriemschneider (Linienstr. 155)",
+  "kind": "commercial",
+  "address": "Linienstr. 155, 10115",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://+49 (0)30 288 772 77",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52767944,13.39406967",
+  "note": ""
+ },
+ {
+  "name": "Nizza",
+  "kind": "commercial",
+  "address": "Schweidnitzer Str. 17, 10709",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.nizza.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4950698,13.2980357",
+  "note": ""
+ },
+ {
+  "name": "Noack Galerie",
+  "kind": "commercial",
+  "address": "Am Spreebord 9a",
+  "area": null,
+  "opening_hours": "Mo-Th 10:00-16:00; Fr 10:00-14:00",
+  "url": "https://noack.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=Am%20Spreebord%209a%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "nüüd.berlin",
+  "kind": "commercial",
+  "address": "Kronenstr. 18",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "https://www.fine-art.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=Kronenstr.%2018%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "OFFICE IMPART",
+  "kind": "commercial",
+  "address": "Waldenserstr. 2-4, 10551",
+  "area": "Mitte",
+  "opening_hours": "We-Fr 15:00-18:00",
+  "url": "http://www.officeimpart.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5295021,13.3370577",
+  "note": ""
+ },
+ {
+  "name": "Persons Projects",
+  "kind": "commercial",
+  "address": "Lindenstr. 35, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.personsprojects.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.506500,13.397944",
+  "note": ""
+ },
+ {
+  "name": "præsent",
+  "kind": "commercial",
+  "address": "Gerichtstr. 12-13, 13347",
+  "area": "Mitte",
+  "opening_hours": "Sa 12:00-16:00",
+  "url": "http://www.praesent.info",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5434831,13.3758179",
+  "note": ""
+ },
+ {
+  "name": "PSM",
+  "kind": "commercial",
+  "address": "Schöneberger Ufer 61, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "http://www.psm-gallery.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.505648,13.365738",
+  "note": ""
+ },
+ {
+  "name": "Robert Grunenberg",
+  "kind": "commercial",
+  "address": "Kantstr. 147, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "We-Sa 11:00-18:00",
+  "url": "http://www.robertgrunenberg.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5055496,13.3239987",
+  "note": ""
+ },
+ {
+  "name": "ROBERT MORAT GALERIE",
+  "kind": "commercial",
+  "address": "Linienstr. 107",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "https://www.robertmorat.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Linienstr.%20107%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Schiefe Zähne",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 103, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "We-Fr 13:00-18:00; Sa 13:00-16:00",
+  "url": "http://www.schiefe-zaehne.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5004042,13.3637222",
+  "note": ""
+ },
+ {
+  "name": "SCHMALFUSS BERLIN - contemporary fine arts",
+  "kind": "commercial",
+  "address": "Knesebeckstr. 11",
+  "area": null,
+  "opening_hours": "Mo-Sa 11:00-18:00",
+  "url": "https://www.galerie-schmalfuss.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Knesebeckstr.%2011%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Semjon Contemporary",
+  "kind": "commercial",
+  "address": "Schröderstr. 1",
+  "area": null,
+  "opening_hours": "Tu-Sa 13:00-19:00",
+  "url": "https://www.semjoncontemporary.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Schr%C3%B6derstr.%201%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Shahin Zarinbal",
+  "kind": "commercial",
+  "address": "Muskauer Str. 24, 10997",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Th-Sa 14:00-18:00",
+  "url": "http://www.shahinzarinbal.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5030909,13.4272424",
+  "note": ""
+ },
+ {
+  "name": "Société",
+  "kind": "commercial",
+  "address": "Wielandstr. 26, 10707",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.societeberlin.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50009918,13.31527424",
+  "note": ""
+ },
+ {
+  "name": "soft power",
+  "kind": "commercial",
+  "address": "Fürbringerstr. 11, 10961",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Th-Sa 15:00-19:00",
+  "url": "http://www.softpower.world",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4928902,13.3960431",
+  "note": ""
+ },
+ {
+  "name": "Soy Capitán",
+  "kind": "commercial",
+  "address": "Lindenstr. 34, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "http://www.soycapitan.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5062275,13.3980673",
+  "note": ""
+ },
+ {
+  "name": "Sprüth Magers",
+  "kind": "commercial",
+  "address": "Oranienburger Str. 18, 10178",
+  "area": "Mitte",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.spruethmagers.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52413177,13.39713955",
+  "note": ""
+ },
+ {
+  "name": "Studio Hanniball",
+  "kind": "commercial",
+  "address": "Pappelallee 15, 10437",
+  "area": "Pankow",
+  "opening_hours": "Tu 14:00-18:00; Fr-Sa 14:00-18:00",
+  "url": "http://www.studio-hanniball.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5430652,13.4148661",
+  "note": ""
+ },
+ {
+  "name": "subjectobject",
+  "kind": "commercial",
+  "address": "Grunewaldstr. 79",
+  "area": null,
+  "opening_hours": "Tu-Sa 12:00-18:30",
+  "url": "https://www.subjectobject.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Grunewaldstr.%2079%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Super Super Markt",
+  "kind": "commercial",
+  "address": "Brunnenstr. 22, 10119",
+  "area": "Mitte",
+  "opening_hours": "We-Fr 11:00-18:00; Sa 14:00-18:00",
+  "url": "http://www.super-super-markt.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5331928,13.3990591",
+  "note": ""
+ },
+ {
+  "name": "Tanya Leighton",
+  "kind": "commercial",
+  "address": "Kurfürstenstr. 24/25, 10785",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Fr 11:00-18:00; Sa 13:00-18:00",
+  "url": "http://www.tanyaleighton.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49995041,13.36452961",
+  "note": ""
+ },
+ {
+  "name": "Taubert Contemporary",
+  "kind": "commercial",
+  "address": "Knesebeckstr. 90",
+  "area": null,
+  "opening_hours": "We-Sa 12:00-18:00",
+  "url": "https://taubertcontemporary.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Knesebeckstr.%2090%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Trautwein Herleth",
+  "kind": "commercial",
+  "address": "Regina-Jonas-Str. 41/43, 10999",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.trautweinherleth.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49691010,13.41872025",
+  "note": ""
+ },
+ {
+  "name": "Under The Mango Tree",
+  "kind": "commercial",
+  "address": "Merseburger Str. 14",
+  "area": null,
+  "opening_hours": "Tu-Fr 15:30-18:30; Sa 13:00-16:30",
+  "url": "https://underthemangotree.de/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Merseburger%20Str.%2014%2C%20%20Berlin",
+  "note": ""
+ },
+ {
+  "name": "Walter Storms Galerie",
+  "kind": "commercial",
+  "address": "Potsdamer Str. 81A",
+  "area": null,
+  "opening_hours": "Th-Sa 12:00-18:00",
+  "url": "http://www.storms-galerie.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5022169,13.3658771",
+  "note": ""
+ },
+ {
+  "name": "Wentrup",
+  "kind": "commercial",
+  "address": "Knesebeckstr. 95, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.wentrupgallery.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50930023,13.32325649",
+  "note": ""
+ },
+ {
+  "name": "Zilberman",
+  "kind": "commercial",
+  "address": "Goethestr. 82, 10623",
+  "area": "Charlottenburg-Wilmersdorf",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.zilbermangallery.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50862885,13.32176018",
+  "note": ""
+ },
+ {
+  "name": "Zwinger Galerie",
+  "kind": "commercial",
+  "address": "Mansteinstr. 5, 10783",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 12:00-18:00",
+  "url": "http://www.zwinger-galerie.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49264145,13.36602974",
+  "note": ""
+ },
+ {
   "name": "Aedes Gallery",
   "kind": "gallery",
   "address": "Christinenstraße 18-19, 10119",
@@ -28,6 +1308,26 @@
   "url": "https://baerenzwinger.berlin/",
   "map": "https://www.google.com/maps/search/?api=1&query=Rungestra%C3%9Fe%2030%20%28K%C3%B6llnischer%20Park%29%2C%2010179%20Berlin",
   "note": "Former bear pit, now a district-run art space."
+ },
+ {
+  "name": "CCA Berlin – Center for Contemporary Arts",
+  "kind": "gallery",
+  "address": "Kaiser-Wilhelm-Gedächtniskirche, Foyergebäude, Breitscheidplatz, 10789",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Sa 11:00-18:00",
+  "url": "http://www.cca.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.504818,13.335082",
+  "note": "Non-profit art centre at Breitscheidplatz."
+ },
+ {
+  "name": "Deutscher Künstlerbund",
+  "kind": "gallery",
+  "address": "Markgrafenstr. 67, 10969",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Fr 14:00-18:00",
+  "url": "http://www.kuenstlerbund.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50582123,13.39387989",
+  "note": "Exhibitions by the national artists' association."
  },
  {
   "name": "European Roma Institute for Arts and Culture",
@@ -58,6 +1358,46 @@
   "url": "https://www.berlin.de/kunst-und-kultur-neukoelln/kulturorte/galerie-im-koernerpark/",
   "map": "https://www.google.com/maps/search/?api=1&query=52.4711895,13.4366053",
   "note": "District-run gallery in the Körnerpark orangery."
+ },
+ {
+  "name": "Galerie im Turm",
+  "kind": "gallery",
+  "address": "Frankfurter Tor 1, 10243",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Sa-Su 14:00-19:00; Mo-Fr 12:00-18:00",
+  "url": "http://www.galerie-im-turm.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.51659012,13.45275021",
+  "note": "District-run gallery at Frankfurter Tor."
+ },
+ {
+  "name": "Galerie Kulturhaus Spandau",
+  "kind": "gallery",
+  "address": "Mauerstr. 6",
+  "area": null,
+  "opening_hours": "Mo-Fr 13:00-18:00; Sa 14:00-18:00",
+  "url": "https://kulturhaus-spandau.de/ev_place/galerie-kulturhaus/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Mauerstr.%206%2C%20%20Berlin",
+  "note": "District-run gallery in Spandau's cultural centre."
+ },
+ {
+  "name": "Galerie Pankow",
+  "kind": "gallery",
+  "address": "Breite Str. 8",
+  "area": null,
+  "opening_hours": "Tu-Fr 12:00-20:00; Sa-Su 14:00-20:00",
+  "url": "https://www.galerie-pankow.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Breite%20Str.%208%2C%20%20Berlin",
+  "note": "District-run gallery in Pankow."
+ },
+ {
+  "name": "Galerie Parterre",
+  "kind": "gallery",
+  "address": "Danziger Str. 101/103/105",
+  "area": null,
+  "opening_hours": "We-Sa 16:00-21:00",
+  "url": "https://www.galerieparterre.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Danziger%20Str.%20101/103/105%2C%20%20Berlin",
+  "note": "District-run gallery in the Kulturbrauerei area, open evenings."
  },
  {
   "name": "Galerie Wedding",
@@ -100,6 +1440,26 @@
   "note": "Artist-run project space."
  },
  {
+  "name": "Gutshaus Steglitz",
+  "kind": "gallery",
+  "address": "Schlossstr. 48",
+  "area": null,
+  "opening_hours": "Mo-Su 10:00-18:00",
+  "url": "http://www.berlin.de/kultur-steglitz-zehlendorf",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.4547861,13.3177899",
+  "note": "District-run gallery in the Wrangel manor house."
+ },
+ {
+  "name": "Haus am Kleistpark",
+  "kind": "gallery",
+  "address": "Grunewaldstr. 6–7, 10823",
+  "area": "Tempelhof-Schöneberg",
+  "opening_hours": "Tu-Su 11:00-18:00",
+  "url": "http://www.hausamkleistpark.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.49057007,13.35733986",
+  "note": "District-run exhibition house in Schöneberg."
+ },
+ {
   "name": "Haus am Lützowplatz",
   "kind": "gallery",
   "address": "Lützowplatz 9, 10785",
@@ -120,6 +1480,16 @@
   "note": "Artist-run project space."
  },
  {
+  "name": "ifa-Galerie Berlin",
+  "kind": "gallery",
+  "address": "Linienstr. 139/140, 10115",
+  "area": "Mitte",
+  "opening_hours": "Tu-We 14:00-18:00; Fr-Su 14:00-18:00; Th 14:00-20:00",
+  "url": "http://www.untietotie.org/#home",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52653122,13.38988018",
+  "note": "Gallery of the Institute for Foreign Cultural Relations."
+ },
+ {
   "name": "Klosterruine",
   "kind": "gallery",
   "address": "Klosterstraße 73a, 10179",
@@ -132,11 +1502,11 @@
  {
   "name": "Kommunale Galerie Berlin",
   "kind": "gallery",
-  "address": "Hohenzollerndamm 176, 10713",
-  "area": "Charlottenburg-Wilmersdorf",
-  "opening_hours": "Tu-Fr 10:00-17:00; We 10:00-19:00; Su 11:00-17:00",
-  "url": "https://www.kommunalegalerie-berlin.de/",
-  "map": "https://www.google.com/maps/search/?api=1&query=52.4894924,13.3120475",
+  "address": "Hohenzollerndamm 176",
+  "area": null,
+  "opening_hours": "Tu,Th,Fr 10:00-18:00; We 10:00-19:00; Sa,Su 11:00-19:00; Dec 21-Jan 01 off; Dec 29-30 10:00-18:00",
+  "url": "https://www.kommunalegalerie-berlin.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Hohenzollerndamm%20176%2C%20%20Berlin",
   "note": "District-run gallery of Charlottenburg-Wilmersdorf."
  },
  {
@@ -160,6 +1530,26 @@
   "note": "District-run contemporary art space."
  },
  {
+  "name": "Kunstquartier Bethanien – Studio 1",
+  "kind": "gallery",
+  "address": "Mariannenplatz 2, 10997",
+  "area": "Friedrichshain-Kreuzberg",
+  "opening_hours": "Tu-Su 14:00-19:00",
+  "url": "http://www.kunstquartier-bethanien.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.50349045,13.42496967",
+  "note": "District-run exhibition room in the Bethanien."
+ },
+ {
+  "name": "Kunstverein am Rosa–Luxemburg–Platz",
+  "kind": "gallery",
+  "address": "Rosa-Luxemburg-Str. 45, 10178",
+  "area": "Mitte",
+  "opening_hours": "Th-Sa 14:00-18:00",
+  "url": "http://www.rosa-luxemburg-platz.net",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5272273,13.4103406",
+  "note": "Small non-profit art association."
+ },
+ {
   "name": "Kunstverein Tiergarten at rk – Galerie für zeitgenössische Kunst",
   "kind": "gallery",
   "address": "Möllendorffstraße 6, 10367",
@@ -180,6 +1570,26 @@
   "note": "Art association showing artists from Eastern Europe and Central Asia."
  },
  {
+  "name": "Lothar Wolleh Raum",
+  "kind": "gallery",
+  "address": "Linienstr. 83a",
+  "area": null,
+  "opening_hours": "Fr-Sa 15:00-18:00",
+  "url": "https://www.lothar-wolleh.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=Linienstr.%2083a%2C%20%20Berlin",
+  "note": "Space for the photographer Lothar Wolleh's work."
+ },
+ {
+  "name": "Michel Majerus Estate",
+  "kind": "gallery",
+  "address": "Knaackstr. 12, 10405",
+  "area": "Pankow",
+  "opening_hours": "Sa 11:00-18:00",
+  "url": "http://www.michelmajerus.com",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.53427124,13.41991043",
+  "note": "The late painter Michel Majerus's studio and archive."
+ },
+ {
   "name": "n.b.k. – Neuer Berliner Kunstverein",
   "kind": "gallery",
   "address": "Chausseestraße 128-129, 10115",
@@ -198,6 +1608,16 @@
   "url": "http://www.ngbk.de/",
   "map": "https://www.google.com/maps/search/?api=1&query=52.521782,13.407564",
   "note": "Members-run contemporary art association."
+ },
+ {
+  "name": "Polish Institute",
+  "kind": "gallery",
+  "address": "Burgstraße 27",
+  "area": null,
+  "opening_hours": "Tu-Th 13:00-18:00; Fr 13:00-17:00",
+  "url": "",
+  "map": "https://www.google.com/maps/search/?api=1&query=Burgstra%C3%9Fe%2027%2C%20%20Berlin",
+  "note": "Exhibitions of the Polish cultural institute."
  },
  {
   "name": "Raum für drastische Maßnahmen",
@@ -230,6 +1650,26 @@
   "note": "Non-profit art space."
  },
  {
+  "name": "Schloss Biesdorf",
+  "kind": "gallery",
+  "address": "Alt-Biesdorf 55, 12683",
+  "area": "Marzahn-Hellersdorf",
+  "opening_hours": "We-Th 10:00-18:00; Sa-Mo 10:00-18:00; Fr 12:00-21:00",
+  "url": "http://www.schlossbiesdorf.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.5098165,13.5576729",
+  "note": "District-run gallery in a small palace in its park."
+ },
+ {
+  "name": "Schwartzsche Villa",
+  "kind": "gallery",
+  "address": "Grunewaldstr. 55, 12165",
+  "area": "Steglitz-Zehlendorf",
+  "opening_hours": "Mo-Su 10:00-18:00",
+  "url": "http://www.schwartzsche-villa.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.45692444,13.31937885",
+  "note": "District-run gallery in a 19th-century villa in Steglitz."
+ },
+ {
   "name": "Spore-Haus",
   "kind": "gallery",
   "address": "Hermannstraße 86, 12051",
@@ -248,6 +1688,36 @@
   "url": "https://ngbk.de/en/besuch/station-urbaner-kulturen-ngbk-hellersdorf",
   "map": "https://www.google.com/maps/search/?api=1&query=52.5332266,13.6021834",
   "note": "nGbK's art space in Hellersdorf."
+ },
+ {
+  "name": "Studio / Galerie Nord",
+  "kind": "gallery",
+  "address": "Turmstr. 75, 10551",
+  "area": "Mitte",
+  "opening_hours": "Mo-Su 10:00-18:00",
+  "url": "http://www.galerienord.berlin",
+  "map": "https://www.google.com/maps/search/?api=1&query=52.52666855,13.33434391",
+  "note": "District-run project space of Kunstverein Tiergarten."
+ },
+ {
+  "name": "Verein Berliner Künstler",
+  "kind": "gallery",
+  "address": "Schöneberger Ufer 57",
+  "area": null,
+  "opening_hours": "We-Su 15:00-18:00",
+  "url": "https://www.vbk-art.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Sch%C3%B6neberger%20Ufer%2057%2C%20%20Berlin",
+  "note": "Exhibitions of Berlin's oldest artists' association (1841)."
+ },
+ {
+  "name": "Willy-Brandt-Haus exhibitions",
+  "kind": "gallery",
+  "address": "Stresemannstr. 28",
+  "area": null,
+  "opening_hours": "Tu-Su 12:00-18:00",
+  "url": "https://www.fkwbh.de",
+  "map": "https://www.google.com/maps/search/?api=1&query=Stresemannstr.%2028%2C%20%20Berlin",
+  "note": "Art and photo exhibitions in the SPD headquarters. Bring ID."
  },
  {
   "name": "Berlin Wall Memorial",
