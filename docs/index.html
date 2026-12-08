@@ -450,7 +450,8 @@ const PLACE_KINDS=[
   ["museum","Museums","#224F86"],["memorial","Memorials & history","#5E5E63"],
   ["gallery","Art spaces","#7A5A9C"],["park","Parks & gardens","#16683D"],
   ["church","Churches","#7E5330"],["library","Libraries","#3A73A0"],
-  ["market","Markets","#B65508"],["landmark","Landmarks & views","#C93A17"]];
+  ["market","Markets","#B65508"],["landmark","Landmarks & views","#C93A17"],
+  ["activity","Free activities","#C93A17"]];
 const PKIND=Object.fromEntries(PLACE_KINDS.map(([id,label,c])=>[id,{label,c}]));
 const pkindOf=p=>PKIND[p.kind]?p.kind:"museum";
 const freeState={kinds:new Set(),openNow:false};
@@ -459,16 +460,21 @@ function hoursLines(oh){
   if(!oh)return [];
   const s=oh.trim().replace(/(\d{2}:\d{2})\s*,\s*(?=(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g,"$1; ");
   if(/^24\/7$/.test(s))return ["Open 24 hours, every day"];
-  return s.split(";").map(r=>r.trim()).filter(Boolean).map(r=>
-    r.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,m=>DAYN[m])
+  const M="(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)";
+  const body=r=>r.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,m=>DAYN[m])
      .replace(/(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})/g,"$1–$2")
-     .replace(/([A-Za-z]{3})-([A-Za-z]{3})/g,"$1–$2")
-     .replace(/,(?=\S)/g,", ")
-     .replace(/\b(off|closed)\b/gi,"closed")
-     .replace(/\b00:00–24:00\b/,"open 24 hours")
-     .replace(/^public holidays closed$/,"Closed on public holidays")
-     .replace(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\b/,"$2 $1")
-     .replace(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/,m=>m));
+     .replace(/(Mon|Tue|Wed|Thu|Fri|Sat|Sun)-(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/g,"$1–$2")
+     .replace(/,(?=\S)/g,", ").replace(/\b(off|closed)\b/gi,"closed")
+     .replace(/^public holidays closed$/,"Closed on public holidays");
+  return s.split(";").map(r=>r.trim()).filter(Boolean).map(r=>{
+    let m=r.match(new RegExp(`^${M}\\s+(\\d{1,2})(?:\\s*-\\s*(?:${M}\\s*)?(\\d{1,2}))?\\s+(.*)$`));
+    if(m){const d1=+m[2],m2=m[3]||m[1],d2=m[4]?+m[4]:null;
+      const when=d2==null?`${d1} ${m[1]}`:(m2===m[1]?`${d1}–${d2} ${m[1]}`:`${d1} ${m[1]}–${d2} ${m2}`);
+      return `${when}: ${body(m[5])}`;}
+    m=r.match(new RegExp(`^${M}(?:\\s*-\\s*${M})?\\s*:?\\s+(.*)$`));
+    if(m)return `${m[1]}${m[2]?"–"+m[2]:""}: ${body(m[3])}`;
+    return body(r);
+  });
 }
 /* today's hours for a place, e.g. "10:00–18:00", "closed today", "open 24 hours" */
 function todayHours(oh){

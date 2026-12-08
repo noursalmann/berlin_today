@@ -5,7 +5,7 @@
   "events": 763,
   "recurring": 228,
   "oneoff": 535,
-  "always_free": 56,
+  "always_free": 84,
   "manual_check": 202
  },
  "sources": {
@@ -21703,11 +21703,11 @@
   {
    "name": "Abguss-Sammlung Antiker Plastik",
    "kind": "museum",
-   "address": "Schloßstraße 69B, 14059",
+   "address": "Schloßstraße 69b, 14059",
    "area": "Charlottenburg-Wilmersdorf",
-   "opening_hours": "Th-Su 14:00-17:00; PH off",
-   "url": "https://abguss-sammlung-berlin.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.518805,13.2970164",
+   "opening_hours": "Th-Su 14:00-17:00; Dec 24 off; Dec 25 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.abguss-sammlung-berlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.51883,13.297023",
    "note": "Plaster casts of ancient Greek and Roman sculpture."
   },
   {
@@ -21718,57 +21718,77 @@
    "opening_hours": "Tu-Fr 11:00-18:30; Su,Mo,PH 13:00-17:00",
    "url": "http://aedes.global/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5321702,13.4108887",
-   "note": ""
+   "note": "Architecture exhibitions."
   },
   {
-   "id": 106,
-   "name": "Alliiertenmuseum",
-   "url": "https://alliiertenmuseum.de",
+   "name": "AlliiertenMuseum",
    "kind": "museum",
-   "area": "Steglitz-Zehlendorf",
    "address": "Clayallee 135, 14195",
-   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
-   "note": "Museum of the Western Allies in Berlin from 1945 to 1994."
+   "area": "Steglitz-Zehlendorf",
+   "opening_hours": "Tu-Su 10:00-18:00",
+   "url": "http://www.alliiertenmuseum.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.455887,13.272667",
+   "note": "The Western Allies in Berlin, 1945–1994. The Outpost cinema building is closed for repairs."
   },
   {
    "name": "Anti-Kriegs-Museum",
    "kind": "museum",
    "address": "Brüsseler Straße 21, 13353",
    "area": "Mitte",
-   "opening_hours": "Mo-Su,PH 16:00-20:00",
-   "url": "https://anti-kriegs-museum.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5460206,13.3479549",
-   "note": "Small peace museum in Wedding, founded in 1925."
+   "opening_hours": "Mo-Su 16:00-20:00",
+   "url": "http://www.anti-kriegs-museum.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.546064,13.347988",
+   "note": "Peace museum founded in 1925. Not recommended for children under 13."
   },
   {
-   "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
+   "name": "Berlin Wall Memorial",
+   "kind": "memorial",
+   "address": "Bernauer Straße 111, 13355",
+   "area": "Mitte",
+   "opening_hours": "Tu-Su 10:00-18:00",
+   "url": "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-berliner-mauer",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.535079,13.389434",
+   "note": "Documentation centre and viewing tower; the open-air grounds are open daily 08:00–22:00."
+  },
+  {
+   "name": "Bikini Berlin roof terrace",
+   "kind": "activity",
+   "address": "Budapester Straße 38-50, 10787",
+   "area": "Charlottenburg-Wilmersdorf",
+   "opening_hours": "Mo-Su 09:00-21:00",
+   "url": "https://www.bikiniberlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=Budapester%20Stra%C3%9Fe%2038-50%2C%2010787%20Berlin",
+   "note": "Free roof terrace above the mall, looking straight into the zoo's monkey enclosure."
+  },
+  {
+   "name": "Bärenzwinger",
+   "kind": "gallery",
+   "address": "Rungestraße 30 (Köllnischer Park), 10179",
+   "area": "Mitte",
+   "opening_hours": "Mo-Su 10:00-18:00",
+   "url": "https://baerenzwinger.berlin/",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rungestra%C3%9Fe%2030%20%28K%C3%B6llnischer%20Park%29%2C%2010179%20Berlin",
+   "note": "Former bear pit, now a district-run art space."
+  },
+  {
+   "name": "Documentation Centre for Displacement, Expulsion, Reconciliation",
    "kind": "memorial",
    "address": "Stresemannstraße 90, 10963",
    "area": "Friedrichshain-Kreuzberg",
-   "opening_hours": "Tu-Su 10:00-19:00; Mo off",
+   "opening_hours": "Tu-Su 10:00-19:00; Dec 24 off; Dec 31 off",
    "url": "https://www.flucht-vertreibung-versoehnung.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5048708,13.3822143",
-   "note": "Exhibition on flight and forced migration in 20th-century Europe, at Anhalter Bahnhof."
+   "map": "https://www.google.com/maps/search/?api=1&query=52.504905,13.382295",
+   "note": "Flight and forced migration in 20th-century Europe."
   },
   {
-   "name": "Dokumentationszentrum NS-Zwangsarbeit",
+   "name": "East Side Gallery",
    "kind": "memorial",
-   "address": "Britzer Straße 5, 12439",
-   "area": "Treptow-Köpenick",
-   "opening_hours": "Tu-Su 10:00-18:00; Dec 24 off; Dec 31 off",
-   "url": "https://www.ns-zwangsarbeit.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4526171,13.5187641",
-   "note": "Former forced-labour camp in Schöneweide, with exhibitions on Nazi forced labour."
-  },
-  {
-   "name": "Erlebnis Europa",
-   "kind": "museum",
-   "address": "Unter den Linden 78, 10117",
-   "area": "Mitte",
-   "opening_hours": "Mo-Su 10:00-18:00",
-   "url": "https://visiting.europarl.europa.eu/de/visitor-offer/other-locations/europa-experience/berlin",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5167746,13.380424",
-   "note": "Interactive exhibition about the European Union, on Unter den Linden."
+   "address": "Mühlenstraße 73, 10243",
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "24/7",
+   "url": "https://www.stiftung-berliner-mauer.de/de/east-side-gallery",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.506375,13.439447",
+   "note": "1.3 km of the Berlin Wall painted by 118 artists."
   },
   {
    "name": "European Roma Institute for Arts and Culture",
@@ -21778,27 +21798,57 @@
    "opening_hours": "Mo-Fr 10:00-17:00; PH closed",
    "url": "https://eriac.org",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5223227,13.3789179",
-   "note": ""
+   "note": "Art and culture of Roma communities."
   },
   {
-   "id": 222,
-   "name": "FHXB Friedrichshain-Kreuzberg Museum",
-   "url": "https://fhxb-museum.de",
-   "kind": "museum",
-   "area": "Friedrichshain-Kreuzberg",
-   "address": "Adalbertstraße 95A, 10999",
-   "opening_hours": "Tu-Th 12:00-18:00; Fr-Su 10:00-20:00; Mo off",
-   "note": "District museum on the history of Friedrichshain and Kreuzberg."
-  },
-  {
-   "id": 77,
-   "name": "Futurium",
-   "url": "https://futurium.de",
-   "kind": "museum",
+   "name": "Felleshus – Nordic Embassies",
+   "kind": "gallery",
+   "address": "Rauchstraße 1, 10787",
    "area": "Mitte",
+   "opening_hours": "Mo-Fr 11:00-19:00; Sa,Su,PH 11:00-16:00",
+   "url": "https://www.nordischebotschaften.org/",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rauchstra%C3%9Fe%201%2C%2010787%20Berlin",
+   "note": "Exhibitions in the shared house of the five Nordic embassies. Bag check at the door."
+  },
+  {
+   "name": "FHXB Friedrichshain-Kreuzberg Museum",
+   "kind": "museum",
+   "address": "Adalbertstraße 95a, 10999",
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "Tu-Th 12:00-18:00; Fr-Su 10:00-20:00; Dec 24 off; Dec 31 off",
+   "url": "https://www.fhxb-museum.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.500546,13.418605",
+   "note": "District museum of Friedrichshain and Kreuzberg."
+  },
+  {
+   "name": "forum 1848 – Cemetery of the March Fallen",
+   "kind": "memorial",
+   "address": "Ernst-Zinna-Weg 1, 10249",
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "Mo-Su 09:00-20:00",
+   "url": "http://www.forum1848.de",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.52446,13.436687",
+   "note": "Graves and open-air exhibition on the 1848 revolution."
+  },
+  {
+   "name": "Forum Willy Brandt",
+   "kind": "museum",
+   "address": "Behrenstraße 15, 10117",
+   "area": "Mitte",
+   "opening_hours": "Mo-Su 11:00-17:00; Dec 24-Jan 01 off",
+   "url": "https://willy-brandt.de/ausstellungen/ausstellungen/forum-berlin/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.515312,13.38641",
+   "note": "Exhibition on the life of Willy Brandt. Closes for good on 31 January 2027 (the forum is moving)."
+  },
+  {
+   "name": "Futurium",
+   "kind": "museum",
    "address": "Alexanderufer 2, 10117",
-   "opening_hours": "Mo,We,Fr-Su 10:00-18:00; Th 10:00-20:00; Tu off",
-   "note": "Museum about the future: science, technology and how we could live."
+   "area": "Mitte",
+   "opening_hours": "Mo,We,Fr-Su 10:00-18:00; Th 10:00-20:00; Dec 24 off; Dec 31 off; Jan 01 13:00-18:00",
+   "url": "https://futurium.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.524088,13.374351",
+   "note": "House of the future: science, technology and how we could live."
   },
   {
    "name": "Galerie im Körnerpark",
@@ -21808,47 +21858,17 @@
    "opening_hours": "Mo-Su,PH 10:00-20:00; Dec 24-25 off; Dec 31-Jan 01 off",
    "url": "https://www.berlin.de/kunst-und-kultur-neukoelln/kulturorte/galerie-im-koernerpark/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.4711895,13.4366053",
-   "note": ""
+   "note": "District-run gallery in the Körnerpark orangery."
   },
   {
-   "id": 103,
-   "name": "Gedenkstätte Berliner Mauer",
-   "url": "https://stiftung-berliner-mauer.de",
-   "kind": "memorial",
+   "name": "Galerie Wedding",
+   "kind": "gallery",
+   "address": "Müllerstraße 146/147, 13353",
    "area": "Mitte",
-   "address": "Bernauer Str. 119, 13355",
-   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
-   "note": "The main Berlin Wall memorial along Bernauer Straße. The open-air grounds are open daily 08:00–22:00."
-  },
-  {
-   "id": 108,
-   "name": "Gedenkstätte Deutscher Widerstand",
-   "url": "https://gdw-berlin.de",
-   "kind": "memorial",
-   "area": "Tempelhof-Schöneberg",
-   "address": "Stauffenbergstraße 13–14, 10785",
-   "opening_hours": "Mo-We,Fr 09:00-18:00; Th 09:00-20:00; Sa,Su 10:00-18:00",
-   "note": "Memorial and exhibition on the German resistance to the Nazis, in the Bendlerblock."
-  },
-  {
-   "name": "Gedenkstätte Köpenicker Blutwoche",
-   "kind": "memorial",
-   "address": "Puchanstraße 12, 12555",
-   "area": "Treptow-Köpenick",
-   "opening_hours": "Tu,Th 10:00-18:00; Sa,Su 14:00-18:00",
-   "url": "https://www.berlin.de/museum-treptow-koepenick/gedenkstaette/startseite-der-gedenkst-tte-k-penicker-blutwoche-943089.php",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4549647,13.5786101",
-   "note": "Memorial in the former prison where the SA murdered opponents in June 1933."
-  },
-  {
-   "name": "Gedenkstätte Plötzensee",
-   "kind": "memorial",
-   "address": "Hüttigpfad, 13627",
-   "area": "Charlottenburg-Wilmersdorf",
-   "opening_hours": "09:00-17:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
-   "url": "https://www.gedenkstaette-ploetzensee.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5408803,13.3229326",
-   "note": "Memorial in the former execution shed of Plötzensee prison."
+   "opening_hours": "Mo-Su 10:00-18:00",
+   "url": "https://galeriewedding.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=M%C3%BCllerstra%C3%9Fe%20146/147%2C%2013353%20Berlin",
+   "note": "District-run space for contemporary art."
   },
   {
    "name": "GEDOK Berlin",
@@ -21858,7 +21878,17 @@
    "opening_hours": "We-Su 14:00-18:00",
    "url": "https://gedokberlin.de/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5092516,13.2967574",
-   "note": ""
+   "note": "Exhibitions by women artists."
+  },
+  {
+   "name": "German Resistance Memorial Center",
+   "kind": "memorial",
+   "address": "Stauffenbergstraße 13-14, 10785",
+   "area": "Mitte",
+   "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su 10:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.gdw-berlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.507666,13.363254",
+   "note": "Resistance to the Nazis, at the site of the 20 July 1944 plot."
   },
   {
    "name": "GISELA Freier Kunstraum Lichtenberg",
@@ -21868,7 +21898,17 @@
    "opening_hours": "Tu-Fr 12:00-16:00; Th 12:00-18:00; Sa 14:00-17:00",
    "url": "https://www.gisela.kulturring.berlin/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5048336,13.490377",
-   "note": ""
+   "note": "Non-profit art space in Lichtenberg."
+  },
+  {
+   "name": "Gotisches Haus",
+   "kind": "museum",
+   "address": "Breite Straße 32, 13597",
+   "area": "Spandau",
+   "opening_hours": "Oct-Mar Tu-Sa 10:00-18:00; Oct-Mar Su 12:00-18:00; Apr-Sep Mo-Sa 10:00-18:00; Apr-Sep Su 12:00-18:00; Dec 24-26 off; Jan 01 off",
+   "url": "http://www.gotischeshaus.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.53769,13.20677",
+   "note": "Medieval house in Spandau old town, with exhibitions."
   },
   {
    "name": "gr_und",
@@ -21878,67 +21918,97 @@
    "opening_hours": "We-Fr 15:00-19:00; Sa 14:00-18:00",
    "url": "https://gr-und.com/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5508666,13.3535915",
-   "note": ""
+   "note": "Artist-run project space."
   },
   {
-   "id": 251,
-   "name": "Haus am Lützowplatz",
-   "url": "https://www.hal-berlin.de/",
-   "kind": "gallery",
-   "area": "Tempelhof-Schöneberg",
-   "address": "Lützowplatz 9, 10785",
-   "opening_hours": "Tu-Su 11:00-18:00; Mo off",
-   "note": "Non-profit art house with changing contemporary art exhibitions."
-  },
-  {
-   "id": 105,
-   "name": "Haus der Wannsee-Konferenz",
-   "url": "https://ghwk.de",
+   "name": "Günter Litfin Memorial (border watchtower)",
    "kind": "memorial",
-   "area": "Steglitz-Zehlendorf",
-   "address": "Am Großen Wannsee 56–58, 14109",
-   "opening_hours": "Mo-Su 10:00-18:00",
-   "note": "Memorial in the villa where Nazi officials planned the murder of Europe's Jews in 1942."
+   "address": "Kieler Straße 2, 10115",
+   "area": "Mitte",
+   "opening_hours": "May 01-Oct 03 Sa,Su 11:00-17:00",
+   "url": "https://www.stiftung-berliner-mauer.de/de/gedenkstaette-guenter-litfin",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.53373,13.36938",
+   "note": "GDR watchtower; open May to early October. Steep stairs."
+  },
+  {
+   "name": "Haus am Lützowplatz",
+   "kind": "gallery",
+   "address": "Lützowplatz 9, 10785",
+   "area": "Mitte",
+   "opening_hours": "Tu-Su 11:00-18:00",
+   "url": "https://www.hal-berlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=L%C3%BCtzowplatz%209%2C%2010785%20Berlin",
+   "note": "Non-profit art house with changing contemporary art exhibitions."
   },
   {
    "name": "HilbertRaum",
    "kind": "gallery",
    "address": "Reuterstraße 31, 12047",
    "area": "Neukölln",
-   "opening_hours": "Fr 16:00-19:00; Sa-Su 14:00-19:00",
+   "opening_hours": "Fr 16:00-19:00; Sa,Su 14:00-19:00",
    "url": "https://hilbertraum.org/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.4875662,13.4291842",
-   "note": ""
+   "note": "Artist-run project space."
   },
   {
-   "id": 257,
+   "name": "Historic Site Krumpuhler Weg",
+   "kind": "memorial",
+   "address": "Billerbecker Weg 123A, 13507",
+   "area": "Reinickendorf",
+   "opening_hours": "Mo-Fr 10:00-16:00",
+   "url": "https://museum-reinickendorf.de/krumpuhler-weg/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.573624,13.272727",
+   "note": "Grounds of a Nazi forced-labour camp; the museum building opens on request."
+  },
+  {
+   "name": "House of the Wannsee Conference",
+   "kind": "memorial",
+   "address": "Am Großen Wannsee 56-58, 14109",
+   "area": "Steglitz-Zehlendorf",
+   "opening_hours": "Mo-Su 10:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.ghwk.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.432918,13.165379",
+   "note": "Villa where the Nazis planned the murder of Europe's Jews in 1942."
+  },
+  {
    "name": "Industriesalon Schöneweide",
-   "url": "https://industriesalon.de",
    "kind": "museum",
-   "area": "Treptow-Köpenick",
    "address": "Reinbeckstraße 10, 12459",
+   "area": "Treptow-Köpenick",
    "opening_hours": "Oct-Mar Th-Su 13:00-17:00; Apr-Sep Th-Su 14:00-18:00",
-   "note": "Museum of Schöneweide's electrical industry. From 9 to 31 January 2027: Saturdays and Sundays only."
+   "url": "http://www.industriesalon.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.460315,13.518251",
+   "note": "Schöneweide's electrical industry. 9–31 January 2027: weekends only."
   },
   {
-   "name": "Informationsort Schwerbelastungskörper",
+   "name": "Jewish Museum Berlin (core exhibition)",
    "kind": "museum",
-   "address": "General-Pape-Straße 100, 12101",
-   "area": "Tempelhof-Schöneberg",
-   "opening_hours": "Apr-Oct Tu-Th,Sa,Su 13:00-18:00",
-   "url": "https://schwerbelastungskoerper.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4840818,13.3715343",
-   "note": "Huge concrete test block built for Hitler's planned 'Germania'; open April to October."
+   "address": "Lindenstraße 9-14, 10969",
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "Tu-Su 10:00-18:00; Dec 24 off",
+   "url": "https://www.jmberlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=Lindenstra%C3%9Fe%209-14%2C%2010969%20Berlin",
+   "note": "Jewish history and present in Germany. The core exhibition is free; special exhibitions cost extra."
+  },
+  {
+   "name": "Klosterruine",
+   "kind": "gallery",
+   "address": "Klosterstraße 73a, 10179",
+   "area": "Mitte",
+   "opening_hours": "May-Sep Mo-Su 10:00-18:00",
+   "url": "https://klosterruine.berlin/",
+   "map": "https://www.google.com/maps/search/?api=1&query=Klosterstra%C3%9Fe%2073a%2C%2010179%20Berlin",
+   "note": "Ruined medieval monastery church with art installations; open May to September."
   },
   {
    "name": "Kommunale Galerie Berlin",
    "kind": "gallery",
    "address": "Hohenzollerndamm 176, 10713",
    "area": "Charlottenburg-Wilmersdorf",
-   "opening_hours": "Tu-Fr 10:00-17:00;We 10:00-19:00; Su 11:00-17:00",
+   "opening_hours": "Tu-Fr 10:00-17:00; We 10:00-19:00; Su 11:00-17:00",
    "url": "https://www.kommunalegalerie-berlin.de/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.4894924,13.3120475",
-   "note": ""
+   "note": "District-run gallery of Charlottenburg-Wilmersdorf."
   },
   {
    "name": "Kulturhaus Baumschulenweg",
@@ -21948,16 +22018,46 @@
    "opening_hours": "Mo,We-Fr 10:00-16:30; Tu 10:00-19:00",
    "url": "https://www.kulturring.berlin/orte",
    "map": "https://www.google.com/maps/search/?api=1&query=52.465534,13.4893339",
-   "note": ""
+   "note": "District cultural centre with a gallery."
+  },
+  {
+   "name": "Kunst Raum Mitte",
+   "kind": "gallery",
+   "address": "Auguststraße 21, 10117",
+   "area": "Mitte",
+   "opening_hours": "Mo-Su 10:00-18:00",
+   "url": "https://www.kunstraummitte.berlin",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.5268052,13.3962693",
+   "note": "District-run contemporary art space."
+  },
+  {
+   "name": "Kunstraum Kreuzberg/Bethanien",
+   "kind": "museum",
+   "address": "Mariannenplatz 2, 10997",
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "Mo-Su 10:00-20:00; Dec 24 off; Dec 25 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.kunstraumkreuzberg.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.50396,13.424498",
+   "note": "District-run space for contemporary art exhibitions."
+  },
+  {
+   "name": "Kunstverein Tiergarten at rk – Galerie für zeitgenössische Kunst",
+   "kind": "gallery",
+   "address": "Möllendorffstraße 6, 10367",
+   "area": "Lichtenberg",
+   "opening_hours": "Mo-Fr 10:00-18:00",
+   "url": "https://kunstverein-tiergarten.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=M%C3%B6llendorffstra%C3%9Fe%206%2C%2010367%20Berlin",
+   "note": "Contemporary art association's exhibitions."
   },
   {
    "name": "Kurt Mühlenhaupt Museum",
    "kind": "museum",
    "address": "Fidicinstraße 40, 10965",
    "area": "Friedrichshain-Kreuzberg",
-   "opening_hours": "We-Su 14:00-18:00",
-   "url": "https://www.muehlenhaupt.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4876934,13.3885333",
+   "opening_hours": "We-Su 14:00-18:00; Dec 21-28 off",
+   "url": "http://www.muehlenhaupt.de",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.487216,13.388461",
    "note": "Paintings by the Kreuzberg artist Kurt Mühlenhaupt."
   },
   {
@@ -21968,177 +22068,287 @@
    "opening_hours": "We-Sa 14:00-18:00",
    "url": "https://kvost.de/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5102223,13.3978763",
-   "note": ""
+   "note": "Art association showing artists from Eastern Europe and Central Asia."
+  },
+  {
+   "name": "Köpenick Blood Week Memorial",
+   "kind": "memorial",
+   "address": "Puchanstraße 12, 12555",
+   "area": "Treptow-Köpenick",
+   "opening_hours": "Tu,Th 10:00-18:00; Sa,Su 14:00-18:00",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/gedenkstaette/startseite-der-gedenkst-tte-k-penicker-blutwoche-943089.php",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.45488,13.57896",
+   "note": "SA terror against opponents in June 1933."
+  },
+  {
+   "name": "Marienfelde Refugee Centre Museum",
+   "kind": "memorial",
+   "address": "Marienfelder Allee 66/80, 12277",
+   "area": "Tempelhof-Schöneberg",
+   "opening_hours": "Tu-Fr 09:00-17:00; Sa,Su 11:30-17:00; Dec 21-31 off",
+   "url": "https://www.stiftung-berliner-mauer.de/de/notaufnahmelager-marienfelde",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.420463,13.36856",
+   "note": "Escape from East Germany. Closed for renovation from 21 December 2026."
+  },
+  {
+   "name": "Memorial SA Prison Papestraße",
+   "kind": "memorial",
+   "address": "Werner-Voß-Damm 54A, 12101",
+   "area": "Tempelhof-Schöneberg",
+   "opening_hours": "Tu-Th,Sa,Su 13:00-18:00",
+   "url": "http://www.gedenkort-papestrasse.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.47552,13.36986",
+   "note": "Early Nazi torture prison of 1933."
+  },
+  {
+   "name": "Memorial to the Murdered Jews of Europe",
+   "kind": "memorial",
+   "address": "Cora-Berliner-Straße 1, 10117",
+   "area": "Mitte",
+   "opening_hours": "Tu-Su 10:00-18:00",
+   "url": "http://www.stiftung-denkmal.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.5138,13.37984",
+   "note": "The underground information centre; the field of concrete slabs above is open day and night."
+  },
+  {
+   "name": "Mendelssohn-Remise",
+   "kind": "museum",
+   "address": "Jägerstraße 51, 10117",
+   "area": "Mitte",
+   "opening_hours": "Mo-Su 12:00-18:00; Dec 24 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.mendelssohn-gesellschaft.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.514326,13.395144",
+   "note": "The Mendelssohn family in Berlin, in an old bank hall. Ring the bell."
   },
   {
    "name": "Mies van der Rohe Haus",
    "kind": "museum",
    "address": "Oberseestraße 60, 13053",
    "area": "Lichtenberg",
-   "opening_hours": "Tu-Su 11:00-17:00; Dec 01-Jan 10 Tu-Su 09:30-15:30; Dec 21-Jan 04 off",
-   "url": "https://www.miesvanderrohehaus.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5492141,13.4905292",
-   "note": "Villa by Mies van der Rohe (1933) by Lake Obersee, now showing contemporary art."
+   "opening_hours": "Tu-Su 09:30-15:30; Dec 21-Jan 04 off",
+   "url": "https://www.miesvanderrohehaus.de",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.549349,13.490813",
+   "note": "Villa by Mies van der Rohe (1933), showing contemporary art."
   },
   {
-   "name": "Militär-Historisches Museum Berlin-Gatow",
+   "name": "Military History Museum Berlin-Gatow",
    "kind": "museum",
    "address": "Am Flugplatz Gatow 33, 14089",
-   "area": null,
-   "opening_hours": "Tu-Su 10:00-18:00; PH 10:00-18:00",
-   "url": "https://gatow.mhmbw.de/de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4719263,13.1386768",
-   "note": "Air force museum with aircraft on the former Gatow airfield."
+   "area": "Spandau",
+   "opening_hours": "Tu-Su 10:00-18:00",
+   "url": "http://www.mhm-gatow.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.472553,13.140936",
+   "note": "Air force museum with aircraft on the old Gatow airfield."
   },
   {
    "name": "Mitte Museum",
    "kind": "museum",
    "address": "Pankstraße 47, 13357",
    "area": "Mitte",
-   "opening_hours": "Su-Fr 10:00-18:00",
-   "url": "https://www.mittemuseum.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5510501,13.3801314",
-   "note": "District museum on the history of Mitte, Wedding and Tiergarten."
+   "opening_hours": "Mo-Fr,Su 10:00-18:00; Dec 24-26 off; Dec 30-Jan 02 off",
+   "url": "http://www.mittemuseum.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.551185,13.380027",
+   "note": "District museum of Mitte, Wedding and Tiergarten."
   },
   {
-   "id": 107,
-   "name": "Museum Berlin-Karlshorst",
-   "url": "https://museum-karlshorst.de",
+   "name": "Mori-Ōgai-Zentrum",
    "kind": "museum",
-   "area": "Lichtenberg",
-   "address": "Zwieseler Str. 4, 10318",
-   "opening_hours": "Tu-Su 10:00-18:00; Mo off",
-   "note": "Museum in the building where Germany's unconditional surrender was signed in May 1945."
-  },
-  {
-   "name": "Museum Blindenwerkstatt Otto Weidt",
-   "kind": "museum",
-   "address": "Rosenthaler Straße 39, 10178",
+   "address": "Luisenstraße 39, 10117",
    "area": "Mitte",
-   "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su,PH 10:00-18:00; Dec 24 off",
-   "url": "https://www.museum-blindenwerkstatt.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5242943,13.4021873",
-   "note": "Workshop where Otto Weidt hid and protected blind and deaf Jewish workers."
+   "opening_hours": "Tu,We,Fr 12:00-16:00; Th 12:00-18:00",
+   "url": "http://www.ogai-center.de",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.521871,13.379893",
+   "note": "Memorial rooms of the Japanese writer Mori Ōgai."
   },
   {
-   "name": "Museum Charlottenburg-Wilmersdorf in der Villa Oppenheim",
+   "name": "Museum at the Robert Koch Institute",
+   "kind": "museum",
+   "address": "Nordufer 20, 13353",
+   "area": "Mitte",
+   "opening_hours": "Mo-Sa 10:00-17:00",
+   "url": "https://www.rki.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.539169,13.347291",
+   "note": "Robert Koch and the history of fighting infectious diseases."
+  },
+  {
+   "name": "Museum Berlin-Karlshorst",
+   "kind": "museum",
+   "address": "Zwieseler Straße 4, 10318",
+   "area": "Lichtenberg",
+   "opening_hours": "Tu-Su 10:00-18:00; Dec 24 off; Jan 01 off",
+   "url": "http://www.museum-karlshorst.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.4862,13.53945",
+   "note": "Where Germany's unconditional surrender was signed in May 1945."
+  },
+  {
+   "name": "Museum Charlottenburg-Wilmersdorf (Villa Oppenheim)",
    "kind": "museum",
    "address": "Schloßstraße 55, 14059",
    "area": "Charlottenburg-Wilmersdorf",
-   "opening_hours": "Mo off; Tu-Fr 10:00-17:00; Sa-Su 11:00-17:00",
-   "url": "https://www.villa-oppenheim-berlin.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5161777,13.2980054",
-   "note": "District museum and art collection in a villa by Schloss Charlottenburg."
+   "opening_hours": "Tu-Fr 10:00-17:00; Sa,Su 11:00-17:00; Dec 24 off; Dec 31 off",
+   "url": "http://www.villa-oppenheim-berlin.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.515898,13.298066",
+   "note": "District museum and art collection by Schloss Charlottenburg."
   },
   {
-   "id": 256,
    "name": "Museum der Stille",
-   "url": "https://museum-der-stille.de",
    "kind": "museum",
-   "area": "Mitte",
    "address": "Linienstraße 154A, 10115",
+   "area": "Mitte",
    "opening_hours": "Sa,Su 14:00-19:00",
+   "url": "https://museum-der-stille.de",
+   "map": "https://www.google.com/maps/search/?api=1&query=Linienstra%C3%9Fe%20154A%2C%2010115%20Berlin",
    "note": "Small art museum in Mitte, open at weekends."
   },
   {
-   "name": "Museum der Trostfrauen",
+   "name": "Museum der Unerhörten Dinge",
    "kind": "museum",
-   "address": "Quitzowstraße 103, 10551",
-   "area": "Mitte",
-   "opening_hours": "Tu 14:00-18:00; Su 14:00-18:00",
-   "url": "https://trostfrauen.museum",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.53393,13.3405293",
-   "note": "Museum on the 'comfort women' forced into sexual slavery by Japan's army."
-  },
-  {
-   "name": "Museum des Kapitalismus",
-   "kind": "museum",
-   "address": "Köpenicker Straße 127, 10997",
-   "area": "Friedrichshain-Kreuzberg",
-   "opening_hours": "Th 17:00-19:00; Sa 14:00-18:00",
-   "url": "https://museumdeskapitalismus.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5043179,13.4348363",
-   "note": "Hands-on exhibition explaining how capitalism works."
+   "address": "Crellestraße 5, 10827",
+   "area": "Tempelhof-Schöneberg",
+   "opening_hours": "We-Fr 15:00-19:00",
+   "url": "http://www.museumderunerhoertendinge.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.487046,13.358742",
+   "note": "Tiny museum of odd objects and the stories told about them."
   },
   {
    "name": "Museum in der Kulturbrauerei",
    "kind": "museum",
    "address": "Knaackstraße 97, 10435",
    "area": "Pankow",
-   "opening_hours": "Tu-Fr 09:00-18:00; Sa-Su 10:00-18:00",
-   "url": "https://www.hdg.de/museum-in-der-kulturbrauerei/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5402922,13.4137411",
-   "note": "Permanent exhibition on everyday life in East Germany."
+   "opening_hours": "Tu-Fr 09:00-18:00; Sa,Su 10:00-18:00; Dec 24 off; Dec 31 off; Dec 25 10:00-18:00; Dec 26 10:00-18:00; Jan 01 10:00-18:00",
+   "url": "http://www.hdg.de/berlin/museum-in-der-kulturbrauerei/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.54039,13.413902",
+   "note": "Everyday life in East Germany."
   },
   {
    "name": "Museum Köpenick",
    "kind": "museum",
    "address": "Alter Markt 1, 12555",
    "area": "Treptow-Köpenick",
-   "opening_hours": "Mo-Th 10:00-18:00; Sa-Su 14:00-18:00",
+   "opening_hours": "Mo-Th 10:00-18:00; Sa,Su 14:00-18:00",
    "url": "https://www.berlin.de/museum-treptow-koepenick/museen/museum-koepenick/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4453638,13.5790965",
-   "note": "District museum on Köpenick's history, in the old town."
+   "map": "https://www.google.com/maps/search/?api=1&query=52.445242,13.578963",
+   "note": "District museum in a 1665 half-timbered house."
   },
   {
-   "id": 259,
    "name": "Museum Lichtenberg",
-   "url": "https://museum-lichtenberg.de",
    "kind": "museum",
-   "area": "Lichtenberg",
    "address": "Türrschmidtstraße 24, 10317",
-   "opening_hours": "Tu-Su 11:00-18:00; Mo off",
-   "note": "District museum on Lichtenberg's history."
+   "area": "Lichtenberg",
+   "opening_hours": "Tu-Su 11:00-18:00",
+   "url": "http://www.museum-lichtenberg.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.503048,13.480809",
+   "note": "District museum of Lichtenberg, in an old town hall."
   },
   {
-   "id": 223,
-   "name": "Museum Neukölln",
-   "url": "https://museum-neukoelln.de",
+   "name": "Museum Marzahn-Hellersdorf",
    "kind": "museum",
-   "area": "Neukölln",
-   "address": "Alt-Britz 81, 12359",
-   "opening_hours": "Mo-Su 10:00-18:00",
-   "note": "District museum on Neukölln's history, on the old Britz estate."
+   "address": "Alt-Marzahn 51, 12685",
+   "area": "Marzahn-Hellersdorf",
+   "opening_hours": "Tu-Fr 10:00-18:00; Su 10:00-17:00",
+   "url": "http://www.museum-marzahn-hellersdorf.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.543202,13.560851",
+   "note": "District museum of Marzahn-Hellersdorf."
   },
   {
-   "name": "Museum Pankow",
+   "name": "Museum Neukölln",
+   "kind": "museum",
+   "address": "Alt-Britz 81, 12359",
+   "area": "Neukölln",
+   "opening_hours": "Mo-Su 10:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://museum-neukoelln.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.446228,13.43812",
+   "note": "District museum on the old Britz estate."
+  },
+  {
+   "name": "Museum Otto Weidt's Workshop for the Blind",
+   "kind": "memorial",
+   "address": "Rosenthaler Straße 39, 10178",
+   "area": "Mitte",
+   "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su 10:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.museum-blindenwerkstatt.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.524227,13.402723",
+   "note": "Workshop where Otto Weidt protected blind and deaf Jewish workers."
+  },
+  {
+   "name": "Museum Pankow (Heynstraße)",
    "kind": "museum",
    "address": "Heynstraße 8, 13187",
    "area": "Pankow",
-   "opening_hours": "Tu,Th,Sa,Su 10:00-18:00; PH off",
-   "url": "https://www.berlin.de/museum/3108467-2926344-museum-pankow-standort-heynstrasse-8-fru.html",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5642198,13.4024579",
-   "note": "District museum on Pankow's history."
+   "opening_hours": "Tu,Th,Sa,Su 10:00-18:00; Dec 22-Jan 04 off",
+   "url": "http://berlin.de/museum-pankow/standorte/heynstrasse-8",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.564232,13.402607",
+   "note": "A factory owner's family home from 1893."
+  },
+  {
+   "name": "Museum Pankow (Prenzlauer Allee)",
+   "kind": "museum",
+   "address": "Prenzlauer Allee 227/228, 10405",
+   "area": "Pankow",
+   "opening_hours": "Tu-Su 10:00-18:00; Dec 22-Jan 04 off",
+   "url": "http://berlin.de/museum-pankow",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.533257,13.419575",
+   "note": "District museum of Pankow, Prenzlauer Berg and Weißensee."
+  },
+  {
+   "name": "Museum Reinickendorf",
+   "kind": "museum",
+   "address": "Alt-Hermsdorf 35, 13467",
+   "area": "Reinickendorf",
+   "opening_hours": "Mo-Fr,Su 09:00-17:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.museum-reinickendorf.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.61538,13.318669",
+   "note": "District museum in Hermsdorf's old village school."
   },
   {
    "name": "Museum Treptow",
    "kind": "museum",
    "address": "Sterndamm 102, 12487",
    "area": "Treptow-Köpenick",
-   "opening_hours": "Mo-Th 10:00-18:00, Fr 09:00-14:00, Sa-Su 14:00-18:00",
+   "opening_hours": "Mo-Th 10:00-18:00; Fr 09:00-14:00; Sa,Su 14:00-18:00",
    "url": "https://www.berlin.de/museum-treptow-koepenick/museen/museum-treptow/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4434519,13.5022281",
-   "note": "District museum on Treptow's history."
+   "map": "https://www.google.com/maps/search/?api=1&query=52.44348,13.502491",
+   "note": "District museum in Johannisthal's old town hall."
   },
   {
-   "name": "neue Gesellschaft für bildende Kunst (nGbK)",
-   "kind": "gallery",
-   "address": "Karl-Liebknecht-Straße 11-13, 10178",
-   "area": "Mitte",
-   "opening_hours": "Tu-Su 12:00-18:00, Fr 12:00-20:00",
-   "url": "https://ngbk.de/de",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5218517,13.4076304",
-   "note": ""
-  },
-  {
-   "name": "Neuer Berliner Kunstverein",
+   "name": "n.b.k. – Neuer Berliner Kunstverein",
    "kind": "gallery",
    "address": "Chausseestraße 128-129, 10115",
    "area": "Mitte",
-   "opening_hours": "Tu, We, Fr-Su 12:00-18:00; Th 12:00-20:00",
-   "url": "https://www.nbk.org/de",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5279121,13.3860465",
-   "note": ""
+   "opening_hours": "Tu,We,Fr-Su 12:00-18:00; Th 12:00-20:00",
+   "url": "https://www.nbk.org/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.527925,13.386062",
+   "note": "Contemporary art association, founded 1969."
+  },
+  {
+   "name": "Nazi Forced Labour Documentation Centre",
+   "kind": "memorial",
+   "address": "Britzer Straße 5, 12439",
+   "area": "Treptow-Köpenick",
+   "opening_hours": "Tu-Su 10:00-18:00; Dec 24 off; Dec 31 off",
+   "url": "https://www.ns-zwangsarbeit.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.453318,13.518102",
+   "note": "The only surviving Nazi forced-labour camp in Berlin."
+  },
+  {
+   "name": "nGbK – neue Gesellschaft für bildende Kunst",
+   "kind": "gallery",
+   "address": "Karl-Liebknecht-Straße 11/13, 10178",
+   "area": "Mitte",
+   "opening_hours": "Tu-Th,Sa,Su 12:00-18:00; Fr 12:00-20:00; Dec 24 off; Dec 25 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.ngbk.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.521782,13.407564",
+   "note": "Members-run contemporary art association."
+  },
+  {
+   "name": "Plötzensee Memorial",
+   "kind": "memorial",
+   "address": "Hüttigpfad, 13627",
+   "area": "Charlottenburg-Wilmersdorf",
+   "opening_hours": "Mo-Su 09:00-17:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.gedenkstaette-ploetzensee.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.5407,13.32237",
+   "note": "Former execution shed of the Nazi prison."
   },
   {
    "name": "Raum für drastische Maßnahmen",
@@ -22148,17 +22358,7 @@
    "opening_hours": "Th,Sa 17:00-20:00",
    "url": "http://rpunkt.org",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5094253,13.4726497",
-   "note": ""
-  },
-  {
-   "name": "SA-Gefängnis Papestraße",
-   "kind": "museum",
-   "address": "Werner-Voß-Damm 54A, 12101",
-   "area": "Tempelhof-Schöneberg",
-   "opening_hours": "Su, Tu-Th 13:00-18:00; Sa 13:00-18:00",
-   "url": "https://gedenkort-papestrasse.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4755642,13.3700057",
-   "note": "Memorial in a former SA prison of 1933."
+   "note": "Artist-run project space."
   },
   {
    "name": "Savvy Contemporary",
@@ -22168,7 +22368,7 @@
    "opening_hours": "Th-Su 14:00-19:00",
    "url": "https://savvy-contemporary.com/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5447307,13.3707092",
-   "note": ""
+   "note": "Art space for non-Western and decolonial perspectives."
   },
   {
    "name": "Scherben e.V.",
@@ -22178,37 +22378,77 @@
    "opening_hours": "Fr-Su 14:00-18:00",
    "url": "https://scherben.in/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5111443,13.3951815",
-   "note": ""
+   "note": "Non-profit art space."
+  },
+  {
+   "name": "Schwerbelastungskörper",
+   "kind": "memorial",
+   "address": "General-Pape-Straße 100, 12101",
+   "area": "Tempelhof-Schöneberg",
+   "opening_hours": "Apr-Oct Tu-Th,Sa,Su 13:00-18:00",
+   "url": "https://www.schwerbelastungskoerper.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.480619,13.369643",
+   "note": "Huge concrete test block for Hitler's planned \"Germania\"; open April to October."
   },
   {
    "name": "Schöneberg Museum",
    "kind": "museum",
-   "address": "Hauptstraße 40, 10827",
+   "address": "Hauptstraße 40/42, 10827",
    "area": "Tempelhof-Schöneberg",
-   "opening_hours": "Sa-Th 14:00-18:00; Fr 09:00-14:00",
-   "url": "https://museen-tempelhof-schoeneberg.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4839068,13.3509709",
-   "note": "District museum on Schöneberg's history."
+   "opening_hours": "Mo-Th,Sa,Su 14:00-18:00; Fr 09:00-14:00",
+   "url": "http://www.museen-tempelhof-schoeneberg.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.48371,13.351018",
+   "note": "District museum of Schöneberg."
+  },
+  {
+   "name": "Silent Heroes Memorial",
+   "kind": "memorial",
+   "address": "Stauffenbergstraße 13, 10785",
+   "area": "Mitte",
+   "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su 10:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.gedenkstaette-stille-helden.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.50768,13.36306",
+   "note": "People who hid and helped Jews during the Nazi era."
+  },
+  {
+   "name": "Spandovia Sacra",
+   "kind": "museum",
+   "address": "Reformationsplatz 12, 13597",
+   "area": "Spandau",
+   "opening_hours": "Fr-Su 15:00-18:00; Dec 24-27 off; Dec 31-Jan 03 off",
+   "url": "https://nikolai-spandau.de/museum",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.53872,13.20552",
+   "note": "Church treasures museum at St. Nikolai, Spandau."
   },
   {
    "name": "Spore-Haus",
    "kind": "gallery",
    "address": "Hermannstraße 86, 12051",
    "area": "Neukölln",
-   "opening_hours": "Sa-Su 12:00-19:00; Tu-Fr 15:00-19:00",
+   "opening_hours": "Sa,Su 12:00-19:00; Tu-Fr 15:00-19:00",
    "url": "https://spore-initiative.org/de/",
    "map": "https://www.google.com/maps/search/?api=1&query=52.4716227,13.4286573",
-   "note": ""
+   "note": "Art and ecology space of the Spore Initiative."
   },
   {
-   "id": 258,
-   "name": "Stabi Kulturwerk (Staatsbibliothek)",
-   "url": "https://staatsbibliothek-berlin.de",
+   "name": "Stabi Kulturwerk",
    "kind": "museum",
-   "area": "Mitte",
    "address": "Unter den Linden 8, 10117",
-   "opening_hours": "We 10:00-18:00; Th 10:00-20:00; Fr-Su 10:00-18:00; Mo,Tu off",
-   "note": "The State Library's exhibition space, showing treasures from its collections."
+   "area": "Mitte",
+   "opening_hours": "We,Fr-Su 10:00-18:00; Th 10:00-20:00; PH off; Dec 24 off; Dec 25 off; Dec 26 off; Dec 31 off; Jan 01 off",
+   "url": "https://stabi-kulturwerk.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.518397,13.391362",
+   "note": "The State Library's museum: rare books, maps and manuscripts."
+  },
+  {
+   "name": "Stasi Headquarters – \"Einblick ins Geheime\"",
+   "kind": "memorial",
+   "address": "Ruschestraße 103, Haus 7, 10365",
+   "area": "Lichtenberg",
+   "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su 11:00-18:00; Dec 24-26 off; Dec 31 off; Jan 01 off",
+   "url": "https://www.einblick-ins-geheime.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.513723,13.487049",
+   "note": "Exhibition on the Stasi's secret archive, at the former Stasi headquarters."
   },
   {
    "name": "station urbaner kulturen/nGbK Hellersdorf",
@@ -22218,47 +22458,87 @@
    "opening_hours": "Th,Sa 15:00-19:00",
    "url": "https://ngbk.de/en/besuch/station-urbaner-kulturen-ngbk-hellersdorf",
    "map": "https://www.google.com/maps/search/?api=1&query=52.5332266,13.6021834",
-   "note": ""
+   "note": "nGbK's art space in Hellersdorf."
+  },
+  {
+   "name": "Steglitz Museum",
+   "kind": "museum",
+   "address": "Drakestraße 64A, 12205",
+   "area": "Steglitz-Zehlendorf",
+   "opening_hours": "Tu 15:00-18:00",
+   "url": "https://heimatverein-steglitz.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.43727,13.302764",
+   "note": "Local history museum in an Art Nouveau villa."
   },
   {
    "name": "Tempelhof Museum",
    "kind": "museum",
    "address": "Alt-Mariendorf 43, 12107",
    "area": "Tempelhof-Schöneberg",
-   "opening_hours": "Tu,We 13:00-18:00; Th 10:00-18:00; Fr-Su 13:00-18:00",
+   "opening_hours": "Tu,We,Fr-Su 13:00-18:00; Th 10:00-18:00",
    "url": "https://museen-tempelhof-schoeneberg.de/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.4395718,13.3854756",
-   "note": "District museum on Tempelhof's history."
+   "map": "https://www.google.com/maps/search/?api=1&query=52.43966,13.385307",
+   "note": "District museum of Tempelhof, Mariendorf and Marienfelde."
   },
   {
-   "id": 78,
-   "name": "Topographie des Terrors",
-   "url": "https://topographie.de",
+   "name": "the temporary bauhaus-archiv",
+   "kind": "museum",
+   "address": "Knesebeckstraße 1, 10623",
+   "area": "Charlottenburg-Wilmersdorf",
+   "opening_hours": "Mo-Sa 10:00-18:00; Dec 24 10:00-14:00; Dec 31 10:00-14:00; Dec 25 off; Dec 26 off; Jan 01 off",
+   "url": "http://www.bauhaus.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.510931,13.322875",
+   "note": "Bauhaus exhibitions while the main museum is rebuilt."
+  },
+  {
+   "name": "Tieranatomisches Theater",
+   "kind": "museum",
+   "address": "Philippstraße 13, Haus 3, 10115",
+   "area": "Mitte",
+   "opening_hours": "Tu-Sa 14:00-18:00; PH off; Dec 24-26 off; Dec 31 off",
+   "url": "https://www.tieranatomisches-theater.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.52518,13.381105",
+   "note": "Berlin's oldest academic building (1790), now an exhibition space."
+  },
+  {
+   "name": "Topography of Terror",
    "kind": "memorial",
-   "area": "Friedrichshain-Kreuzberg",
    "address": "Niederkirchnerstraße 8, 10963",
-   "opening_hours": "Mo-Su 10:00-20:00",
-   "note": "Documentation centre on Nazi terror, on the site of the former Gestapo and SS headquarters."
+   "area": "Friedrichshain-Kreuzberg",
+   "opening_hours": "Mo-Su 10:00-20:00; Dec 24 off; Dec 31 off; Jan 01 off",
+   "url": "http://www.topographie.de/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.507009,13.383454",
+   "note": "Nazi terror, on the site of the former Gestapo and SS headquarters."
   },
   {
    "name": "Tränenpalast",
    "kind": "museum",
    "address": "Reichstagufer 17, 10117",
    "area": "Mitte",
-   "opening_hours": "Mo off; Tu-Fr 09:00-18:00; Sa-Su,PH 10:00-18:00",
-   "url": "https://www.hdg.de/traenenpalast/",
-   "map": "https://www.google.com/maps/search/?api=1&query=52.5209131,13.3871461",
-   "note": "The former border-crossing hall at Friedrichstraße station, about divided Germany."
+   "opening_hours": "Tu-Fr 09:00-18:00; Sa,Su 10:00-18:00; Dec 24 off; Dec 31 off; Dec 25 10:00-18:00; Dec 26 10:00-18:00; Jan 01 10:00-18:00",
+   "url": "http://www.hdg.de/berlin/traenenpalast/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.521015,13.387024",
+   "note": "Former border crossing hall at Friedrichstraße station."
   },
   {
-   "id": 109,
-   "name": "Urban Nation (street art)",
-   "url": "https://urban-nation.com",
+   "name": "Urban Nation",
    "kind": "museum",
-   "area": "Tempelhof-Schöneberg",
    "address": "Bülowstraße 7, 10783",
-   "opening_hours": "Tu,We 10:00-18:00; Th-Su 12:00-20:00; Mo off",
+   "area": "Tempelhof-Schöneberg",
+   "opening_hours": "Tu,We 10:00-18:00; Th-Su 12:00-20:00",
+   "url": "https://urban-nation.com",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.498642,13.356607",
    "note": "Museum of street art and urban contemporary art."
+  },
+  {
+   "name": "Wassersportmuseum Grünau",
+   "kind": "museum",
+   "address": "Regattastraße 191, 12527",
+   "area": "Treptow-Köpenick",
+   "opening_hours": "We-Fr 11:00-18:00; Su 11:00-16:00; Dec 23-25 off; Dec 31 11:00-16:00; Jan 01 11:00-16:00",
+   "url": "https://www.berlin.de/sen/inneres/sportmetropole-berlin/olympiapark/sportmuseum-berlin/",
+   "map": "https://www.google.com/maps/search/?api=1&query=52.41206,13.58755",
+   "note": "History of rowing and water sports on the Dahme."
   }
  ],
  "manual_check": [
