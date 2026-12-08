@@ -8,11 +8,12 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: update-events      # same group as the event update, so pushes never collide
-  cancel-in-progress: false
+  group: osm-places         # own group, so a slow OpenStreetMap server never holds up the event updates
+  cancel-in-progress: true
 jobs:
   osm:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:

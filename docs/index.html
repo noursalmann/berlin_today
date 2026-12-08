@@ -483,6 +483,7 @@ function hoursLines(oh){
      .replace(/\b(off|closed)\b/gi,"closed")
      .replace(/\b00:00–24:00\b/,"open 24 hours")
      .replace(/^public holidays closed$/,"Closed on public holidays")
+     .replace(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{1,2})\b/,"$2 $1")
      .replace(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)/,m=>m));
 }
 function placeCard(p){
@@ -578,22 +579,50 @@ function render(){
 }
 
 /* ---------------- opening hours (OSM syntax subset) ---------------- */
-function berlinNow(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
-  const g=t=>p.find(x=>x.type===t).value;const dow=_DOWMAP[g("weekday").slice(0,2).toLowerCase()];let h=+g("hour");if(h===24)h=0;return{dow,mins:h*60+(+g("minute"))};}
+function berlinNow(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",weekday:"short",hour:"2-digit",minute:"2-digit",day:"numeric",month:"numeric",hour12:false}).formatToParts(new Date());
+  const g=t=>p.find(x=>x.type===t).value;const dow=_DOWMAP[g("weekday").slice(0,2).toLowerCase()];let h=+g("hour");if(h===24)h=0;
+  return{dow,mins:h*60+(+g("minute")),month:(+g("month"))-1,day:+g("day")};}
+/* OSM opening_hours, the parts Berlin places use: month ranges ("Apr-Oct"),
+   single dates ("Dec 24 off"), weekdays, several time spans, "off", 24/7 and
+   spans past midnight. A later rule for the same day replaces an earlier one.
+   Anything it can't read (sunrise-sunset, public holidays) gives no badge. */
+const _MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+const _MONRX="(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)";
+function _inRange(x,a,b,n){return a<=b?(x>=a&&x<=b):(x>=a||x<=b);}
 function openState(oh){
   if(!oh)return null;
-  try{const s=oh.trim();if(/^24\/7$/.test(s))return{cls:"open",text:"Open now"};
-    const{dow,mins}=berlinNow();let mentioned=false,iv=[],off=false;
-    for(const rule of s.split(";")){const m=rule.trim().match(/^([A-Za-z,\-\s]+?)\s+(.*)$/);if(!m)continue;
-      const days=new Set();
-      for(const part of m[1].split(",")){const r=part.trim().match(/^([A-Za-z]{2})(?:\s*-\s*([A-Za-z]{2}))?$/);if(!r)continue;
-        const a=_DOWMAP[r[1].toLowerCase()];if(a==null)continue;
-        if(r[2]!=null){const b=_DOWMAP[r[2].toLowerCase()];for(let d=a;;d=(d+1)%7){days.add(d);if(d===b)break;}}else days.add(a);}
-      if(!days.has(dow))continue;mentioned=true;const spec=m[2].trim();
-      if(/^off|closed$/i.test(spec)){off=true;continue;}
-      for(const tr of spec.split(",")){const t=tr.trim().match(/^(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})$/);if(!t)continue;iv.push([(+t[1])*60+(+t[2]),(+t[3])*60+(+t[4])]);}}
-    if(iv.some(([a,b])=>mins>=a&&mins<b))return{cls:"open",text:"Open now"};
-    if(mentioned||off)return{cls:"closed",text:"Closed now"};return null;
+  try{let s=oh.trim();if(/^24\/7$/.test(s))return{cls:"open",text:"Open now"};
+    const now=berlinNow();let applies=false,iv=null,unknown=false;
+    for(let rule of s.split(";")){rule=rule.trim();if(!rule)continue;
+      // month or date selector
+      let m=rule.match(new RegExp(`^(${_MONRX})(?:\\s+(\\d{1,2}))?(?:\\s*-\\s*(${_MONRX})?\\s*(\\d{1,2})?)?\\s*:?\\s+(.*)$`,"i"));
+      if(m&&!/^(Mo|Tu|We|Th|Fr|Sa|Su)\b/.test(rule)){
+        const m1=_MON[m[1].toLowerCase()],m2=m[3]?_MON[m[3].toLowerCase()]:(m[4]&&!m[2]?m1:m1);
+        if(m[2]){ // date or date range
+          const d1=+m[2],d2=m[4]?+m[4]:d1,mEnd=m[3]?m2:m1;
+          const cur=now.month*100+now.day,from=m1*100+d1,to=mEnd*100+d2;
+          if(!_inRange(cur,from,to))continue;
+        } else if(!_inRange(now.month,m1,m[3]?m2:m1))continue;
+        rule=m[5].trim();
+      }
+      // weekday selector (missing = every day)
+      let days=null;const w=rule.match(/^((?:Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:\s*[-,]\s*(?:Mo|Tu|We|Th|Fr|Sa|Su|PH))*)\s*:?\s*(.*)$/);
+      if(w){days=new Set();let onlyPH=true;
+        for(const part of w[1].split(",")){const r=part.trim().match(/^(Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:\s*-\s*(Mo|Tu|We|Th|Fr|Sa|Su))?$/);if(!r||r[1]==="PH")continue;onlyPH=false;
+          const a=_DOWMAP[r[1].toLowerCase()];
+          if(r[2]){const b=_DOWMAP[r[2].toLowerCase()];for(let d=a;;d=(d+1)%7){days.add(d);if(d===b)break;}}else days.add(a);}
+        if(onlyPH)continue;rule=w[2].trim();}
+      if(days&&!days.has(now.dow))continue;
+      if(/^(off|closed)$/i.test(rule)){applies=true;iv=[];continue;}
+      const spans=[];let ok=true;
+      for(const tr of rule.split(",")){const t=tr.trim().match(/^(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})\+?$/);if(!t){ok=false;break;}
+        spans.push([(+t[1])*60+(+t[2]),(+t[3])*60+(+t[4])]);}
+      if(!ok){unknown=true;continue;}
+      applies=true;iv=spans;
+    }
+    if(!applies)return unknown?null:null;
+    if((iv||[]).some(([a,b])=>b>a?(now.mins>=a&&now.mins<b):(now.mins>=a||now.mins<b)))return{cls:"open",text:"Open now"};
+    return{cls:"closed",text:"Closed now"};
   }catch(e){return null;}
 }
 

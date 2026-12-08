@@ -32,13 +32,13 @@ log = []
 def ask(q):
     last = None
     for s in SERVERS:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 req = urllib.request.Request(
                     s, data=urllib.parse.urlencode({"data": q}).encode(),
                     headers={"User-Agent": "berlin_today/1.0 (github.com/noursalmann/berlin_today)",
                              "Accept": "application/json"})
-                raw = urllib.request.urlopen(req, timeout=200).read()
+                raw = urllib.request.urlopen(req, timeout=120).read()
                 return json.loads(raw).get("elements") or [], s
             except Exception as exc:
                 body = ""
@@ -49,7 +49,7 @@ def ask(q):
                         pass
                 last = f"{s} try {attempt+1}: {type(exc).__name__}: {exc} {body}"
                 log.append(last)
-                time.sleep(15 * (attempt + 1))
+                time.sleep(10)
     raise RuntimeError(last)
 
 
