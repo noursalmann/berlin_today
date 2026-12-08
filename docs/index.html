@@ -114,7 +114,8 @@
   .place .meta{display:grid;grid-template-columns:52px 1fr;gap:3px 10px;font-size:14px}
   .place .meta span:nth-child(odd){color:var(--grey);font-weight:600;font-size:13px}
   .place .meta span:nth-child(even){font-weight:600}
-  .place .bot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:2px}
+  .place .bot{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+  .place .bot a.cal{text-decoration:none}
 
   /* her own list, shown inside the normal tabs */
   .star{font-size:12.5px;font-weight:700;color:var(--warn);white-space:nowrap}
@@ -466,14 +467,14 @@ const PLACE_KINDS=[
   ["museum","Museums","#224F86"],["memorial","Memorials & history","#5E5E63"],
   ["gallery","Galleries & art spaces","#7A5A9C"],["park","Parks & gardens","#16683D"],
   ["church","Churches","#7E5330"],["library","Libraries","#3A73A0"],
-  ["market","Market halls","#B65508"],["landmark","Landmarks & views","#C93A17"]];
+  ["market","Markets","#B65508"],["landmark","Landmarks & views","#C93A17"]];
 const PKIND=Object.fromEntries(PLACE_KINDS.map(([id,label,c])=>[id,{label,c}]));
 const pkindOf=p=>PKIND[p.kind]?p.kind:"museum";
 const freeState={kinds:new Set(),openNow:false};
 const DAYN={Mo:"Mon",Tu:"Tue",We:"Wed",Th:"Thu",Fr:"Fri",Sa:"Sat",Su:"Sun",PH:"public holidays"};
 function hoursLines(oh){
   if(!oh)return [];
-  const s=oh.trim();
+  const s=oh.trim().replace(/(\d{2}:\d{2})\s*,\s*(?=(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g,"$1; ");
   if(/^24\/7$/.test(s))return ["Open 24 hours, every day"];
   return s.split(";").map(r=>r.trim()).filter(Boolean).map(r=>
     r.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,m=>DAYN[m])
@@ -495,7 +496,7 @@ function placeCard(p){
     <div class="pr"><a class="nm" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a><span class="line" style="--c:${k.c}">${esc(k.label)}</span></div>
     ${p.note?`<div class="what">${esc(p.note)}</div>`:""}
     <div class="meta">${where?`<span>Where</span><span>${where}</span>`:""}${hrs?`<span>Hours</span><span>${hrs}</span>`:""}</div>
-    ${badge?`<div class="bot">${badge}</div>`:""}
+    ${(badge||p.map)?`<div class="bot">${badge}${p.map?`<a class="cal" href="${esc(p.map)}" target="_blank" rel="noopener">Map</a>`:""}</div>`:""}
   </div>`;
 }
 function freeChips(){
@@ -591,7 +592,8 @@ const _MONRX="(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)";
 function _inRange(x,a,b,n){return a<=b?(x>=a&&x<=b):(x>=a||x<=b);}
 function openState(oh){
   if(!oh)return null;
-  try{let s=oh.trim();if(/^24\/7$/.test(s))return{cls:"open",text:"Open now"};
+  try{let s=oh.trim().replace(/(\d{2}:\d{2})\s*,\s*(?=(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g,"$1; ");
+    if(/^24\/7$/.test(s))return{cls:"open",text:"Open now"};
     const now=berlinNow();let applies=false,iv=null,unknown=false;
     for(let rule of s.split(";")){rule=rule.trim();if(!rule)continue;
       // month or date selector
@@ -620,7 +622,7 @@ function openState(oh){
       if(!ok){unknown=true;continue;}
       applies=true;iv=spans;
     }
-    if(!applies)return unknown?null:null;
+    if(!applies)return unknown?null:{cls:"closed",text:"Closed now"};
     if((iv||[]).some(([a,b])=>b>a?(now.mins>=a&&now.mins<b):(now.mins>=a||now.mins<b)))return{cls:"open",text:"Open now"};
     return{cls:"closed",text:"Closed now"};
   }catch(e){return null;}

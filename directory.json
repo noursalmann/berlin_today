@@ -2484,11 +2484,11 @@
   "yours": false,
   "always_free": true,
   "address": "Reinbeckstraße 10, 12459",
-  "opening_hours": "Th-Su 14:00-18:00",
+  "opening_hours": "Oct-Mar Th-Su 13:00-17:00; Apr-Sep Th-Su 14:00-18:00",
   "status": "live",
   "rss": "https://www.industriesalon.de/feed/",
   "place_kind": "museum",
-  "free_note": "Museum of Schöneweide's electrical industry, with historic machines and products."
+  "free_note": "Museum of Schöneweide's electrical industry. From 9 to 31 January 2027: Saturdays and Sundays only."
  },
  {
   "id": 258,
