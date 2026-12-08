@@ -16284,5 +16284,165 @@
 "summary": "Rock gig by the Berlin band Undead Abuelas. Ages 18 and over.",
 "by": "claude-task",
 "ctx": true
+},
+"Wunschbaum": {
+"title": "Wish Tree",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Library wish trees hold Christmas wishes from children in low-income families; visitors can pick one and fulfil it. Run by Schenk doch mal ein Lächeln.",
+"by": "claude-task",
+"ctx": true
+},
+"Winterfest für Regenbogenfamilien in Weißensee": {
+"title": "Winter Party for Rainbow Families in Weißensee",
+"kind": "meetup",
+"audience": "group",
+"summary": "Queer people with children or wanting children meet at Familienzentrum Weißensee for punch, singing and building gingerbread houses.",
+"by": "claude-task",
+"ctx": true
+},
+"Kein Zuhause, kein sicherer Ort? Queer, jung und wohnungslos in Berlin – Ausstellung und Podiumsdiskussion": {
+"title": "No Home, No Safe Place? Young, Queer and Homeless in Berlin",
+"kind": "talk",
+"audience": "everyone",
+"summary": "SozDia Stiftung shows art by artists from the GITSCHINER 15 studio, then a panel with guests from queer youth welfare and politics. Food served.",
+"by": "claude-task",
+"ctx": true
+},
+"Köpenicker Weihnachtsmarkt": {
+"title": "Köpenick Christmas Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Christmas market on Schlossplatz and Grünstraße in Köpenick's old town, with a stage programme, crafts, food and children's rides.",
+"by": "claude-task",
+"ctx": true
+},
+"Among us in Echt – Spiel- und Kreativtag in Pankow": {
+"title": "Among Us in Real Life – Game and Craft Day in Pankow",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Kids aged 10–14 play Among Us live in a youth club, then make their own Among Us key rings. Food provided. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Winterzauber unterm Zelt - 2026-12-12 12:00": {
+"title": "Winter Magic under the Tent",
+"kind": "festival",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Gospel im Advent!": {
+"title": "Gospel for Advent!",
+"kind": "music",
+"audience": "everyone",
+"summary": "Advent concert by the Wilmersdorf gospel choir Wings of Joy in the Dreifaltigkeitskirche: gospel songs, spirituals and Christmas pieces.",
+"by": "claude-task",
+"ctx": true
+},
+"Familienkonzert: Georg Friedrich Händel \"Wie ein Komponist Weihnachten wiederfand\"\"": {
+"title": "Georg Friedrich Händel: How a Composer Found Christmas Again",
+"kind": "music",
+"audience": "kids",
+"summary": "A musical fairy tale for children 6+ with the Danapris String Orchestra and Treptow choirs, followed by a chance to try the instruments.",
+"by": "claude-task",
+"ctx": true
+},
+"Podiumsgespräch mit ukrainischen Musiker:innen": {
+"title": "Panel Discussion with Ukrainian Musicians",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Panel on music as a shared language, moderated by young people Pia Geißler and Johanna Fredrich.",
+"by": "claude-task",
+"ctx": true
+},
+"Winterzauber unterm Zelt - 2026-12-13 12:00": {
+"title": "Winter Magic under the Tent",
+"kind": "festival",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtlicher Flohmarkt im Stadtteilzentrum Weißensee": {
+"title": "Christmas Flea Market at Stadtteilzentrum Weißensee",
+"kind": "market",
+"audience": "everyone",
+"summary": "Christmas flea market by Bildungsverein am Kreuzpfuhl with coffee, cake, mulled wine, grilled food (also vegan) and Santa Claus.",
+"by": "claude-task",
+"ctx": true
+},
+"Händel für alle! The Messiah Teil I": {
+"title": "Händel for All! The Messiah, Part I",
+"kind": "music",
+"audience": "everyone",
+"summary": "Part I of Handel's oratorio with the Danapris String Orchestra, Treptow choirs and four soloists, led by Barbora Yhee, in the Bekenntniskirche hall.",
+"by": "claude-task",
+"ctx": true
+},
+"Gratis-Strom-Sparcheck": {
+"title": "Free Electricity Saving Check",
+"kind": "support",
+"audience": "everyone",
+"summary": "Advice on cutting high electricity costs, e.g. from old fridges, held by the family centre in the Otto-Wels-Grundschule canteen.",
+"by": "claude-task",
+"ctx": true
+},
+"Jazz in der Alten Feuerwache | Charlotte Joerges Quartett": {
+"title": "Jazz at Alte Feuerwache | Charlotte Joerges Quartett",
+"kind": "music",
+"audience": "everyone",
+"summary": "Berlin swing band led by saxophonist Charlotte Joerges plays Great American Songbook classics and 1930s–40s swing.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Café ¡No Pasarán!\" - im RegenbogenCafé": {
+"title": "\"Café ¡No Pasarán!\" at the RegenbogenCafé",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Monthly open café in Kreuzberg for people standing up to right-wing trends: coffee, cake, short inputs and discussion on changing topics.",
+"by": "claude-task",
+"ctx": true
+},
+"Ausstellung \"Hunde.Leben.Kotti. – 28 Hunde rund um das Kottbusser Tor\"": {
+"title": "Exhibition \"Hunde.Leben.Kotti. – 28 Dogs around Kottbusser Tor\"",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Sandy Kaltenborn's photo exhibition of 28 dogs around Kottbusser Tor, on the ground floor of the Mittelpunktbibliothek, with a free booklet.",
+"by": "claude-task",
+"ctx": true
+},
+"Workshop: \"Daten finden, speichern, löschen\"": {
+"title": "Workshop: Finding, Saving and Deleting Data",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"KI – NA KLAR! Künstliche Intelligenz praktisch erleben": {
+"title": "AI – Of Course! Experiencing Artificial Intelligence in Practice",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Engineering educator Richard Hebstreit shows how to use AI in daily life: answering questions, writing texts, making images. Bring a phone or laptop.",
+"by": "claude-task",
+"ctx": true
+},
+"Einführungskurs: \"Filmfriend - Ein digitales Angebot des VÖBB\"": {
+"title": "Introduction to Filmfriend, a Digital Service of the VÖBB",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Digital guide Ron Rothe shows step by step how to use the Filmfriend app to watch films and series on a phone or tablet. No prior knowledge needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Open Lab Abend: Zukunft Kernfusion - Chancen und Herausforderungen einer neuen Energiequelle": {
+"title": "Open Lab Evening: The Future of Nuclear Fusion",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Workshop on nuclear fusion as an energy source: how it works, why it needs temperatures of millions of degrees and how far off a fusion power plant is.",
+"by": "claude-task",
+"ctx": true
 }
 }
