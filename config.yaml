@@ -13,7 +13,8 @@ translate: true
 # events that are known to be paid but don't state a price (e.g. RA "ticketed").
 # Free events, events priced at or under this, and events with no price signal
 # are kept. Set higher if you want a bigger budget.
-max_price: 5
+free_only: true            # only free entry: no donation-based, nothing that costs money
+max_price: 0               # used only if free_only is turned off
 
 # Resident Advisor — Berlin's club/electronic scene. DISABLED: it's paid clubs and
 # its API doesn't expose ticket prices, so it can't fit a free/cheap (<=€5) planner

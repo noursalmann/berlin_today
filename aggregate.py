@@ -125,6 +125,20 @@ def _expected_sources(cfg: dict, ics_list: list[dict], rss_list: list[dict]) -> 
 _RANGE = re.compile(r"€\s*(\d+(?:[.,]\d+)?)\s*[–-]\s*(\d+(?:[.,]\d+)?)")
 
 
+_DONATION = re.compile(r"donat|spende|soli|pay what|pwyw|hutkasse|hut geht|beitrag|contribution", re.I)
+
+
+def _free_only(e) -> bool:
+    """Free entry only (her rule, 9 Dec 2026): no donation-based events, nothing
+    that costs anything at all, and nothing whose price we don't know."""
+    if e.is_free is not True:
+        return False
+    label = e.price or ""
+    if _DONATION.search(label) and not re.search(r"^free\b.*\bdonations? welcome$", label, re.I):
+        return False          # "Donation", "suggested donation €10" … out; "Free — donation welcome" stays
+    return not (e.price_value or 0) > 0
+
+
 def _within_budget(e, max_price: float) -> bool:
     """Keep free / cheap / unknown-price events; drop >max_price and known-paid-no-amount.
 
@@ -318,7 +332,10 @@ def main() -> int:
     # can confirm are free or cheap — no "check price" left in the list.
     pstats = price_probe.resolve_prices(events) if cfg.get("price_probe", True) else {}
     before = len(events)
-    events = [e for e in events if _within_budget(e, max_price)]      # drops >max / ticketed-no-price
+    if cfg.get("free_only", True):
+        events = [e for e in events if _free_only(e)]                   # free entry only, no donations
+    else:
+        events = [e for e in events if _within_budget(e, max_price)]  # drops >max / ticketed-no-price
     # drops still-unknown price — except places on her own list whose page simply
     # never states a price: those stay, and the card says "not listed".
     events = [e for e in events if e.is_free is not None or getattr(e, "price_unlisted", False)]
