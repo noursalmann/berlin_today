@@ -16417,9 +16417,9 @@
 "title": "Workshop: Finding, Saving and Deleting Data",
 "kind": "workshop",
 "audience": "everyone",
-"summary": "",
+"summary": "Digital guide Ron Rothe explains step by step how to find, save and delete data on your phone or tablet. No prior knowledge needed; bring your device.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "KI – NA KLAR! Künstliche Intelligenz praktisch erleben": {
 "title": "AI – Of Course! Experiencing Artificial Intelligence in Practice",
@@ -16442,6 +16442,286 @@
 "kind": "workshop",
 "audience": "everyone",
 "summary": "Workshop on nuclear fusion as an energy source: how it works, why it needs temperatures of millions of degrees and how far off a fusion power plant is.",
+"by": "claude-task",
+"ctx": true
+},
+"Verleihung des FES-Menschenrechtspreises": {
+"title": "FES Human Rights Prize Award Ceremony",
+"kind": "talk",
+"audience": "everyone",
+"summary": "The Friedrich-Ebert-Stiftung presents its 2026 Human Rights Prize to CLIPPVE, an initiative of relatives of political prisoners in Venezuela.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Sagbarwerden\" – Christa Wolf und die Fragen unserer Zeit": {
+"title": "\"Sagbarwerden\" – Christa Wolf and the Questions of Our Time",
+"kind": "talk",
+"audience": "everyone",
+"summary": "On Christa Wolf (1929–2011) and her questions that feel urgent today: unheeded warnings, fading utopias, risky technology and scapegoats.",
+"by": "claude-task",
+"ctx": true
+},
+"Kein Land für Niemand - Abschottung eines Einwanderungslandes": {
+"title": "Kein Land für Niemand – Documentary on Europe's Border Closure",
+"kind": "film",
+"audience": "everyone",
+"summary": "Documentary on the drastic consequences of Europe's policy of sealing itself off, and Germany's role in this shift.",
+"by": "claude-task",
+"ctx": true
+},
+"YOU CAN SEE EVERYTHING": {
+"title": "YOU CAN SEE EVERYTHING",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"LA BOLA NEGRA": {
+"title": "LA BOLA NEGRA",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"WIENER BLUES - THE LONELIEST MAN IN TOWN": {
+"title": "WIENER BLUES - THE LONELIEST MAN IN TOWN",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"BLISS x Volkswagen: AI in Business – Redesigning Work & Human-AI Collaboration": {
+"title": "BLISS x Volkswagen: AI in Business – Human-AI Collaboration",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Workshop with Volkswagen on AI in business and human–AI collaboration at work. German at B1/B2 level or above needed. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Okupljanje ex-Yu tech stručnjaka i preduzetnika u Nemačkoj #10": {
+"title": "Meetup of Ex-Yu Tech Experts and Entrepreneurs in Germany #10",
+"kind": "meetup",
+"audience": "group",
+"summary": "Evening with two founders on how companies are built: why a better product isn't enough, and building a company that runs itself.",
+"by": "claude-task",
+"ctx": true
+},
+"WILD HORSE NINE": {
+"title": "WILD HORSE NINE",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"NO GOOD MEN": {
+"title": "NO GOOD MEN",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"Meet New People and Hangout in Mitte": {
+"title": "Meet New People and Hang Out in Mitte",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "An evening of meeting new people over drinks at a local bar, to make new connections and socialise.",
+"by": "claude-task",
+"ctx": true
+},
+"Blood on the Clocktower (Social Deduction)": {
+"title": "Blood on the Clocktower: Social Deduction Night",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Social deduction game night by Berlin Board Gamers at Irrlicht. Beginners and veterans welcome; rules explained on the spot.",
+"by": "claude-task",
+"ctx": true
+},
+"Wintermarkt in der Steinmetzstraße": {
+"title": "Winter Market on Steinmetzstraße",
+"kind": "market",
+"audience": "everyone",
+"summary": "Winter market with linocut printing, henna and candle making to try, stalls by local initiatives, and warm food, waffles, cake and punch.",
+"by": "claude-task",
+"ctx": true
+},
+"POSSIBLE LOVE": {
+"title": "POSSIBLE LOVE",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"Blood on the Clocktower at Manifesto! (beginner/intermediate)": {
+"title": "Blood on the Clocktower at Manifesto (beginner/intermediate)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Weekly Sunday Blood on the Clocktower games by Berlin Board Gamers upstairs at Manifesto, Potsdamer Platz. Newcomers welcome, no experience needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Blood on the Clocktower (FairSpiel)": {
+"title": "Blood on the Clocktower at FairSpiel (beginners)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Beginner rounds of Blood on the Clocktower at FairSpiel, a queer, FLINTA* and inclusive games club; allies welcome. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Walk & Talk Sonntag in Charlottenburg DE": {
+"title": "Walk & Talk Sunday in Charlottenburg (in German)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Meet new people on a walk around the Lietzensee, chatting in pairs.",
+"by": "claude-task",
+"ctx": true
+},
+"VATERLAND": {
+"title": "VATERLAND",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"I AM MARTIN PARR": {
+"title": "I AM MARTIN PARR",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"BARRIO TRISTE": {
+"title": "BARRIO TRISTE",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"The Day My Father Dies + In Between": {
+"title": "The Day My Father Dies + In Between",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"City Walk Berlin | 21.11. & 20.12. | & optional Blind Walk experience": {
+"title": "Berlin City Walk with Optional Blind Walk",
+"kind": "tour",
+"audience": "everyone",
+"summary": "City walk by urbanjoy from S-Bahnhof Treptower Park, with an optional blind walk experience. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Digital Café für alle - Thema: “Spiel dich smart!” Handyspiele, kostenlos & werbefrei": {
+"title": "Digital Café for All: Free, Ad-Free Phone Games",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Beginner-friendly digital café at the Helene-Nathan-Bibliothek: input and exchange on smartphone and internet topics over coffee and biscuits.",
+"by": "claude-task",
+"ctx": true
+},
+"KATER MIT HUT": {
+"title": "KATER MIT HUT",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"WE ARE ALL STRANGERS": {
+"title": "WE ARE ALL STRANGERS",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"JUSTE UNE ILLUSION": {
+"title": "JUSTE UNE ILLUSION",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"COWARD": {
+"title": "COWARD",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlinische Galerie - Eintritt frei in alle Ausstellungen": {
+"title": "Berlinische Galerie – Free Entry to All Exhibitions",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Free entry to all exhibitions. Book a time-slot ticket in advance; a small number of tickets is available on site.",
+"by": "claude-task",
+"ctx": true
+},
+"FJORD": {
+"title": "FJORD",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Shantycrew & The Instant Voodoo Kid\" - Doppelkonzert im RegenbogenKino": {
+"title": "Shantycrew & The Instant Voodoo Kid – Double Concert at RegenbogenKino",
+"kind": "music",
+"audience": "everyone",
+"summary": "New Year double concert: two bands play punk, polka and sea shanties. Entry by donation.",
+"by": "claude-task",
+"ctx": true
+},
+"Pizza Talks Marinehaus meets Komische Oper Berlin | 18:30 - 20:30 Uhr": {
+"title": "Pizza Talks: Marinehaus meets Komische Oper Berlin",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk on who counts as a migrant or an expat in Berlin, how 'guest worker' and newer migration differ or connect, and the Marinehaus's role.",
+"by": "claude-task",
+"ctx": true
+},
+"KI – Na klar! Künstliche Intelligenz praktisch erleben": {
+"title": "AI – Of Course! Experience Artificial Intelligence Hands-On",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Engineering educator Richard Hebstreit shows how to use AI day to day – answers, texts, images, trip plans. Bring a device. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"CLUB KID": {
+"title": "CLUB KID",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"IRON BOY": {
+"title": "IRON BOY",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"THE BELOVED": {
+"title": "THE BELOVED",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
 "by": "claude-task",
 "ctx": true
 }
