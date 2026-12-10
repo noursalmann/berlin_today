@@ -16724,5 +16724,117 @@
 "summary": "Film screening at an independent cinema, bar and bistro in Neukölln.",
 "by": "claude-task",
 "ctx": true
+},
+"KALIMBA RAMBAZIMBA!": {
+"title": "KALIMBA RAMBAZIMBA! Inclusive Sound Project Exhibition",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Paintings, sound experiments and compositions from the three-year inclusive sound project \"Begegnung. Töne. Klänge. Malerei\".",
+"by": "claude-task",
+"ctx": true
+},
+"Winterzauber unterm Zelt in UFA Fabrik": {
+"title": "Winter Magic Under the Tent at UFA Fabrik",
+"kind": "market",
+"audience": "everyone",
+"summary": "Winter market with sustainable and upcycled goods, local crafts, mulled wine and waffles, plus silent disco, live music and singing together.",
+"by": "claude-task",
+"ctx": true
+},
+"Comic Winter Bazar": {
+"title": "Comic Winter Bazaar",
+"kind": "market",
+"audience": "everyone",
+"summary": "Comic bazaar run by the ArtHorseComicKollektiv.",
+"by": "claude-task",
+"ctx": true
+},
+"Christmas Bike Tour für guten Zweck": {
+"title": "Christmas Bike Tour for a Good Cause",
+"kind": "festival",
+"audience": "everyone",
+"summary": "About 200 bikers dressed as Santa ride through the city centre to visit social organisations and fulfil their Christmas wish lists.",
+"by": "claude-task",
+"ctx": true
+},
+"WEINachten am Ludwig-Beck-Platz: Hier schenkt der Winzer seinen Glühwein selbst aus": {
+"title": "WEINachten at Ludwig-Beck-Platz: Winemakers Pour Their Own Mulled Wine",
+"kind": "market",
+"audience": "everyone",
+"summary": "Christmas market where family wineries and Berlin craftspeople sell what they made themselves. Free entry; food and drinks cost extra.",
+"by": "claude-task",
+"ctx": true
+},
+"Symposium 70 Jahre Marx-Engels-Werke": {
+"title": "Symposium: 70 Years of the Marx-Engels-Werke",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Symposium celebrating the anniversary of the \"blue volumes\", hosted by Dietz Berlin and the Rosa-Luxemburg-Stiftung.",
+"by": "claude-task",
+"ctx": true
+},
+"Erinnern heißt Verbünden": {
+"title": "Remembering Means Standing Together",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Event marking ten years since the far-right terrorist attack at the OEZ shopping centre in Munich.",
+"by": "claude-task",
+"ctx": true
+},
+"Animations Kurzfilm Kino": {
+"title": "Animated Short Film Cinema",
+"kind": "film",
+"audience": "everyone",
+"summary": "Screening at Wagenburg Lohmühle of experimental shorts from the Frame-rage challenge, all made from the same sound clip. The audience votes.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachticher Renntag auf Trabrennbahn Mariendorf": {
+"title": "Christmas Race Day at Trabrennbahn Mariendorf",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Harness racing at the partly listed 1913 trotting track, decorated for Christmas.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Winter-Solimarkt im Görli\"": {
+"title": "Winter Solidarity Market in Görli",
+"kind": "market",
+"audience": "everyone",
+"summary": "Alternative Christmas market in Görlitzer Park with about 25 stalls, clothes swap and local initiatives. Proceeds go to local social projects.",
+"by": "claude-task",
+"ctx": true
+},
+"Telesalon: lets play GTA6 Mastul / Wedding": {
+"title": "Telesalon: Let's Play GTA6 – Mastul / Wedding",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Tongue-in-cheek discussion of whether playing GTA makes you violent, using case studies, with music by DJ Renault Schubert.",
+"by": "claude-task",
+"ctx": true
+},
+"If you want to sing out: Sing out": {
+"title": "If You Want to Sing Out: Sing Out",
+"kind": "music",
+"audience": "everyone",
+"summary": "Open sing-along of favourite songs of every kind, with songbooks and accompaniment provided and lyrics projected on the wall. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachten in Westend: Steinadler, Silberschmied am Amboss und ein singender Weihnachts-Elefant": {
+"title": "Christmas in Westend: Eagle, Silversmith and a Singing Elephant",
+"kind": "market",
+"audience": "everyone",
+"summary": "Christmas market on Preußenallee with over 60 craft and food sellers, winemakers' mulled wine and falconer Oliver Peipe's birds of prey.",
+"by": "claude-task",
+"ctx": true
+},
+"City Walk Berlin | 20.12. | & optional Blind Walk experience": {
+"title": "City Walk Berlin with Optional Blind Walk Experience",
+"kind": "tour",
+"audience": "everyone",
+"summary": "City walk by urbanjoy starting at S Treptower Park, with an optional blind walk experience. Registration required.",
+"by": "claude-task",
+"ctx": true
 }
 }
