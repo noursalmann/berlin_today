@@ -16836,5 +16836,61 @@
 "summary": "City walk by urbanjoy starting at S Treptower Park, with an optional blind walk experience. Registration required.",
 "by": "claude-task",
 "ctx": true
+},
+"Eine Singt, einer spielt Klavier": {
+"title": "One Sings, One Plays Piano",
+"kind": "music",
+"audience": "everyone",
+"summary": "Duo ROTATONICS (Marie-Elsa Drelon and Cosmo Krause) perform old German Christmas songs. The project is funded by donations.",
+"by": "claude-task",
+"ctx": true
+},
+"Winterkino in der Alten Nazarethkirche: Tatsächlich... Liebe": {
+"title": "Winter Cinema at Alte Nazarethkirche: Tatsächlich... Liebe",
+"kind": "film",
+"audience": "everyone",
+"summary": "Christmas classic screened in the newly reopened, unheated church, with apple punch and popcorn by the fire bowl beforehand.",
+"by": "claude-task",
+"ctx": true
+},
+"Geheim nach 5 - Feierabendführung in der Ausstellung „Einblick ins Geheime\"": {
+"title": "After-Work Tour of the Exhibition \"Einblick ins Geheime\"",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Evening tour at the former Stasi headquarters, now home to the Stasi Records Archive with 111 km of files.",
+"by": "claude-task",
+"ctx": true
+},
+"Schnippeldisko 2027": {
+"title": "Schnippeldisko: Vegetable-Chopping Disco",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Eve of the \"Wir haben es satt!\" protest: workshops, music and talks on farming and food while volunteers chop rejected vegetables.",
+"by": "claude-task",
+"ctx": true
+},
+"Begegnungen im Rückspiegel - Lesung mit Jörg hemmerling": {
+"title": "Begegnungen im Rückspiegel: Reading by Jörg Hemmerling",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Jörg Hemmerling tells humorous stories about passengers from over 40 years as a Berlin taxi driver. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Roundtable mit Marie J. Jean, Emmanuel Licha und Sanaz Sohrabi": {
+"title": "Roundtable with Marie J. Jean, Emmanuel Licha and Sanaz Sohrabi",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk in English on the exhibition The Zapruder Effect. Four Investigations with its curator and two Montréal artists.",
+"by": "claude-task",
+"ctx": true
+},
+"Program Presentation": {
+"title": "Berlinale Generation Programme Presentation",
+"kind": "talk",
+"audience": "everyone",
+"summary": "The Berlinale Generation team presents its upcoming programme of films for young audiences and talks with festival fans.",
+"by": "claude-task",
+"ctx": true
 }
 }
