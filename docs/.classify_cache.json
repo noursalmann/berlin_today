@@ -16892,5 +16892,157 @@
 "summary": "The Berlinale Generation team presents its upcoming programme of films for young audiences and talks with festival fans.",
 "by": "claude-task",
 "ctx": true
+},
+"Kunst im Karton: Kuratierte Kunstmesse in den Weddinger Gerichtshöfen zum 3. Advent": {
+"title": "Kunst im Karton: Curated Art Fair at the Weddinger Gerichtshöfe",
+"kind": "market",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Winter am THF: Wintermarkt -": {
+"title": "Winter at THF: Winter Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Winter market in the Alte Feuerwache at THF TOWER with handmade gifts, art, sustainable design labels and a food court.",
+"by": "claude-task",
+"ctx": true
+},
+"Schlemmer- Brunch für queere Väter, Papas, Papis, Babas, Mapas, Daddies und alle die dazu gehören (Achtung: Nur noch Wartelistenplätze verfügbar)": {
+"title": "Feast Brunch for Queer Dads and Everyone Who Belongs",
+"kind": "meetup",
+"audience": "group",
+"summary": "Free buffet brunch at the Scandic Hotel Potsdamer Platz for queer dads to meet other parents, with a kids' station. Waiting list only. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Soul Space – Spirituelle Lieder zum Mitsingen": {
+"title": "Soul Space – Spiritual Songs to Sing Along",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Telefonische Kurzberatung für Queers mit Kinderwunsch": {
+"title": "Short Phone Counselling for Queers Wishing to Have Children",
+"kind": "support",
+"audience": "group",
+"summary": "Brief phone counselling for queer people who want children, every Monday 13:00–15:00 at 030/754377042.",
+"by": "claude-task",
+"ctx": true
+},
+"AHA - Queerer Spieleabend (DE + EN)": {
+"title": "AHA - Queer Game Night (DE + EN)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Berlin Board Gamers host a weekly evening of modern board games for queers and friends; newcomers welcome, snacks and drinks at the bar.",
+"by": "claude-task",
+"ctx": true
+},
+"Sang-a O – „Moonquakes“": {
+"title": "Sang-a O – „Moonquakes“",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Weihnachts-Basteln mit Johanna im Komm’se rin - Café": {
+"title": "Christmas Crafts with Johanna at the Komm’se rin Café",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Christmas crafting and chatting over coffee, tea and biscuits at the Bürgertreff on Schöneicher Straße. Free, everyone welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"AI Series: BIFOLD - Oliver Eberle": {
+"title": "AI Series: BIFOLD - Oliver Eberle",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Studio 9. Der Tag mit Heidi Reichinnek. Deutschlandfunk Kultur – live aus dem Humboldt Forum": {
+"title": "Studio 9 – Der Tag with Heidi Reichinnek, Live at the Humboldt Forum",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Sprachcafé Deutsch \"Mosaik Berlin\" (Pause 17.-31.12.)": {
+"title": "German Language Café \"Mosaik Berlin\"",
+"kind": "german",
+"audience": "everyone",
+"summary": "TAFUNGUA e.V. invites people from all over the world to practise everyday German over coffee or tea, with chats and language games. Not a course.",
+"by": "claude-task",
+"ctx": true
+},
+"Queer und Kinderwunsch- Austausch zur Familienplanung (online)": {
+"title": "Queer and Wanting Children: Family Planning Exchange (online)",
+"kind": "support",
+"audience": "group",
+"summary": "Online group for queer people wishing to have children to share questions on co-parenting, adoption, foster care, custody and sperm donation.",
+"by": "claude-task",
+"ctx": true
+},
+"\"Gegen das Vergessen\" - Filmvorführung und Diskussion im RegenbogenKino": {
+"title": "\"Gegen das Vergessen\" – Screening and Discussion at RegenbogenKino",
+"kind": "film",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"ACOTAR 7: Release-Nacht von \"A Court of Forgotten Melody\"": {
+"title": "ACOTAR 7: Release Night for \"A Court of Forgotten Melody\"",
+"kind": "party",
+"audience": "everyone",
+"summary": "Humboldt-Bibliothek fantasy night with crafting stations, a Sarah J. Maas quiz, a silent-reading area and a bar. Free tickets. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Filmnacht in der Humboldt-Bibliothek: “Shoplifters - Familienbande” mit Journalist und Filmliebhaber Oliver Ohmann": {
+"title": "Film Night at Humboldt-Bibliothek: \"Shoplifters\" with Oliver Ohmann",
+"kind": "film",
+"audience": "everyone",
+"summary": "The library's monthly film series shows Shoplifters (FSK 12), introduced by journalist and film lover Oliver Ohmann.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesung & Gespräch mit Marcel Hopp: “Was geht mich das an?”": {
+"title": "Reading & Talk with Marcel Hopp: “Was geht mich das an?”",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Politician and #noafd influencer Marcel Hopp talks about social division and why democracy is no longer seen as a shared task.",
+"by": "claude-task",
+"ctx": true
+},
+"Jahresauftakt der Stadtbibliothek Reinickendorf": {
+"title": "Reinickendorf City Library New Year Kick-off",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Review of 2026 and preview of 2027 at the Humboldt-Bibliothek, with jazz by Bardo Henning, branch presentations and light catering. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Gruppenfahrten der Skigruppe im Winter 2026/2027": {
+"title": "DAV Berlin Ski Group Trips",
+"kind": "notice",
+"audience": "group",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Wie der Tiger seine Streifen bekam – Tại sao con hổ có những vằn đen": {
+"title": "How the Tiger Got Its Stripes – Tại sao con hổ có những vằn đen",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
 }
 }
