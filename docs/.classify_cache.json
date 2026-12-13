@@ -16894,12 +16894,12 @@
 "ctx": true
 },
 "Kunst im Karton: Kuratierte Kunstmesse in den Weddinger Gerichtshöfen zum 3. Advent": {
-"title": "Kunst im Karton: Curated Art Fair at the Weddinger Gerichtshöfe",
+"title": "Kunst im Karton: Small-Format Art Fair in the Weddinger Gerichtshöfe",
 "kind": "market",
 "audience": "everyone",
-"summary": "",
+"summary": "Art sale in the Weddinger Gerichtshöfe: the three initiators and five invited artists sell small-format works for at most 300 EUR.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Winter am THF: Wintermarkt -": {
 "title": "Winter at THF: Winter Market",
@@ -16921,9 +16921,9 @@
 "title": "Soul Space – Spiritual Songs to Sing Along",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Spirit & Soul and the Mystical Worship Collective lead Christian-mystic songs with piano and rhythm, with pauses for silence. No experience needed.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Telefonische Kurzberatung für Queers mit Kinderwunsch": {
 "title": "Short Phone Counselling for Queers Wishing to Have Children",
@@ -16942,12 +16942,12 @@
 "ctx": true
 },
 "Sang-a O – „Moonquakes“": {
-"title": "Sang-a O – „Moonquakes“",
+"title": "Sang-a O – \"Moonquakes\"",
 "kind": "exhibition",
 "audience": "everyone",
-"summary": "",
+"summary": "SomoS Arts shows South Korean artist Sang-a O's first solo show in Europe: paintings and text installations on relationships, loss and memory.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Weihnachts-Basteln mit Johanna im Komm’se rin - Café": {
 "title": "Christmas Crafts with Johanna at the Komm’se rin Café",
@@ -16966,12 +16966,12 @@
 "ctx": true
 },
 "Studio 9. Der Tag mit Heidi Reichinnek. Deutschlandfunk Kultur – live aus dem Humboldt Forum": {
-"title": "Studio 9 – Der Tag with Heidi Reichinnek, Live at the Humboldt Forum",
+"title": "Studio 9 with Heidi Reichinnek: Deutschlandfunk Kultur Live",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Deutschlandfunk Kultur live radio show in the Humboldt Forum's Mechanische Arena: a conversation with Heidi Reichinnek; the audience can join in.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Sprachcafé Deutsch \"Mosaik Berlin\" (Pause 17.-31.12.)": {
 "title": "German Language Café \"Mosaik Berlin\"",
@@ -16990,12 +16990,12 @@
 "ctx": true
 },
 "\"Gegen das Vergessen\" - Filmvorführung und Diskussion im RegenbogenKino": {
-"title": "\"Gegen das Vergessen\" – Screening and Discussion at RegenbogenKino",
+"title": "\"Against Forgetting\" – Film Screening and Discussion at RegenbogenKino",
 "kind": "film",
 "audience": "everyone",
-"summary": "",
+"summary": "Documentary on the Nazi persecution of Sinti and Roma, marking the anniversary of the 1942 Auschwitz decree, with a discussion afterwards.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "ACOTAR 7: Release-Nacht von \"A Court of Forgotten Melody\"": {
 "title": "ACOTAR 7: Release Night for \"A Court of Forgotten Melody\"",
@@ -17038,11 +17038,67 @@
 "ctx": true
 },
 "Wie der Tiger seine Streifen bekam – Tại sao con hổ có những vằn đen": {
-"title": "How the Tiger Got Its Stripes – Tại sao con hổ có những vằn đen",
+"title": "How the Tiger Got Its Stripes – Vietnamese-German Reading",
+"kind": "talk",
+"audience": "kids",
+"summary": "Bilingual reading of the Vietnamese folk tale \"The Water Buffalo, the Tiger and the Farmer\": Trang reads in Vietnamese, followed by the German version.",
+"by": "claude-task",
+"ctx": true
+},
+"Zum Jahresende: Frauenrechte - wo stehen wir? Muss abgesagt werden": {
+"title": "Women's Rights – Where Do We Stand? (Cancelled)",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Cancelled. Planned year-end discussion on women's rights, including violence against women, around a newly published anthology.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
+},
+"Christmas Market at Spandau Old Town 🎄 Social Butterfly Club 🦋": {
+"title": "Christmas Market at Spandau Old Town – Social Butterfly Club",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Social Butterfly Club group visit to the Christmas market in Spandau Old Town, one of Berlin's larger Christmas markets.",
+"by": "claude-task",
+"ctx": true
+},
+"Weekly Netrunner meetup!": {
+"title": "Weekly Netrunner Meetup",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Berlin Board Gamers play Android: Netrunner at Stadtteilzentrum Friedrichshain; beginners are taught. Ask on Discord first, as meetups get cancelled.",
+"by": "claude-task",
+"ctx": true
+},
+"4. Adventslachen auf dem Tempelhofer Feld / 4. Advent": {
+"title": "4th Advent Laughter Yoga on Tempelhofer Feld",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Outdoor laughter yoga on Tempelhofer Feld: playful laughing, breathing and movement exercises, including dancing. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Führung - Das Ende der Staatssicherheit": {
+"title": "Guided Tour – The End of the Stasi",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Guided tour on how the Stasi collected information on GDR citizens, and how the storming of its headquarters in 1990 stopped file destruction.",
+"by": "claude-task",
+"ctx": true
+},
+"Traumdeuter*innen gesucht | Oneirocritics wanted": {
+"title": "Dream Interpreters Wanted",
+"kind": "notice",
+"audience": "group",
+"summary": "Artist Viron Erol Vert seeks professional dream interpreters to interpret visitors' dreams in the gallery's \"Dreamatory\" about an hour a week.",
+"by": "claude-task",
+"ctx": true
+},
+"Walter Benjamin und die Kritik der Moderne": {
+"title": "Walter Benjamin and the Critique of Modernity",
+"kind": "talk",
+"audience": "everyone",
+"summary": "On Walter Benjamin's \"One-Way Street\", his Weimar-era portrait of modern big-city life and its hidden niches.",
+"by": "claude-task",
+"ctx": true
 }
 }
