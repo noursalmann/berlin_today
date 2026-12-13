@@ -17100,5 +17100,365 @@
 "summary": "On Walter Benjamin's \"One-Way Street\", his Weimar-era portrait of modern big-city life and its hidden niches.",
 "by": "claude-task",
 "ctx": true
+},
+"Repair-Café @ esmarchstr18": {
+"title": "Repair café",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Neighbours repair things together that are too good to throw away, every second Sunday of the month. Registration requested by email.",
+"by": "claude-task",
+"ctx": true
+},
+"German Language Learners Conversation Afternoon: Practice Your German!": {
+"title": "German conversation afternoon for learners",
+"kind": "german",
+"audience": "everyone",
+"summary": "Berlin Conversation Meetup Group: German conversation practice and cultural exchange, with Glühwein at the Lucia Christmas market.",
+"by": "claude-task",
+"ctx": true
+},
+"English-German-Spanish Language Exchange meetup- Sprachcafé": {
+"title": "English–German–Spanish language exchange at Café Morgenrot",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise English, German and Spanish with word games like Scrabble; bring a language game if you like. The café takes cash only.",
+"by": "claude-task",
+"ctx": true
+},
+"Tandem Tisch deutsch/spanisch im Vacilon": {
+"title": "German–Spanish tandem table at Vacilon",
+"kind": "german",
+"audience": "everyone",
+"summary": "German and Spanish speakers meet every Sunday at a reserved table at Vacilon to practise both languages.",
+"by": "claude-task",
+"ctx": true
+},
+"Quatschen & Chiacchiere (Italiano / Deutsch)": {
+"title": "Italian–German chat evening at The Castle",
+"kind": "german",
+"audience": "everyone",
+"summary": "Relaxed, no-pressure evening to chat in Italian or German, meet new people and practise the language.",
+"by": "claude-task",
+"ctx": true
+},
+"Frollein Laughter": {
+"title": "Frollein Laughter",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "English-language stand-up comedy every second Monday at Frollein Langner bar, with hosts Willy and Dave and guests. Free entry, donations to the artists.",
+"by": "claude-task",
+"ctx": true
+},
+"KEKS COMEDY": {
+"title": "KEKS Comedy",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Interkulturelles SprachCafe 18 Uhr - Deutsch @ prinzgeorgstr10": {
+"title": "Intercultural language café at Connections Library",
+"kind": "german",
+"audience": "everyone",
+"summary": "Speak German with Germans about culture and language, to help Germans and Arabs understand each other. Coffee, tea and snacks served.",
+"by": "claude-task",
+"ctx": true
+},
+"Deutsch-Sprachcafé: Konversation & Sprachspiele (Jeden Montag)": {
+"title": "German language café: conversation and language games",
+"kind": "german",
+"audience": "everyone",
+"summary": "Every Monday at Maxim Café: German conversation in small groups on a set theme, with questions and vocabulary provided. For levels A2–B1.",
+"by": "claude-task",
+"ctx": true
+},
+"Lasst uns treffen und Deutsch sprechen @ potsdamerstr2": {
+"title": "Let's meet and speak German at KERB Food Hall",
+"kind": "german",
+"audience": "everyone",
+"summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+"by": "claude-task",
+"ctx": true
+},
+"Tandem Deutsch Spanisch": {
+"title": "German–Spanish tandem at Atopia Kaffeehaus",
+"kind": "german",
+"audience": "everyone",
+"summary": "German and Spanish speakers meet in a relaxed café setting to practise both languages together.",
+"by": "claude-task",
+"ctx": true
+},
+"Lunes de Charla (Español/Deutsch)": {
+"title": "Lunes de Charla: Spanish–German chat night",
+"kind": "german",
+"audience": "everyone",
+"summary": "Every Monday at Pig in Paradise: learners of Spanish and German meet simply to chat in both languages.",
+"by": "claude-task",
+"ctx": true
+},
+"Stammtisch Portugiesisch Deutsch": {
+"title": "Portuguese–German regulars' table at Yorckschlösschen",
+"kind": "german",
+"audience": "everyone",
+"summary": "Weekly Monday meetup to speak Portuguese and German, usually with at least 10 people; mostly organised through a WhatsApp group.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé für Frauen @ wiltbergstr19": {
+"title": "Language café for women at Stadtteilbibliothek Buch",
+"kind": "german",
+"audience": "women",
+"summary": "Women learn and practise German every Monday over coffee and biscuits, with games and chat. Run with Mamis en Movimiento e.V.",
+"by": "claude-task",
+"ctx": true
+},
+"SprachRaum - Gemeinsam Deutsch sprechen / Speaking German together": {
+"title": "SprachRaum: speaking German together (Friedrich von Raumer library)",
+"kind": "german",
+"audience": "everyone",
+"summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé in der Helene-Nathan-Bibliothek": {
+"title": "Language café at the Helene-Nathan library",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise German together, work on vocabulary and pronunciation, meet new people and swap experiences.",
+"by": "claude-task",
+"ctx": true
+},
+"Offener Deutschunterricht - Text & Konversation - Niveau B2+ (Fortgeschritten)": {
+"title": "Open German class: texts and conversation, level B2+",
+"kind": "german",
+"audience": "everyone",
+"summary": "Deutsch für Dich: read and discuss short stories, poems, articles, columns or videos on topics the group enjoys. For advanced learners.",
+"by": "claude-task",
+"ctx": true
+},
+"German English Language Exchange": {
+"title": "German–English language exchange at Zum böhmischen Dorf",
+"kind": "german",
+"audience": "everyone",
+"summary": "Casual German–English language exchange every Tuesday evening at the bar Zum böhmischen Dorf in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé @ achillesstr77": {
+"title": "Language café at Stadtteilbibliothek Karow",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise German over coffee in a relaxed, friendly setting, without fear of mistakes, and gain confidence week by week.",
+"by": "claude-task",
+"ctx": true
+},
+"SprachRaum Gemeinsam Deutsch sprechen / Speaking German together @ frankfurterallee14": {
+"title": "SprachRaum: speaking German together (Pablo Neruda library)",
+"kind": "german",
+"audience": "everyone",
+"summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Tandem Deutsch Español": {
+"title": "German–Spanish tandem at Mauerwerk",
+"kind": "german",
+"audience": "everyone",
+"summary": "Speak German and Spanish over a few beers. Bring at least basic German or Spanish.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé @ ortolfstr206": {
+"title": "Language café at Kiezladen WaMa",
+"kind": "german",
+"audience": "everyone",
+"summary": "Every Wednesday at Kiezladen WaMa: practise speaking German by chatting about different topics, sometimes with games, over tea and coffee.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé für Frauen @ lützowstr28": {
+"title": "Language café for women at Villa Lützow",
+"kind": "german",
+"audience": "women",
+"summary": "Women practise German over tea or coffee, with games or just chatting, every Wednesday morning at the MGH café in Kiez Zentrum Villa Lützow.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé der Volkshochschule Berlin Mitte in der Schiller-Bibliothek": {
+"title": "VHS Berlin Mitte language café at the Schiller library",
+"kind": "german",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Sprachcafé @ greifswalderstr87": {
+"title": "Language café at the Heinrich-Böll library",
+"kind": "german",
+"audience": "everyone",
+"summary": "Improve your German and gain confidence speaking, in a relaxed group led by a VHS Pankow teacher.",
+"by": "claude-task",
+"ctx": true
+},
+"Kieztreff International in der Bibliothek Tempelhof": {
+"title": "Kieztreff International: language café at Tempelhof library",
+"kind": "german",
+"audience": "everyone",
+"summary": "Meet new people over snacks and drinks, talk about the neighbourhood and practise German. Beginners and advanced learners welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé @ no place given": {
+"title": "Language café",
+"kind": "german",
+"audience": "everyone",
+"summary": "Relaxed conversation to meet people and practise languages together; all levels welcome. The building is only reachable by stairs.",
+"by": "claude-task",
+"ctx": true
+},
+"Interkulturelles SprachCafe 18 Uhr - Deutsch @ hasenheide21": {
+"title": "Intercultural language café at Hasenheide 21",
+"kind": "german",
+"audience": "everyone",
+"summary": "Speak German with Germans about culture and language, to help Germans and Arabs understand each other. Coffee, tea and snacks served.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin Sprachcafé Plätzchen backen": {
+"title": "Language café: baking Christmas cookies",
+"kind": "german",
+"audience": "everyone",
+"summary": "Bake Christmas cookies together while practising German. Everyone welcome; mainly for people who find regular courses hard because of mental health.",
+"by": "claude-task",
+"ctx": true
+},
+"Lasst uns treffen und Deutsch sprechen @ potsdamerstr7": {
+"title": "Let's meet and speak German at Manifesto Market",
+"kind": "german",
+"audience": "everyone",
+"summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+"by": "claude-task",
+"ctx": true
+},
+"Queer Bridges Language Café // Sprachcafé": {
+"title": "Queer Bridges Language Café at Village Berlin",
+"kind": "german",
+"audience": "group",
+"summary": "Language café for LGBTQIA+ people with lively conversations, hosted by Michal. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé in der Gertrud-Haß-Bibliothek": {
+"title": "Language café at the Gertrud-Haß library in Rudow",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise and improve German, meet new people and learn about other cultures; in good weather in the library garden.",
+"by": "claude-task",
+"ctx": true
+},
+"SprachRaum Gemeinsam Deutsch sprechen / Speaking German together @ adalbertstr2": {
+"title": "SprachRaum: speaking German together (Wilhelm Liebknecht library)",
+"kind": "german",
+"audience": "everyone",
+"summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Alpha Café Treffpunkt DiaLOG-IN": {
+"title": "Language café at Treffpunkt DiaLOG-IN",
+"kind": "german",
+"audience": "everyone",
+"summary": "Speak German in a relaxed setting, make new contacts and learn from each other with people of different backgrounds.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé @ zachertstr52": {
+"title": "Language café at AWO Margaretentreff, Lichtenberg",
+"kind": "german",
+"audience": "everyone",
+"summary": "Cosy Christmas round for German learners with coffee, tea and biscuits; bring something to talk about, like your favourite biscuit.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprach-Café Deutsch": {
+"title": "German language café at Stadtteilzentrum Kaulsdorf",
+"kind": "german",
+"audience": "everyone",
+"summary": "Open, friendly group for practising German: talk, ask questions, learn new words and meet people. Beginners and advanced welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Chinese-German language exchange": {
+"title": "Chinese–German language exchange on Tempelhofer Feld",
+"kind": "german",
+"audience": "everyone",
+"summary": "Meetup for Mandarin learners and Chinese–German language exchange; the meeting spot is on the event page.",
+"by": "claude-task",
+"ctx": true
+},
+"Chinese 中文 Chinesisch/German 德语 Deutsch Meetup! (Every 2 Weeks!)": {
+"title": "Chinese–German language meetup at Volksbar",
+"kind": "german",
+"audience": "everyone",
+"summary": "Every two weeks: practise Chinese or German, find tandem partners and exchange culture with other internationals.",
+"by": "claude-task",
+"ctx": true
+},
+"Kleidertausch @ lützowstr27": {
+"title": "Clothes swap at Bibliothek Tiergarten-Süd",
+"kind": "market",
+"audience": "everyone",
+"summary": "'Swap instead of buy': every last Monday of the month, swap clothes for children or adults, or take items for a small donation. Run with AnziehBar.",
+"by": "claude-task",
+"ctx": true
+},
+"SILVESTER im FROLLEIN": {
+"title": "New Year's Eve party at Frollein",
+"kind": "party",
+"audience": "everyone",
+"summary": "Frollein's biggest party of the year with a live DJ line-up; doors open at 20:00, DJs from 21:00.",
+"by": "claude-task",
+"ctx": true
+},
+"Kleidertausch @ brunnenstr145": {
+"title": "Clothes and book swap",
+"kind": "market",
+"audience": "everyone",
+"summary": "Swap women's and men's clothing (summer clothes only), browse a small book swap and chat over coffee or tea.",
+"by": "claude-task",
+"ctx": true
+},
+"Language Exchange/ Sprachaustausch": {
+"title": "Language exchange in Moabit",
+"kind": "german",
+"audience": "everyone",
+"summary": "First Thursday of every month: relaxed conversation about languages, life and whatever is on your mind.",
+"by": "claude-task",
+"ctx": true
+},
+"Repair-Café @ bizetstr41": {
+"title": "Repair café",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Help to fix small household appliances yourself: people with skills pass them on, others learn from the experts.",
+"by": "claude-task",
+"ctx": true
+},
+"Speed Language Exchange Berlin 🗣️": {
+"title": "Speed Language Exchange Berlin",
+"kind": "german",
+"audience": "everyone",
+"summary": "Speed-dating-style language exchange: about 3-minute rounds with rotating partners, so you talk to many people in one evening.",
+"by": "claude-task",
+"ctx": true
+},
+"After Hours Tour Evening Exhibition Tour \"Access to Secrecy\"": {
+"title": "After-hours tour of the exhibition 'Access to Secrecy'",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Evening tour of the exhibition at the former Stasi headquarters in Lichtenberg, on how the Stasi worked and how citizens stopped it in 1990.",
+"by": "claude-task",
+"ctx": true
 }
 }

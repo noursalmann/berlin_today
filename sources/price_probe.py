@@ -100,8 +100,8 @@ def _snippet(s: str):
 # A € amount in a Meetup description is an entry fee only when the sentence is
 # about entry. "Card for orders over €10", "drinks from €4", "minimum spend" are
 # about the bar, not about getting in (Sip Happens!, Dec 2026).
-_FEE_WORDS = re.compile(r"\b(entry|entrance|admission|ticket|fee|cost|costs|price|participation|"
-                        r"eintritt|teilnahme|kosten|kostet|gebühr|beitrag|pro person|per person)\b", re.I)
+_FEE_WORDS = re.compile(r"\b(entry|entrance|admission|tickets?|fee|costs?|price|participation|per person|"
+                        r"pro person)\b|eintritt|teilnahm|gebühr|kosten|kostet|beitrag", re.I)
 _BAR_WORDS = re.compile(r"\b(order|orders|bestell\w*|drinks?|getränk\w*|food|essen|menu|speisekarte|"
                         r"card|karte|kartenzahlung|minimum spend|mindestverzehr|consum\w*|verzehr|"
                         r"cash only|pay(ment)?)\b", re.I)
@@ -112,7 +112,7 @@ def _entry_fee(desc: str):
     for part in re.split(r"(?<=[.!?\n])\s+|\\n|\n|\s-\s", desc or ""):
         if "€" not in part and not re.search(r"\d\s*(eur|euro)\b", part, re.I):
             continue
-        if _BAR_WORDS.search(part) and not _FEE_WORDS.search(part):
+        if _BAR_WORDS.search(part) and (not _FEE_WORDS.search(part) or looks_free(part)):
             continue
         if not _FEE_WORDS.search(part):
             continue
@@ -197,6 +197,8 @@ def _meetup(html: str, url: str):
     disp, val = _entry_fee(desc)
     if val is not None:
         return {"is_free": False, "price": disp, "price_value": val, "venue": venue}
+    if looks_donation(desc) and not looks_free(desc):
+        return {"is_free": True, "price": "Donation", "price_value": None, "venue": venue}
     return {"is_free": True, "price": None, "price_value": None, "venue": venue}
 
 
@@ -276,8 +278,10 @@ def resolve_prices(events: list, max_workers: int = 16) -> dict:
         res = cache.get(e.url) or {}
         if res.get("venue") and not e.venue:
             e.venue = res["venue"]
-        if res.get("meetup_fee"):                  # a real Meetup ticket beats "free" wording
-            e.is_free, e.price, e.price_value = False, res.get("price"), res.get("price_value")
+        # The Meetup page (ticket settings + the organiser's own fee wording) is
+        # the authority; the calendar file's text guess ("orders over €10") is not.
+        if "is_free" in res:
+            e.is_free, e.price, e.price_value = res["is_free"], res.get("price"), res.get("price_value")
     for e in targets:
         res = cache.get(e.url)
         if res and res.get("venue") and not e.venue:
