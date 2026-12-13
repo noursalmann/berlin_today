@@ -37,7 +37,7 @@ from sources.base import Event, dedupe, berlin_status, berlin_district
 from sources import (resident_advisor, ics_feeds, rss_feeds, html_scrapers,
                      directory_feed, price_probe, site_extract, verify,
                      gratis_in_berlin, classify, her_sites, describe,
-                     foundation_events)
+                     foundation_events, berlin_kalender)
 from sources.translate import translate_events
 
 ROOT = Path(__file__).parent
@@ -93,6 +93,10 @@ def collect(cfg: dict, ics_list: list[dict], rss_list: list[dict],
         events += _run("her own places", her_sites.fetch)
     if cfg.get("foundation_events", True):
         events += _run("foundations (FES, RLS)", lambda: foundation_events.fetch(horizon))
+    # Sprachcafés and German conversation groups of the public libraries and VHS,
+    # from the Berlin state calendar (no other source carries them).
+    if cfg.get("berlin_kalender", True):
+        events += _run("libraries & VHS German practice", lambda: berlin_kalender.fetch(horizon))
 
     # Sites with no feed at all (the old "manual check" list): discover their
     # programme page and extract events from the HTML.
@@ -208,6 +212,67 @@ def _upcoming(e, now, window_days: int) -> bool:
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
     return (now - timedelta(hours=18)) <= dt <= (now + timedelta(days=window_days))
+
+
+_LANG_TITLE = re.compile(r"sprach|deutsch|german|tandem|language|konversation|conversation|"
+                         r"dialog in deutsch|kieztreff international", re.I)
+
+
+_PAUSE = re.compile(r"\bpause\s*(?:vom\s*)?(\d{1,2})\.(?:\s*(\d{1,2})\.)?\s*(?:-|–|bis)\s*"
+                    r"(\d{1,2})\.\s*(\d{1,2})\.?", re.I)
+
+
+def _paused(e: Event) -> bool:
+    """True when the organiser's own title says the series is on a break that
+    day, e.g. "Sprachcafé Deutsch (Pause 17.-31.12.)"."""
+    for text in (e.title, getattr(e, "title_orig", None)):
+        m = _PAUSE.search(text or "")
+        if not m:
+            continue
+        try:
+            day = datetime.fromisoformat(e.start).date()
+            d1, m1, d2, m2 = int(m.group(1)), int(m.group(2) or m.group(4)), int(m.group(3)), int(m.group(4))
+            y1 = day.year if not (m1 == 12 and day.month == 1) else day.year - 1
+            first = datetime(y1, m1, d1).date()
+            last = datetime(y1 + (1 if m2 < m1 else 0), m2, d2).date()
+        except (ValueError, TypeError):
+            continue
+        if first <= day <= last:
+            return True
+    return False
+
+
+def _merge_same_session(events: list[Event]) -> list[Event]:
+    """One entry per German-practice session.
+
+    The same Sprachcafé often reaches us from two or three sources (the
+    Sprachcafé directory, gratis-in-berlin, the library calendar, Meetup) under
+    slightly different titles. Same start time + same street and number = same
+    session; keep the record with a real place and the most detail. Limited to
+    German-practice titles, where two different events at one address at the
+    same minute do not happen."""
+    from sources.classify import _place, has_place
+    def when(e):
+        try:
+            return datetime.fromisoformat(e.start).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+        except ValueError:
+            return e.start
+    def score(e):
+        return (0 if e.source.startswith("gib:") else 2) + _richness_of(e)
+    best: dict[tuple, Event] = {}
+    out: list[Event] = []
+    for e in events:
+        if not (_LANG_TITLE.search(e.title or "") and has_place(e.venue)):
+            out.append(e)
+            continue
+        k = (when(e), _place(e.venue))
+        if k not in best or score(e) > score(best[k]):
+            best[k] = e
+    return out + list(best.values())
+
+
+def _richness_of(e: Event) -> int:
+    return sum(bool(x) for x in (e.url, e.venue, e.image, e.description, e.price))
 
 
 def _collapse_repeats(events: list[Event]) -> list[Event]:
@@ -346,6 +411,11 @@ def main() -> int:
     for e in events:                       # tag each event with its Bezirk
         if not e.area:
             e.area = berlin_district(e.venue or "", e.title or "")
+    events = [e for e in events if not _paused(e)]
+    before_same = len(events)
+    events = _merge_same_session(events)
+    same_session = before_same - len(events)
+    print(f"  merged {same_session} duplicate German-practice sessions")
     before_collapse = len(events)
     events = _collapse_repeats(events)
     collapsed = before_collapse - len(events)

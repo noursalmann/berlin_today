@@ -97,49 +97,107 @@ def _snippet(s: str):
     return None
 
 
-def _meetup(html: str, url: str):
-    """Meetup pages: a ticket fee is in feeSettings; no fee = free to attend,
-    unless the organiser's own description names a price (e.g. a €5 quiz)."""
+# A € amount in a Meetup description is an entry fee only when the sentence is
+# about entry. "Card for orders over €10", "drinks from €4", "minimum spend" are
+# about the bar, not about getting in (Sip Happens!, Dec 2026).
+_FEE_WORDS = re.compile(r"\b(entry|entrance|admission|ticket|fee|cost|costs|price|participation|"
+                        r"eintritt|teilnahme|kosten|kostet|gebühr|beitrag|pro person|per person)\b", re.I)
+_BAR_WORDS = re.compile(r"\b(order|orders|bestell\w*|drinks?|getränk\w*|food|essen|menu|speisekarte|"
+                        r"card|karte|kartenzahlung|minimum spend|mindestverzehr|consum\w*|verzehr|"
+                        r"cash only|pay(ment)?)\b", re.I)
+
+
+def _entry_fee(desc: str):
+    """(display, value) of an entry fee named in an organiser's text, else (None, None)."""
+    for part in re.split(r"(?<=[.!?\n])\s+|\\n|\n|\s-\s", desc or ""):
+        if "€" not in part and not re.search(r"\d\s*(eur|euro)\b", part, re.I):
+            continue
+        if _BAR_WORDS.search(part) and not _FEE_WORDS.search(part):
+            continue
+        if not _FEE_WORDS.search(part):
+            continue
+        disp, val = detect_price(part)
+        if val is not None:
+            return disp, val
+    return None, None
+
+
+def _meetup_objects(html: str):
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
     if not m:
-        return None
+        return [], {}
     try:
         data = json.loads(m.group(1))
     except Exception:
-        return None
-    want = re.search(r"/events/(\d+)", url or "")
-    found = []
+        return [], {}
+    events, venues = [], {}
     stack = [data]
     while stack:
         o = stack.pop()
         if isinstance(o, dict):
             if o.get("__typename") == "Event" and "feeSettings" in o:
-                found.append(o)
+                events.append(o)
+            if o.get("__typename") == "Venue" and o.get("id"):
+                venues[str(o["id"])] = o
             stack.extend(o.values())
         elif isinstance(o, list):
             stack.extend(o)
+    return events, venues
+
+
+def _meetup_venue(ev: dict, venues: dict):
+    """Place of a Meetup event as 'Name, Street, Postcode Berlin' (Meetup's iCal has none)."""
+    if ev.get("eventType") == "ONLINE":
+        return "Online"
+    v = ev.get("venue") or {}
+    if isinstance(v, dict) and "__ref" in v:
+        v = venues.get(v["__ref"].split(":")[-1], {})
+    elif isinstance(v, dict) and v.get("id") and not v.get("name"):
+        v = venues.get(str(v["id"]), v)
+    if not isinstance(v, dict) or not v.get("name"):
+        return None
+    name = v.get("name", "").strip()
+    if name.lower() in ("online event", "online"):
+        return "Online"
+    parts = [name]
+    addr = (v.get("address") or "").strip()
+    if addr and addr.lower() not in name.lower():
+        parts.append(addr)
+    pc = (v.get("postalCode") or "").strip()
+    city = (v.get("city") or "").strip()
+    tail = " ".join(x for x in (pc, city) if x)
+    if tail and tail.lower() not in ", ".join(parts).lower():
+        parts.append(tail)
+    return re.sub(r",\s*(Germany|Deutschland)\s*$", "", ", ".join(parts))
+
+
+def _meetup(html: str, url: str):
+    """Meetup pages: a ticket fee is in feeSettings; no fee = free to attend,
+    unless the organiser's own text names an entry fee (e.g. a €5 quiz).
+    Also returns the place, which Meetup's calendar files leave out."""
+    found, venues = _meetup_objects(html)
+    want = re.search(r"/events/(\d+)", url or "")
     ev = next((o for o in found if want and str(o.get("id")) == want.group(1)), found[0] if found else None)
     if not ev:
         return None
+    venue = _meetup_venue(ev, venues)
     fee = ev.get("feeSettings")
     if isinstance(fee, dict) and fee.get("amount"):
         try:
             v = float(fee["amount"])
             return {"is_free": v <= 0, "price": (f"€{v:g}" if v == int(v) else f"€{v:.2f}") if v > 0 else None,
-                    "price_value": v if v > 0 else None}
+                    "price_value": v if v > 0 else None, "venue": venue, "meetup_fee": v > 0}
         except Exception:
-            return {"is_free": False, "price": None, "price_value": None}
+            return {"is_free": False, "price": None, "price_value": None, "venue": venue, "meetup_fee": True}
     desc = ev.get("description") or ""
     for lm in _PRICE_LABEL.finditer(desc):
         res = _snippet(lm.group(2))
         if res:
-            return res
-    if looks_free(desc):
-        return {"is_free": True, "price": None, "price_value": None}
-    disp, val = detect_price(desc)
+            return {**res, "venue": venue}
+    disp, val = _entry_fee(desc)
     if val is not None:
-        return {"is_free": False, "price": disp, "price_value": val}
-    return {"is_free": True, "price": None, "price_value": None}
+        return {"is_free": False, "price": disp, "price_value": val, "venue": venue}
+    return {"is_free": True, "price": None, "price_value": None, "venue": venue}
 
 
 def _classify_html(html: str, url: str = ""):
@@ -188,12 +246,18 @@ def resolve_prices(events: list, max_workers: int = 16) -> dict:
     Mutates events in place; returns stats."""
     targets = [e for e in events if e.is_free is None and not getattr(e, "price_unlisted", False)
                and (e.url or "").startswith("http")]
+    # Meetup's calendar files carry neither the place nor the fee: read every
+    # Meetup event's page, whatever its description says about price.
+    meetups = [e for e in events if "meetup.com/" in (e.url or "") and "/events/" in (e.url or "")
+               and e not in targets]
     stats = {"checked": len(targets), "freed": 0, "priced": 0, "ticketed": 0, "unresolved": 0}
-    if not targets:
+    if not targets and not meetups:
         return stats
 
     cache = _load()
-    todo = list({e.url for e in targets if e.url not in cache})
+    todo = list({e.url for e in targets + meetups
+                 if e.url not in cache
+                 or ("meetup.com/" in e.url and not (cache.get(e.url) or {}).get("venue"))})
 
     def work(url):
         try:
@@ -208,8 +272,16 @@ def resolve_prices(events: list, max_workers: int = 16) -> dict:
                     cache[url] = res        # cache "no signal" too, so we don't refetch
     _save(cache)
 
+    for e in meetups:
+        res = cache.get(e.url) or {}
+        if res.get("venue") and not e.venue:
+            e.venue = res["venue"]
+        if res.get("meetup_fee"):                  # a real Meetup ticket beats "free" wording
+            e.is_free, e.price, e.price_value = False, res.get("price"), res.get("price_value")
     for e in targets:
         res = cache.get(e.url)
+        if res and res.get("venue") and not e.venue:
+            e.venue = res["venue"]
         if not res:
             stats["unresolved"] += 1
             continue

@@ -120,7 +120,10 @@ def build_feeds(directory: list[dict]) -> tuple[list[dict], list[dict]]:
         # so ("every Wednesday") — otherwise a one-off blog post would masquerade
         # as a weekly regular.
         if e.get("ical"):
-            ics.append({"name": e["name"], "url": e["ical"], "category": cat, "is_free": free})
+            feed = {"name": e["name"], "url": e["ical"], "category": cat, "is_free": free}
+            if e.get("only_location"):       # a group calendar where only some events fit
+                feed["only_location"] = e["only_location"]
+            ics.append(feed)
         if e.get("rss"):
             rss.append({"name": e["name"], "url": e["rss"], "category": cat, "is_free": free})
     return ics, rss

@@ -8,7 +8,9 @@ new events. The site owner approved this task; do exactly this and nothing else.
 The update workflow (every 6 hours) collects Berlin events and writes every event
 that still lacks a proper label to `docs/needs_labels.json`. Each entry has:
 
-- `key` — the event's original title (often German). Copy it **exactly**.
+- `key` — the event's original title (often German). Copy it **exactly**. A key like
+  `Sprachcafé @ ortolfstr206` is a title used by several places: label it for the
+  place in `venue` only (that place's name may go in the English title).
 - `venue`, `site_category`, `date`
 - `about` — the event's own description from its web page (may be empty)
 

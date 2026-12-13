@@ -278,9 +278,51 @@ def rules(title: str, old_category: str | None = None) -> dict:
 
 
 # ------------------------------------------------------------------ main
+_PLACE_RX = re.compile(r"((?:[a-zäöüß.\-]+[ \-])?[a-zäöüß.\-]*(?:straße|strasse|str\.?|damm|allee|weg|"
+                       r"platz|ufer|chaussee|ring|gasse|zeile|steig|markt))\s*(\d+)", re.I)
+# Streets without a suffix ("Hasenheide 21", "Alt-Rudow 45"): a word, then a
+# house number of at most three digits (never the five-digit postcode).
+_PLACE_RX2 = re.compile(r"([a-zäöüß][a-zäöüß.\-]+)\s+(\d{1,3})[a-z]?\b(?!\d)", re.I)
+
+
+def _place(venue: str | None) -> str:
+    """Street + number of a venue, spelled one way ("Lützowstr. 28" = "Lützowstraße 28",
+    "Alte Potsdamer Strasse 7" = "Alte Potsdamer Str. 7")."""
+    v = (venue or "").lower()
+    m = _PLACE_RX.search(v) or _PLACE_RX2.search(v)
+    if not m:
+        return re.sub(r"\s+", " ", v).strip()[:25]
+    street = re.sub(r"[\s\-.]", "", m.group(1))
+    street = re.sub(r"(straße|strasse|str)$", "str", street)
+    return f"{street}{m.group(2)}"
+
+
+def has_place(venue: str | None) -> bool:
+    v = venue or ""
+    return bool(_PLACE_RX.search(v) or _PLACE_RX2.search(v))
+
+
+def _keyer(events: list):
+    """Label key per event. A bare title such as "Sprachcafé" or "Kleidertausch"
+    used by several places is labelled once per place ("Sprachcafé @ ortolfstr206"),
+    so one place's name and description never end up on another's event."""
+    places: dict[str, set] = {}
+    for e in events:
+        places.setdefault(_key(e.title), set()).add(_place(e.venue))
+    shared = {t for t, p in places.items() if len(p - {""}) > 1}
+
+    def key_of(e) -> str:
+        k = _key(e.title)
+        if k in shared:
+            return f"{k} @ {_place(e.venue) or 'no place given'}"
+        return k
+    return key_of
+
+
 def classify_events(events: list, cfg: dict) -> dict:
     """Annotate events in place. Returns stats for the run log."""
     cache = _load()
+    key_of = _keyer(events)
     batch_size = int(cfg.get("classify_batch", 15))
     budget = int(cfg.get("classify_calls_per_run", 20))
     models = cfg.get("classify_models") or ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
@@ -290,7 +332,7 @@ def classify_events(events: list, cfg: dict) -> dict:
     # exists — that is what turns "Adenauer on the Cloud" into an explanation.
     todo, seen = [], set()
     for e in events:
-        k = _key(e.title)
+        k = key_of(e)
         about = (getattr(e, "detail_text", None) or "").strip()
         hit = cache.get(k)
         stale = hit is not None and about and not hit.get("ctx")
@@ -339,7 +381,7 @@ def classify_events(events: list, cfg: dict) -> dict:
     # event's own page text, for the daily labelling task.
     pending = {}
     for e in events:
-        k = _key(e.title)
+        k = key_of(e)
         about = (getattr(e, "detail_text", None) or "").strip()
         hit = cache.get(k)
         if k and (hit is None or (about and not hit.get("ctx"))) and k not in pending:
@@ -355,7 +397,7 @@ def classify_events(events: list, cfg: dict) -> dict:
     stats["pending"] = len(pending)
 
     for e in events:
-        k = _key(e.title)
+        k = key_of(e)
         res = cache.get(k)
         if res:
             stats["cached"] += 1 if res.get("by") != "rules" else 0
@@ -366,7 +408,7 @@ def classify_events(events: list, cfg: dict) -> dict:
         e.audience = res["audience"]
         e.summary = res.get("summary")
         e.classified_by = res.get("by", "rules")
-        if res.get("title") and res["title"].strip().lower() != k.lower():
+        if res.get("title") and res["title"].strip().lower() != _key(e.title).lower():
             e.title_orig = e.title
             e.title = res["title"]
             e.translated = True

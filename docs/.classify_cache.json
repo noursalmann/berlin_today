@@ -9591,7 +9591,7 @@
 },
 "Sprachcafé Friedrichshagen": {
 "title": "Language café Friedrichshagen",
-"kind": "notice",
+"kind": "german",
 "audience": "everyone",
 "summary": "10-week language café at the New Hive church in Friedrichshagen to practise German or English, open to all levels.",
 "by": "claude-task",
@@ -11553,7 +11553,7 @@
 "title": "Arabic Café",
 "kind": "meetup",
 "audience": "everyone",
-"summary": "Arabic speakers from the neighbourhood meet at Kiezladen WaMa for Arabic coffee and a chat; others welcome too. A language café follows.",
+"summary": "Arabic speakers from the neighbourhood meet at Kiezladen WaMa for Arabic coffee and a chat; others welcome too.",
 "by": "claude-task",
 "ctx": true
 },
