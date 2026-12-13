@@ -70,11 +70,19 @@
   .daybar .n{margin-left:auto;font-size:13px;color:var(--grey);font-weight:700}
 
   /* lists, one column per type: the type's colour is the rule under its name */
-  .board{columns:290px;column-gap:36px;margin-top:2px}
-  .board.free{columns:250px;column-gap:32px}
-  .kb{margin:0 0 22px}
+  /* every type gets its own column, side by side; when there are more types
+     than fit, the board scrolls sideways and each column scrolls on its own */
+  .board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(270px,1fr);gap:0 28px;
+         align-items:start;overflow-x:auto;margin-top:2px;padding-bottom:10px;
+         scrollbar-color:#8E8F94 var(--paper)}
+  .board.free{grid-auto-columns:minmax(240px,1fr)}
+  .board.food{grid-auto-columns:minmax(290px,1fr)}
+  .board.sites{grid-auto-columns:minmax(260px,1fr)}
+  .kb{--c:var(--black);min-width:0;margin:0 0 8px;overflow-y:auto;overscroll-behavior-y:auto;
+      max-height:calc(100vh - var(--ctrlH,140px) - 80px);max-height:calc(100dvh - var(--ctrlH,140px) - 80px)}
   .kh{display:flex;align-items:center;gap:8px;font-family:var(--head);font-weight:800;font-size:16px;
-      color:var(--black);padding:4px 0 6px;border-bottom:3px solid var(--c);break-after:avoid;break-inside:avoid}
+      color:var(--black);padding:4px 0 6px;border-bottom:3px solid var(--c);
+      position:sticky;top:0;z-index:1;background:var(--card)}
   .kh .sq{width:12px;height:12px;border-radius:3px;background:var(--c);flex:none}
   .kh .n{margin-left:auto;font-family:var(--body);font-size:12.5px;font-weight:700;color:var(--grey)}
   .row{display:grid;grid-template-columns:46px 1fr 24px;gap:0 8px;padding:8px 0 9px;
@@ -145,6 +153,11 @@
     .row2{display:block}
     .tab{padding:6px 12px}
     .tabs .search{flex:1 1 100%;margin-left:0}
+    .board,.board.free,.board.food,.board.sites{grid-auto-columns:84%;gap:0 18px;scroll-snap-type:x mandatory;
+           margin:2px calc(-1*clamp(16px,3vw,32px)) 0;padding:0 clamp(16px,3vw,32px) 10px;
+           scroll-padding:0 clamp(16px,3vw,32px)}
+    .kb{max-height:none;overflow:visible;scroll-snap-align:start}
+    .kh{position:static}
   }
 </style>
 </head>
@@ -574,7 +587,7 @@ function viewFood(){
   setCount(rows.length,`cheap ${rows.length===1?"place":"places"} to eat${when?`, prices checked ${when}`:""}`);
   if(!rows.length)return empty("Nothing here","No places match. Turn off a filter or clear the search.");
   const by=new Map();for(const p of rows){if(!by.has(p.kind))by.set(p.kind,[]);by.get(p.kind).push(p);}
-  let h=`<div class="board">`;
+  let h=`<div class="board food">`;
   for(const [id,label,c] of FOOD_KINDS){const ps=by.get(id);if(!ps)continue;
     ps.sort((a,b)=>(a.median||0)-(b.median||0)||a.name.localeCompare(b.name,"de"));
     h+=`<section class="kb" style="--c:${c}"><div class="kh"><span class="sq"></span>${esc(label)}<span class="n">${ps.length}</span></div>${ps.map(foodRow).join("")}</section>`;}
@@ -608,19 +621,20 @@ function viewManual(){
   const nMine=mine.reduce((n,[,it])=>n+it.length,0);
   setCount(rows.length+nMine,"more sites with events");
   if(!rows.length&&!nMine)return empty("Nothing to check","No sites match.");
+  const col=(g,n,inner)=>`<section class="kb"><div class="kh">${esc(g)}<span class="n">${n}</span></div>${inner}</section>`;
   let h="";
   if(nMine){
-    h+=`<div class="sect">★ Starred</div>`;
-    for(const [g,items] of mine){
-      h+=`<div class="mgroup">${esc(g)}</div><div class="mlist">`+items.map(myRow).join("")+`</div>`;
-    }
+    h+=`<div class="sect">★ Starred</div><div class="board sites">`;
+    for(const [g,items] of mine)h+=col(g,items.length,items.map(myRow).join(""));
+    h+=`</div>`;
     if(rows.length)h+=`<div class="sect">More sites</div>`;
   }
   const byG={};for(const m of rows)(byG[m.group||"Other"]||=[]).push(m);
-  for(const g of Object.keys(byG).sort()){
-    h+=`<div class="mgroup">${esc(g)}</div><div class="mlist">`;
-    for(const m of byG[g])h+=`<div class="mrow"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a></div>`;
-    h+="</div>";
+  if(rows.length){
+    h+=`<div class="board sites">`;
+    for(const g of Object.keys(byG).sort())
+      h+=col(g,byG[g].length,byG[g].map(m=>`<div class="mrow"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a></div>`).join(""));
+    h+=`</div>`;
   }
   return h;
 }
@@ -634,7 +648,11 @@ function render(){
   if(cats.dataset.mode!==mode){({free:freeChips,food:foodChips}[mode]||buildKindChips)();cats.dataset.mode=mode;}
   cats.style.display=mode||POOLS[state.tab]?"flex":"none";
   document.getElementById("feed").innerHTML=v();
+  sizeBoards();
 }
+function sizeBoards(){const c=document.getElementById("controls");
+  document.documentElement.style.setProperty("--ctrlH",(c?c.offsetHeight:140)+"px");}
+addEventListener("resize",sizeBoards);
 
 /* ---------------- opening hours (OSM syntax subset) ---------------- */
 function berlinNow(){const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",weekday:"short",hour:"2-digit",minute:"2-digit",day:"numeric",month:"numeric",hour12:false}).formatToParts(new Date());
