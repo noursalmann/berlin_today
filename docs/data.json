@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-13T13:47:00.856506+00:00",
- "count": 692,
+ "generated_at": "2026-12-13T13:55:46.012030+00:00",
+ "count": 694,
  "counts": {
-  "events": 692,
+  "events": 694,
   "recurring": 229,
-  "oneoff": 463,
+  "oneoff": 465,
   "always_free": 231,
   "manual_check": 204
  },
  "sources": {
   "cal:Berlin regulars": 0,
-  "cal:Sip Happens!": 2,
+  "cal:Sip Happens!": 3,
   "cal:Berlin Board Gamers": 6,
   "cal:YAAM": 0,
   "cal:Holzmarkt": 0,
@@ -2091,7 +2091,7 @@
    "id": "d1e92fe1524e04d3f2bb8e5c2b86cdeb11375cdd"
   },
   {
-   "title": "Repair-Café",
+   "title": "Repair café",
    "start": "2026-12-13T15:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2076577-repair-cafe",
@@ -2107,13 +2107,13 @@
    "recurring": false,
    "recurrence": "Every 2nd Sunday of the month",
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Repair-Café",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Neighbours repair things together that are too good to throw away, every second Sunday of the month. Registration requested by email.",
+   "classified_by": "claude-task",
    "id": "22a643097a27915e426f2571ed7f44722d37e001"
   },
   {
@@ -2151,7 +2151,7 @@
    "id": "3a3795c92087434ff1002ed2cd79b99cacc6654f"
   },
   {
-   "title": "German Language Learners Conversation Afternoon: Practice Your German!",
+   "title": "German conversation afternoon for learners",
    "start": "2026-12-13T15:00:00+01:00",
    "source": "cal:Berlin Conversation Meetup (LALIA)",
    "url": "https://www.meetup.com/lalia-meetup/events/317565289/",
@@ -2167,14 +2167,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "German Language Learners Conversation Afternoon: Practice Your German!",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "91f4a7e92fc9b8f2cde4e5eaf5a846c267e1c3e9"
+   "summary": "Berlin Conversation Meetup Group: German conversation practice and cultural exchange, with Glühwein at the Lucia Christmas market.",
+   "classified_by": "claude-task",
+   "id": "c501c87426b3937c2511b2a9228e1af7eb1faca0"
   },
   {
    "title": "Christmas Stadium Singing in Mariendorf",
@@ -2349,7 +2349,7 @@
    "id": "f4f72048d59cd59fe6c3f58a6fc246a382d9b154"
   },
   {
-   "title": "English-German-Spanish Language Exchange meetup- Sprachcafé",
+   "title": "English–German–Spanish language exchange at Café Morgenrot",
    "start": "2026-12-13T16:00:00+01:00",
    "source": "cal:English–German–Spanish language exchange (Café Morgenrot)",
    "url": "https://www.meetup.com/berlin-rock-lovers/events/317626956/",
@@ -2365,14 +2365,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "English-German-Spanish Language Exchange meetup- Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "44cf430d3fb3f30b0dd743756acb0698103be3ee"
+   "summary": "Practise English, German and Spanish with word games like Scrabble; bring a language game if you like. The café takes cash only.",
+   "classified_by": "claude-task",
+   "id": "57b0404ab627efe1c547804ffb69b70f6278dd75"
   },
   {
    "title": "Public tour: a Nazi forced labour camp in Berlin",
@@ -2503,14 +2503,14 @@
    "id": "19d116a20f5396b543e42030bcd26cfed368d8d0"
   },
   {
-   "title": "Quatschen & Chiacchiere (Italiano / Deutsch)",
+   "title": "Italian–German chat evening at The Castle",
    "start": "2026-12-13T17:00:00+01:00",
    "source": "cal:Italian–German Chat & Friends",
    "url": "https://www.meetup.com/german_italian_language_exchange/events/317631326/",
    "end": "2026-12-13T21:00:00+01:00",
    "venue": "The Castle, Invalidenstraße 129, 10115 Berlin",
    "area": "Mitte",
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -2529,14 +2529,14 @@
     "2027-01-31",
     "2027-02-07"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Quatschen & Chiacchiere (Italiano / Deutsch)",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "a5ed4a299ff693609ac0790780a451f5a3ee02f0"
+   "summary": "Relaxed, no-pressure evening to chat in Italian or German, meet new people and practise the language.",
+   "classified_by": "claude-task",
+   "id": "6d226f67765dfcf0c0a9e2aaa716c906c6fbac13"
   },
   {
    "title": "NO GOOD MEN",
@@ -2737,14 +2737,14 @@
    "id": "757736fa01a6874ad2d7bb37457d0e894d3dda3e"
   },
   {
-   "title": "Tandem Tisch deutsch/spanisch im Vacilon",
+   "title": "German–Spanish tandem table at Vacilon",
    "start": "2026-12-13T18:00:00+01:00",
    "source": "cal:Berlin language tandem (German–Spanish)",
    "url": "https://www.meetup.com/berlin-language-tandem-meetup-group/events/317746416/",
    "end": "2026-12-13T20:00:00+01:00",
    "venue": "Vacilon, Danziger Straße 195, Berlin",
    "area": null,
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -2753,14 +2753,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Tandem Tisch deutsch/spanisch im Vacilon",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e5cec169d6d04ec63fb78b738981d457d291902a"
+   "summary": "German and Spanish speakers meet every Sunday at a reserved table at Vacilon to practise both languages.",
+   "classified_by": "claude-task",
+   "id": "e26f5beb62d661daa38363e385adabbc8c48c0de"
   },
   {
    "title": "Greetings from a Stranger (Advent Reading with Sebastian Zett)",
@@ -3175,7 +3175,7 @@
    "id": "f96f9a7d3dfca9d62f34831c65387fe7621aa14e"
   },
   {
-   "title": "SprachRaum - Gemeinsam Deutsch sprechen / Speaking German together",
+   "title": "SprachRaum: speaking German together (Friedrich von Raumer library)",
    "start": "2026-12-14T11:30:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=297599&c=22",
@@ -3200,14 +3200,14 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "SprachRaum - Gemeinsam Deutsch sprechen / Speaking German together",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "3a253e871ede25e876d9c4dc03a8ba9a203992b2"
+   "summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+   "classified_by": "claude-task",
+   "id": "64afdb0af75df29672a2817a1114539285ad45f3"
   },
   {
    "title": "Language café at Nachbarschaftsetage",
@@ -3288,7 +3288,7 @@
    "id": "e02cd116581a20e0261c2e376f71c04a95ed26be"
   },
   {
-   "title": "Sprachcafé für Frauen",
+   "title": "Language café for women at Stadtteilbibliothek Buch",
    "start": "2026-12-14T13:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=275212&c=22",
@@ -3314,14 +3314,14 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé für Frauen",
    "kind": "german",
    "audience": "women",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "44f00afb1bc8df70aba9e5184ff43ec3bf6916d0"
+   "summary": "Women learn and practise German every Monday over coffee and biscuits, with games and chat. Run with Mamis en Movimiento e.V.",
+   "classified_by": "claude-task",
+   "id": "284444ab2b84d7dbf4d8df2df8ae90c048c4bea2"
   },
   {
    "title": "Simple Qigong, Südpark",
@@ -3795,7 +3795,33 @@
    "id": "d7b45dfb637ea3d83ec6ae89ce41d7dfe41f459d"
   },
   {
-   "title": "Interkulturelles SprachCafe 18 Uhr - Deutsch",
+   "title": "Lesen! Nur wie? Das Buch, unser Gehirn und die KI",
+   "start": "2026-12-14T18:00:00+01:00",
+   "source": "gib:gratis-in-berlin",
+   "url": "https://www.gratis-in-berlin.de/kalender/item/2082477-lesen-nur-wie-das-buch-unser-gehirn-und-die-ki",
+   "end": null,
+   "venue": null,
+   "area": null,
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "daypage",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "56a47672a5792f0012aaf927a4c0b175393d606f"
+  },
+  {
+   "title": "Intercultural language café at Connections Library",
    "start": "2026-12-14T18:00:00+01:00",
    "source": "cal:Connections Library Sprachcafé (Berlin German Language Connection)",
    "url": "https://www.meetup.com/meetup-group-ppeeywwl/events/317568080/",
@@ -3817,14 +3843,14 @@
     "2027-01-04",
     "2027-01-11"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Interkulturelles SprachCafe 18 Uhr - Deutsch",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "15a9406d79a771368735287ed5d67225a162bc04"
+   "summary": "Speak German with Germans about culture and language, to help Germans and Arabs understand each other. Coffee, tea and snacks served.",
+   "classified_by": "claude-task",
+   "id": "886bafe2c38537b781cf1f558fe1a1e7e005154d"
   },
   {
    "title": "Barbershop singing in Berlin",
@@ -3858,7 +3884,7 @@
    "id": "67ec6168674868d4a0319b1835ba859b4f4059e2"
   },
   {
-   "title": "Deutsch-Sprachcafé: Konversation & Sprachspiele (Jeden Montag)",
+   "title": "German language café: conversation and language games",
    "start": "2026-12-14T18:30:00+01:00",
    "source": "cal:Deutsch mit Spaß – Sprachcafé",
    "url": "https://www.meetup.com/deutsch-mit-spass/events/317411531/",
@@ -3881,17 +3907,17 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Deutsch-Sprachcafé: Konversation & Sprachspiele (Jeden Montag)",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d4cb3e5b03407031d8f9833de6f054473866aee0"
+   "summary": "Every Monday at Maxim Café: German conversation in small groups on a set theme, with questions and vocabulary provided. For levels A2–B1.",
+   "classified_by": "claude-task",
+   "id": "9debd19cf23fb244e29a9e2a34c453369319f2c7"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at KERB Food Hall",
    "start": "2026-12-14T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/317568460/",
@@ -3912,19 +3938,19 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d82a8c2a277c3b1dbf971b068e355f814ac8e4b2"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "4935e0a523300dbc89d84e0c25db7f9a7bb2a49f"
   },
   {
-   "title": "Lunes de Charla (Español/Deutsch)",
+   "title": "Lunes de Charla: Spanish–German chat night",
    "start": "2026-12-14T18:30:00+01:00",
    "source": "cal:Lunes de Charla (Español–Deutsch)",
    "url": "https://www.meetup.com/lunes-de-charla/events/317354571/",
    "end": "2026-12-14T23:30:00+01:00",
    "venue": "The Pig in Paradise Bar, Wichertstraße 10, Berlin",
    "area": null,
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -3943,40 +3969,14 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
-   "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "f3c821fd2f195a6e07a11ba2209c98bc0bb04f0e"
-  },
-  {
-   "title": "FLINTA*stisch board game night at Brunnenviertel e.V.",
-   "start": "2026-12-14T19:00:00+01:00",
-   "source": "cal:Berlin Board Gamers",
-   "url": "https://www.meetup.com/berlin-board-gamers/events/317568908/",
-   "end": "2026-12-14T23:00:00+01:00",
-   "venue": "Brunnenviertel e.V., Graunstraße 28, Berlin",
-   "area": null,
-   "category": "meetup",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
    "translated": true,
    "date_source": "ical",
-   "title_orig": "FLINTA*stisch Board Game Night beim Brunnenviertel e.V.",
-   "kind": "meetup",
-   "audience": "women",
-   "summary": "Board game night for FLINTA* people only: casual, family and strategy games. Some games and snacks on site; bring your own if you like.",
+   "title_orig": "Lunes de Charla (Español/Deutsch)",
+   "kind": "german",
+   "audience": "everyone",
+   "summary": "Every Monday at Pig in Paradise: learners of Spanish and German meet simply to chat in both languages.",
    "classified_by": "claude-task",
-   "id": "9ceeab14f8da06e8a4c7b1826e7b72fbcc8d976d"
+   "id": "2c95ef5795acde4277343fc7753215700e0a904c"
   },
   {
    "title": "Film Night: \"God Exists, Her Name Is Petrunya\"",
@@ -4031,14 +4031,14 @@
    "id": "0afb847474a79bc589d6c1eae8b3fc5ae0a6fb63"
   },
   {
-   "title": "Tandem Deutsch Spanisch",
+   "title": "German–Spanish tandem at Atopia Kaffeehaus",
    "start": "2026-12-14T19:00:00+01:00",
    "source": "cal:Tandem Spanisch-Deutsch",
    "url": "https://www.meetup.com/berlin-tandem-spanisch-deutsch-meetup-gruppe/events/317568780/",
    "end": "2026-12-14T22:00:00+01:00",
    "venue": "Atopia Kaffeehaus, Prenzlauer Allee 187, Berlin",
    "area": "Pankow",
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -4057,24 +4057,24 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Tandem Deutsch Spanisch",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "3eb263c25940722948e0a8e9644fea76c34ed940"
+   "summary": "German and Spanish speakers meet in a relaxed café setting to practise both languages together.",
+   "classified_by": "claude-task",
+   "id": "fbfaf21c3b5806f8c5fa7cfff4dcbce1007644dd"
   },
   {
-   "title": "Stammtisch Portugiesisch Deutsch",
+   "title": "Portuguese–German regulars' table at Yorckschlösschen",
    "start": "2026-12-14T19:00:01+01:00",
    "source": "cal:Stammtisch Portugiesisch–Deutsch",
    "url": "https://www.meetup.com/brasilianische-kultur-brazilian-culture-in-berlin/events/317643774/",
    "end": "2026-12-14T21:00:01+01:00",
    "venue": "Yorckschlösschen, Yorckstraße 15, Berlin",
    "area": null,
-   "category": "meetup",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -4093,14 +4093,14 @@
     "2027-02-01",
     "2027-02-08"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "meetup",
+   "title_orig": "Stammtisch Portugiesisch Deutsch",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "6e89edcbb18d44c5c9e183f74cd45e9565846b26"
+   "summary": "Weekly Monday meetup to speak Portuguese and German, usually with at least 10 people; mostly organised through a WhatsApp group.",
+   "classified_by": "claude-task",
+   "id": "5a3c2a6dddf867dde50177dbf5497656faaa3b88"
   },
   {
    "title": "Wet Chickens Comedy: new-material open mic",
@@ -4287,7 +4287,7 @@
    "end": null,
    "venue": "Weisestraße 34 12049",
    "area": "Neukölln",
-   "category": "misc",
+   "category": "theatre",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -4299,10 +4299,10 @@
    "translated": false,
    "date_source": "daypage",
    "title_orig": null,
-   "kind": "misc",
+   "kind": "theatre",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "English-language stand-up comedy every second Monday at Frollein Langner bar, with hosts Willy and Dave and guests. Free entry, donations to the artists.",
+   "classified_by": "claude-task",
    "id": "f62611c94d4d43fe60a2fbb678761a54c04d1856"
   },
   {
@@ -4327,8 +4327,8 @@
    "title_orig": null,
    "kind": "theatre",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "",
+   "classified_by": "claude-task",
    "id": "fe48b2dc29612ed846a0c48d8e9c3907f26c5cfa"
   },
   {
@@ -4926,7 +4926,7 @@
    "id": "6155bc7427233735eed5a5ab3841f1f477f9ea2e"
   },
   {
-   "title": "Sprachcafé für Frauen",
+   "title": "Language café for women at Stadtteilbibliothek Buch",
    "start": "2026-12-15T13:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2076582-sprachcafe-fuer-frauen",
@@ -4950,14 +4950,14 @@
     "2027-01-19",
     "2027-01-26"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Sprachcafé für Frauen",
    "kind": "german",
    "audience": "women",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "4fcc5a4cb86cf4558b1c172d96101fbb7fdd1a8c"
+   "summary": "Women learn and practise German every Monday over coffee and biscuits, with games and chat. Run with Mamis en Movimiento e.V.",
+   "classified_by": "claude-task",
+   "id": "bec5fb7c1ceffe0d257aaab6b3c901d721dfe3fc"
   },
   {
    "title": "Open Maggie – community garden and neighbourhood space",
@@ -5174,7 +5174,7 @@
    "id": "c6db7ad27710ff4d9b95f6d7e0f1febf94f15196"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café at Stadtteilbibliothek Karow",
    "start": "2026-12-15T15:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=265675&c=22",
@@ -5190,14 +5190,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d59376269dfbda5f0f566ffeb063bae22ca648cc"
+   "summary": "Practise German over coffee in a relaxed, friendly setting, without fear of mistakes, and gain confidence week by week.",
+   "classified_by": "claude-task",
+   "id": "8f45f540b4f50731050e160a78199f24de81a8f1"
   },
   {
    "title": "FATHERLAND",
@@ -5726,7 +5726,7 @@
    "id": "60b11fc17ae521a31ef7fd357fcf9913d6fe090b"
   },
   {
-   "title": "SprachRaum Gemeinsam Deutsch sprechen / Speaking German together",
+   "title": "SprachRaum: speaking German together (Pablo Neruda library)",
    "start": "2026-12-15T16:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=299570&c=22",
@@ -5752,14 +5752,14 @@
     "2027-02-02",
     "2027-02-09"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "SprachRaum Gemeinsam Deutsch sprechen / Speaking German together",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "79289ee112d7c68a35b15ba5f1da41f0f8ddd62b"
+   "summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+   "classified_by": "claude-task",
+   "id": "952c1e0539446de16006cd385f9d199084568ea2"
   },
   {
    "title": "Audio Drama Fans' Meetup in Prenzlauer Berg",
@@ -5942,7 +5942,7 @@
    "id": "cce3e45ba79e678332340520bc813125fb5a13b8"
   },
   {
-   "title": "Sprachcafé in der Helene-Nathan-Bibliothek",
+   "title": "Language café at the Helene-Nathan library",
    "start": "2026-12-15T17:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=155625&c=22",
@@ -5962,14 +5962,14 @@
     "2026-12-22",
     "2026-12-29"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé in der Helene-Nathan-Bibliothek",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "f08bf103d9a7de1dc472e7c98ab368e5909e2a11"
+   "summary": "Practise German together, work on vocabulary and pronunciation, meet new people and swap experiences.",
+   "classified_by": "claude-task",
+   "id": "e0ad02a0c85e80a8e9fb9f4f2d051f1ac88eedb0"
   },
   {
    "title": "Language café Friedrichshagen",
@@ -5998,7 +5998,7 @@
    "id": "e360d76dc20abf5c6d5ba33d106370fe3edae854"
   },
   {
-   "title": "German English Language Exchange",
+   "title": "German–English language exchange at Zum böhmischen Dorf",
    "start": "2026-12-15T18:00:00+00:00",
    "source": "cal:German English Language Exchange (Tuesdays)",
    "url": "https://meetagain.org/en/event/142",
@@ -6024,14 +6024,14 @@
     "2027-02-02",
     "2027-02-09"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "German English Language Exchange",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "f279cd5b4f1d6e55d2406ba3a33563e691b2bd37"
+   "summary": "Casual German–English language exchange every Tuesday evening at the bar Zum böhmischen Dorf in Neukölln.",
+   "classified_by": "claude-task",
+   "id": "05d63761fa32c1927e87b262765c842c561d557a"
   },
   {
    "title": "Sang-a O – \"Moonquakes\"",
@@ -6248,6 +6248,32 @@
    "id": "6b36c63d5155617abbfd6062320fa5df0f46bb2c"
   },
   {
+   "title": "Deutsch Happens! German practice evening at Kodex Bierhaus",
+   "start": "2026-12-15T18:30:00+01:00",
+   "source": "cal:Sip Happens!",
+   "url": "https://www.meetup.com/sip_happens_berlin/events/317685598/",
+   "end": "2026-12-15T22:30:00+01:00",
+   "venue": "Kodex Bierhaus, Ackerstraße 29, 10115 Berlin",
+   "area": "Mitte",
+   "category": "german",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": true,
+   "date_source": "ical",
+   "title_orig": "Deutsch Happens! @ Kodex Bierhaus 💬",
+   "kind": "german",
+   "audience": "everyone",
+   "summary": "Social evening to practise German in casual, pressure-free conversation, open to all levels from beginners to advanced.",
+   "classified_by": "claude-task",
+   "id": "de7be690f04bf5f2b1422351320c89cb5471675c"
+  },
+  {
    "title": "Meet New People in Berlin! – Year-End Special with Free Drink",
    "start": "2026-12-15T18:45:00.000Z",
    "source": "web:Meetup Berlin",
@@ -6272,6 +6298,32 @@
    "summary": "A social meetup for newcomers and long-time Berliners who want to expand their social circle.",
    "classified_by": "claude-task",
    "id": "d8ceab791e6f8c54b3e8eff556da11f3b56fdbe2"
+  },
+  {
+   "title": "Tuesday board games in Mitte",
+   "start": "2026-12-15T19:00:00+01:00",
+   "source": "cal:Berlin Board Gamers",
+   "url": "https://www.meetup.com/berlin-board-gamers/events/317582686/",
+   "end": "2026-12-15T23:00:00+01:00",
+   "venue": "Nachbarschaftszentrum „Bürger für Bürger“ - Volkssolidarität Berlin, Brunnenstraße 145",
+   "area": null,
+   "category": "meetup",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": true,
+   "date_source": "ical",
+   "title_orig": "Tuesday Boardgames in the Mitte (Formely in the Castle)",
+   "kind": "meetup",
+   "audience": "everyone",
+   "summary": "Relaxed board game evening at the community centre 'Bürger für Bürger' near U Bernauer Straße: social deduction, euro and strategy games. Newcomers helped.",
+   "classified_by": "claude-task",
+   "id": "9f81b885f05f500912e170389a7bf83b4f78e4ef"
   },
   {
    "title": "AHA - Queer Game Night (DE + EN)",
@@ -6378,7 +6430,7 @@
    "id": "5256e7385ec44e0c8b841b0382c40149869f624d"
   },
   {
-   "title": "Offener Deutschunterricht - Text & Konversation - Niveau B2+ (Fortgeschritten)",
+   "title": "Open German class: texts and conversation, level B2+",
    "start": "2026-12-15T19:00:00+01:00",
    "source": "cal:Deutsch für Dich – open German classes",
    "url": "https://www.meetup.com/deutschfuerdichberlin/events/316427149/",
@@ -6404,14 +6456,14 @@
     "2027-02-02",
     "2027-02-09"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Offener Deutschunterricht - Text & Konversation - Niveau B2+ (Fortgeschritten)",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "39c655946786781afafede62e4b12b02bafe10b2"
+   "summary": "Deutsch für Dich: read and discuss short stories, poems, articles, columns or videos on topics the group enjoys. For advanced learners.",
+   "classified_by": "claude-task",
+   "id": "03b10bbfdb1dd00069fbc8b004facb95913aa4a4"
   },
   {
    "title": "Stand-up Comedy at YAAM Berlin – Yaa Man Urban Comedy",
@@ -6589,6 +6641,39 @@
    "id": "4f9444decac9cece188b4e8c76bd03c250844978"
   },
   {
+   "title": "Philharmonie Lunch Concert of the Berliner Philharmoniker",
+   "start": "2026-12-16T00:00:00+01:00",
+   "source": "gib:gratis-in-berlin",
+   "url": "https://www.gratis-in-berlin.de/kalender/item/200142-philharmonie-lunchkonzert-der-berliner-philharmoniker-mitte-september-bis-mitte-juni",
+   "end": null,
+   "venue": null,
+   "area": null,
+   "category": "music",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": true,
+   "recurrence": "Every week — next on 16 Dec (6 more dates)",
+   "dates": [
+    "2026-12-16",
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-06",
+    "2027-01-13",
+    "2027-01-20"
+   ],
+   "translated": true,
+   "date_source": "daypage",
+   "title_orig": "Philharmonie Lunchkonzert der Berliner Philharmoniker (Mitte September bis Mitte Juni)",
+   "kind": "music",
+   "audience": "everyone",
+   "summary": "Midday chamber music at the Philharmonie: 40–50 minutes of top-level classical music by professionals, with lunch to order. Arrive early to get a seat.",
+   "classified_by": "claude-task",
+   "id": "4eb6d5b041a23c96461488e9224eb4a976c6434a"
+  },
+  {
    "title": "Testbild: Open Screening",
    "start": "2026-12-16T00:00:00+01:00",
    "source": "gib:gratis-in-berlin",
@@ -6733,7 +6818,7 @@
    "id": "89877db30abf1a3711231e1080a90fdedffce9f6"
   },
   {
-   "title": "Sprachcafé für Frauen",
+   "title": "Language café for women at Villa Lützow",
    "start": "2026-12-16T10:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2077939-sprachcafe-fuer-frauen",
@@ -6756,14 +6841,14 @@
     "2027-01-13",
     "2027-01-20"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Sprachcafé für Frauen",
    "kind": "german",
    "audience": "women",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "454aff4f34077d3070124e3e339b029fe42f1aef"
+   "summary": "Women practise German over tea or coffee, with games or just chatting, every Wednesday morning at the MGH café in Kiez Zentrum Villa Lützow.",
+   "classified_by": "claude-task",
+   "id": "5ea4e105c55b32939690005cfe141557f1642d4a"
   },
   {
    "title": "Women's Language Café",
@@ -7016,41 +7101,7 @@
    "id": "22fb488247ede5641cd638c5b89bb897ded4fe77"
   },
   {
-   "title": "Free lunch concert at the Philharmonie",
-   "start": "2026-12-16T13:00:00+01:00",
-   "source": "web:Philharmonie lunch concerts",
-   "url": "https://www.berliner-philharmoniker.de/en/concerts/lunch-concerts/",
-   "end": null,
-   "venue": "Philharmonie Berlin, Foyer Main Auditorium, Herbert-von-Karajan-Str. 1",
-   "area": null,
-   "category": "music",
-   "is_free": true,
-   "price": "Free",
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": true,
-   "recurrence": "Every week — next on 16 Dec (7 more dates)",
-   "dates": [
-    "2026-12-16",
-    "2027-01-06",
-    "2027-01-13",
-    "2027-01-20",
-    "2027-01-27",
-    "2027-02-03",
-    "2027-02-10"
-   ],
-   "translated": true,
-   "date_source": "page",
-   "title_orig": "Lunch concert at the Philharmonie",
-   "kind": "music",
-   "audience": "everyone",
-   "summary": "Free chamber-music concert of about 40–50 minutes in the Philharmonie foyer, different musicians each week; catering available. Standing only.",
-   "classified_by": "claude-task",
-   "id": "1a11bd4ed8f691414c9937687e2ab81e19052874"
-  },
-  {
-   "title": "Sprachcafé der Volkshochschule Berlin Mitte in der Schiller-Bibliothek",
+   "title": "VHS Berlin Mitte language café at the Schiller library",
    "start": "2026-12-16T13:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=251032&c=22",
@@ -7073,14 +7124,14 @@
     "2027-01-13",
     "2027-01-20"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé der Volkshochschule Berlin Mitte in der Schiller-Bibliothek",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "f31ffa2deea4ea0f3b689c101cf46772cb9d1998"
+   "summary": "",
+   "classified_by": "claude-task",
+   "id": "08b887513974d727c82a28df87112d69b77d7cda"
   },
   {
    "title": "Language Café for Everyone at Amtshaus Buchholz",
@@ -7410,7 +7461,7 @@
    "id": "2342a2ff93728a2b3d819e9651df485e180e66d1"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café at Kiezladen WaMa",
    "start": "2026-12-16T15:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082047-sprachcafe",
@@ -7433,14 +7484,14 @@
     "2027-01-13",
     "2027-01-20"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e4d9747184d69e4737a824297d1f6095238e6980"
+   "summary": "Every Wednesday at Kiezladen WaMa: practise speaking German by chatting about different topics, sometimes with games, over tea and coffee.",
+   "classified_by": "claude-task",
+   "id": "a904b40eaf01952b84dacc823d13d92b62835d74"
   },
   {
    "title": "Financial Fitness with Matthias Derkowski",
@@ -7627,7 +7678,7 @@
    "id": "060987a7cc43f914a3c35c6a4bf7789cd1ce98ea"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café at the Heinrich-Böll library",
    "start": "2026-12-16T16:30:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=270439&c=22",
@@ -7647,14 +7698,14 @@
     "2026-12-23",
     "2026-12-30"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "be11d6ce19d3bbd1509ee465f1994736fc0b9027"
+   "summary": "Improve your German and gain confidence speaking, in a relaxed group led by a VHS Pankow teacher.",
+   "classified_by": "claude-task",
+   "id": "73ec22ad739086429083dc41a59d845eea02a8af"
   },
   {
    "title": "Games and Language Café by GUTE MISSION",
@@ -7742,14 +7793,14 @@
    "id": "a5c2924ae4c62c909e60614c1bd1e700dffe9d4b"
   },
   {
-   "title": "Kieztreff International in der Bibliothek Tempelhof",
+   "title": "Kieztreff International: language café at Tempelhof library",
    "start": "2026-12-16T17:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=248308&c=22",
    "end": "2026-12-16T18:30:00+01:00",
    "venue": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\", Götzstr. 8-12, 12099 Berlin",
    "area": "Tempelhof-Schöneberg",
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -7758,14 +7809,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Kieztreff International in der Bibliothek Tempelhof",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "3e7b542399cc9e9a6e2c0518d10e9e3245387e09"
+   "summary": "Meet new people over snacks and drinks, talk about the neighbourhood and practise German. Beginners and advanced learners welcome.",
+   "classified_by": "claude-task",
+   "id": "45c3a2a29f9ba8971aa78bd04fa7034449fdf0c4"
   },
   {
    "title": "Language Café for Young People at Königstadt Youth Centre",
@@ -8219,14 +8270,14 @@
    "id": "0e205d4461414222bc5341a5786f280300130485"
   },
   {
-   "title": "Tandem Deutsch Español",
+   "title": "German–Spanish tandem at Mauerwerk",
    "start": "2026-12-16T19:00:00+01:00",
    "source": "cal:Moamitte-Kreuzkölln Tandem Deutsch–Español",
    "url": "https://www.meetup.com/moamitte-kreuzkolln-tandem-aleman-espanyol/events/317172532/",
    "end": "2026-12-16T23:00:00+01:00",
    "venue": "Mauerwerk, Zwinglistraße 7,, Berlin",
    "area": null,
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -8248,11 +8299,11 @@
    "translated": true,
    "date_source": "ical",
    "title_orig": "Tandem Deutsch Español",
-   "kind": "misc",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "84715a5c5cf2fefd029dff74853b3ea715541c2d"
+   "summary": "Speak German and Spanish over a few beers. Bring at least basic German or Spanish.",
+   "classified_by": "claude-task",
+   "id": "ad00254a04f4eaa14f76ff06f396cd2bba2358c5"
   },
   {
    "title": "Telesalon: Let's Play GTA6 – Mastul / Wedding",
@@ -8722,7 +8773,7 @@
    "id": "d520e548d45e5da84cbb987b0935f79fc4593662"
   },
   {
-   "title": "Berlin Sprachcafé Plätzchen backen",
+   "title": "Language café: baking Christmas cookies",
    "start": "2026-12-17T13:00:00+01:00",
    "source": "cal:Berlin Sprachcafé Moabit",
    "url": "https://www.meetup.com/berlin-moabit-sprachcafe-learn-german-easily-a1-a2/events/317496155/",
@@ -8738,14 +8789,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Berlin Sprachcafé Plätzchen backen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "db65bf1925fcc3b416e0496e06ca1e8dda5a1247"
+   "summary": "Bake Christmas cookies together while practising German. Everyone welcome; mainly for people who find regular courses hard because of mental health.",
+   "classified_by": "claude-task",
+   "id": "3d907e392f2d8a6a6813c4bbe4189b3344cfd436"
   },
   {
    "title": "Language Café at Rudi Nachbarschaftshaus",
@@ -8958,7 +9009,7 @@
    "id": "8a2802005fcf8e108f6c566616c382c79cdbce79"
   },
   {
-   "title": "Sprachcafé in der Gertrud-Haß-Bibliothek",
+   "title": "Language café at the Gertrud-Haß library in Rudow",
    "start": "2026-12-17T15:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=155631&c=22",
@@ -8974,17 +9025,17 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé in der Gertrud-Haß-Bibliothek",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "27b5ef12076c1a42e98142b5b15e1a593c1a979a"
+   "summary": "Practise and improve German, meet new people and learn about other cultures; in good weather in the library garden.",
+   "classified_by": "claude-task",
+   "id": "2662073151cae3f9d37671c297b5cd8348c44d74"
   },
   {
-   "title": "SprachRaum Gemeinsam Deutsch sprechen / Speaking German together",
+   "title": "SprachRaum: speaking German together (Wilhelm Liebknecht library)",
    "start": "2026-12-17T15:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=299090&c=22",
@@ -9007,14 +9058,14 @@
     "2027-01-28",
     "2027-02-04"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "SprachRaum Gemeinsam Deutsch sprechen / Speaking German together",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "999246ac6ba5cbef58b2f59421f0b7ba350589d8"
+   "summary": "Use and practise your German and meet some nice people at the library. No particular level needed.",
+   "classified_by": "claude-task",
+   "id": "b76107734d461dbe760d1483338a4c2a818670fe"
   },
   {
    "title": "Inclusive running group, Jahn-Sport-Park",
@@ -9376,7 +9427,7 @@
    "id": "43f51277976dbb63940c2981dfb60328f7c6706c"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café",
    "start": "2026-12-17T17:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2081614-sprachcafe",
@@ -9404,14 +9455,14 @@
     "2027-01-21",
     "2027-01-22"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "aba12b488c3a580daa640a833a969e8d430773d6"
+   "summary": "Relaxed conversation to meet people and practise languages together; all levels welcome. The building is only reachable by stairs.",
+   "classified_by": "claude-task",
+   "id": "7883ba4a0385b147ab4d95ff44cc312327fd940f"
   },
   {
    "title": "True-Crime Talk and Reading Circle",
@@ -9822,7 +9873,7 @@
    "id": "59f181e9e10b0435689ada62a28cb4ba49932071"
   },
   {
-   "title": "Interkulturelles SprachCafe 18 Uhr - Deutsch",
+   "title": "Intercultural language café at Hasenheide 21",
    "start": "2026-12-17T18:00:00+01:00",
    "source": "cal:Connections Library Sprachcafé (Berlin German Language Connection)",
    "url": "https://www.meetup.com/meetup-group-ppeeywwl/events/317607932/",
@@ -9844,14 +9895,14 @@
     "2027-01-07",
     "2027-01-14"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Interkulturelles SprachCafe 18 Uhr - Deutsch",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "e525287793e7d69929edb0a82c815ada5378e23a"
+   "summary": "Speak German with Germans about culture and language, to help Germans and Arabs understand each other. Coffee, tea and snacks served.",
+   "classified_by": "claude-task",
+   "id": "122862ec7c912c28020dfa574e3c81de23bf6828"
   },
   {
    "title": "House of Fools Presents: Open Fooling Class",
@@ -9920,7 +9971,7 @@
    "id": "b0e27776b970219e2fbd2f6524752b663398a22b"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at Manifesto Market",
    "start": "2026-12-17T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/317186673/",
@@ -9941,12 +9992,12 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "a81fe958e8d362e5c3643975e2955b8dfb33e163"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "912201c9adb8d2d9f7f171f666be634fccd8cd06"
   },
   {
-   "title": "Queer Bridges Language Café // Sprachcafé",
+   "title": "Queer Bridges Language Café at Village Berlin",
    "start": "2026-12-17T18:30:00+01:00",
    "source": "cal:Village.Berlin – Queer Bridges Language Café",
    "url": "https://www.meetup.com/village-berlin/events/316815172/",
@@ -9962,14 +10013,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Queer Bridges Language Café // Sprachcafé",
    "kind": "german",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "d8fea8e466286cbf9823dcaaad5ee54f6a79cf8f"
+   "audience": "group",
+   "summary": "Language café for LGBTQIA+ people with lively conversations, hosted by Michal. Registration required.",
+   "classified_by": "claude-task",
+   "id": "6d8813428370afda52620cf83efae9f49562f467"
   },
   {
    "title": "Social Dances from 9 Centuries",
@@ -10945,14 +10996,14 @@
    "id": "308b56948aafaff0a0ba9ba6c56fa2a3d4aac673"
   },
   {
-   "title": "Alpha Café Treffpunkt DiaLOG-IN",
+   "title": "Language café at Treffpunkt DiaLOG-IN",
    "start": "2026-12-18T13:00:00+01:00",
    "source": "cal:Sprachcafé Treffpunkt DiaLOG-IN",
    "url": "https://www.meetup.com/deutsch-sprachcafe-treffpunkt-dialog-in/events/317608378/",
    "end": "2026-12-18T15:00:00+01:00",
    "venue": "Treffpunkt DiaLOG-IN, Adamstraße 40, Berlin",
    "area": null,
-   "category": "meetup",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -10967,14 +11018,14 @@
     "2027-01-08",
     "2027-01-15"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "meetup",
+   "title_orig": "Alpha Café Treffpunkt DiaLOG-IN",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "0ad53bdf0d5bbf40bd56e4b221120dd69cccd154"
+   "summary": "Speak German in a relaxed setting, make new contacts and learn from each other with people of different backgrounds.",
+   "classified_by": "claude-task",
+   "id": "c79af803bdaf423bfdc093f007b2852088880fe2"
   },
   {
    "title": "Language Café at the Waschküche",
@@ -11095,7 +11146,7 @@
    "id": "930ff9649b7fc329eaf7aa0da5d55e9ba0c1a56d"
   },
   {
-   "title": "Sprachcafé ",
+   "title": "Language café at AWO Margaretentreff, Lichtenberg",
    "start": "2026-12-18T15:30:00+01:00",
    "source": "cal:Sprachcafé in Lichtenberg",
    "url": "https://www.meetup.com/sprachcafe-in-lichtenberg/events/317657609/",
@@ -11111,14 +11162,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé ",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "1c268c00e2b46be7a34d600324e4f6d983b6aeaf"
+   "summary": "Cosy Christmas round for German learners with coffee, tea and biscuits; bring something to talk about, like your favourite biscuit.",
+   "classified_by": "claude-task",
+   "id": "0971b1f835023301484fb11191dca13f55d43954"
   },
   {
    "title": "Clothing and Book Swap",
@@ -11404,7 +11455,7 @@
    "id": "7d6db6bf17b55302b4c95677b3f8054d0df635f2"
   },
   {
-   "title": "Sprach-Café Deutsch",
+   "title": "German language café at Stadtteilzentrum Kaulsdorf",
    "start": "2026-12-18T16:30:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=270418&c=22",
@@ -11424,14 +11475,14 @@
     "2027-01-15",
     "2027-01-29"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprach-Café Deutsch",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "4003068bb69a565e8d6e6dafd40012fc1d7688d9"
+   "summary": "Open, friendly group for practising German: talk, ask questions, learn new words and meet people. Beginners and advanced welcome.",
+   "classified_by": "claude-task",
+   "id": "760a93741b57c8c76e4e623aee704b6971ffd126"
   },
   {
    "title": "International Arabic Language Day",
@@ -12692,7 +12743,7 @@
    "id": "ee7ab79dfe7e80aeb3fa97cfa78cdccc2b697eda"
   },
   {
-   "title": "Chinese-German language exchange ",
+   "title": "Chinese–German language exchange on Tempelhofer Feld",
    "start": "2026-12-19T15:00:00+01:00",
    "source": "cal:WeHanzi Chinese–German language exchange",
    "url": "https://www.meetup.com/wehanzi/events/317628422/",
@@ -12713,14 +12764,14 @@
     "2027-01-16",
     "2027-01-30"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Chinese-German language exchange ",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "1732e3d9d07bb516bd151222007c8abdac69d336"
+   "summary": "Meetup for Mandarin learners and Chinese–German language exchange; the meeting spot is on the event page.",
+   "classified_by": "claude-task",
+   "id": "ff1403e735f8f038552e7267c085db279bfdc230"
   },
   {
    "title": "Guided Tour of the Tränenpalast Exhibition on German Division",
@@ -13535,7 +13586,7 @@
    "id": "7fb9ffd147bfcd5182707978128b72762f3610f3"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café at Stadtteilbibliothek Karow",
    "start": "2026-12-22T15:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=265675&c=22",
@@ -13551,14 +13602,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "ed9c2a21a2bdfc8cad3542229ab536c40547275b"
+   "summary": "Practise German over coffee in a relaxed, friendly setting, without fear of mistakes, and gain confidence week by week.",
+   "classified_by": "claude-task",
+   "id": "6c2f4fcf358d1dc71fdf06e9c58434ed267e6665"
   },
   {
    "title": "Open Embroidery Café, Philipp-Schaeffer-Bibliothek",
@@ -13899,14 +13950,14 @@
    "id": "67c8c608ef216e1f54ee516db9b2b472931983c5"
   },
   {
-   "title": "Chinese 中文 Chinesisch/German 德语 Deutsch Meetup! (Every 2 Weeks!)",
+   "title": "Chinese–German language meetup at Volksbar",
    "start": "2026-12-24T19:00:00+01:00",
    "source": "cal:Dragon Descendants Chinese/German meetup",
    "url": "https://www.meetup.com/dragon-descendants/events/zhhtbvyjcqbgc/",
    "end": "2026-12-24T22:00:00+01:00",
    "venue": "Volksbar, Rosa-Luxemburg-Straße 39, 10178 Berlin",
    "area": "Mitte",
-   "category": "meetup",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -13920,14 +13971,14 @@
     "2027-01-21",
     "2027-02-04"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "meetup",
+   "title_orig": "Chinese 中文 Chinesisch/German 德语 Deutsch Meetup! (Every 2 Weeks!)",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "7f23c2e96cab7271bedccadb6dc1719da99c32ee"
+   "summary": "Every two weeks: practise Chinese or German, find tandem partners and exchange culture with other internationals.",
+   "classified_by": "claude-task",
+   "id": "6e4acd442207858470d45c5b977eefc71d435adc"
   },
   {
    "title": "Organ Music on Christmas Eve",
@@ -14450,7 +14501,7 @@
    "id": "a5c5c11b4543abacceeb0c1247b15c4191431c9a"
   },
   {
-   "title": "Clothes swap",
+   "title": "Clothes swap at Bibliothek Tiergarten-Süd",
    "start": "2026-12-28T12:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2065950-kleidertausch-mit-der-anziehbar",
@@ -14471,9 +14522,9 @@
    "title_orig": "Kleidertausch",
    "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "33d2bb7abd65dd667ec731d6841e43cedf79abef"
+   "summary": "'Swap instead of buy': every last Monday of the month, swap clothes for children or adults, or take items for a small donation. Run with AnziehBar.",
+   "classified_by": "claude-task",
+   "id": "e4e73db6086df04947e04cfeb6558def1d1c00a6"
   },
   {
    "title": "Repair Café in Brunnenviertel",
@@ -14528,7 +14579,7 @@
    "id": "d50fc6f107ae8eab530b63ad5ae528135cbf911d"
   },
   {
-   "title": "Sprachcafé",
+   "title": "Language café at Stadtteilbibliothek Karow",
    "start": "2026-12-29T15:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2076583-sprachcafe",
@@ -14550,14 +14601,14 @@
     "2027-01-19",
     "2027-01-26"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Sprachcafé",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "250352b19caeaeac2d24492fab98260d1daa9364"
+   "summary": "Practise German over coffee in a relaxed, friendly setting, without fear of mistakes, and gain confidence week by week.",
+   "classified_by": "claude-task",
+   "id": "2cbb0f7846807b690c950558c49aa27402d58a68"
   },
   {
    "title": "Book Crafts: Art from Old Books",
@@ -14803,7 +14854,7 @@
    "id": "5bd6aea82df725768da79f367fe63f2d70069308"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at KERB Food Hall",
    "start": "2026-12-31T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/317791275/",
@@ -14824,9 +14875,9 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "c466e5d187c4d3328d3c625aa061b8444f11f0b1"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "aa309be594b48a1c7022cc8aad79258ff4224b7e"
   },
   {
    "title": "New Year's Eve Organ Concert at Sophienkirche",
@@ -14907,14 +14958,14 @@
    "id": "7058f3538d21f3ef41ff5e50f62750acd4b2f89d"
   },
   {
-   "title": "SILVESTER im FROLLEIN",
+   "title": "New Year's Eve party at Frollein",
    "start": "2026-12-31T20:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082476-silvester-im-frollein",
    "end": null,
    "venue": "Weisestraße 34 12049",
    "area": "Neukölln",
-   "category": "misc",
+   "category": "party",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -14923,14 +14974,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "SILVESTER im FROLLEIN",
+   "kind": "party",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "ec0341131ad30b61a8515411bc116b0fdeb8c2cc"
+   "summary": "Frollein's biggest party of the year with a live DJ line-up; doors open at 20:00, DJs from 21:00.",
+   "classified_by": "claude-task",
+   "id": "fba03d8af56e4eed349d7e6dac8cab53d9cdcbfb"
   },
   {
    "title": "New Year's Eve Party at the Brandenburg Gate with Fireworks",
@@ -15037,7 +15088,7 @@
    "id": "fde1dfb01445a8833542f75e04fb3b84fda91f8d"
   },
   {
-   "title": "Clothes swap",
+   "title": "Clothes and book swap",
    "start": "2027-01-01T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2080108-kleidertausch",
@@ -15058,9 +15109,9 @@
    "title_orig": "Kleidertausch",
    "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "9c81ab493e49094c7d346ac4727405da083965cc"
+   "summary": "Swap women's and men's clothing (summer clothes only), browse a small book swap and chat over coffee or tea.",
+   "classified_by": "claude-task",
+   "id": "9e5c280bb2ad697d7b71ba4a0d4e44272b2055f3"
   },
   {
    "title": "\"Die Woll-Lustigen\" – Open Knitting and Crochet Group",
@@ -15453,7 +15504,7 @@
    "id": "fae79147b4628d58fe10f142ab35932b915268fe"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at KERB Food Hall",
    "start": "2027-01-04T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/vgbwbvykccbgb/",
@@ -15474,9 +15525,9 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "2f3870ab19467b3d17f0be80245191024493713c"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "77512ee40bdd8a695cf5cb92003b9d390e77a610"
   },
   {
    "title": "Open writing workshop and reading stage",
@@ -16056,7 +16107,7 @@
    "id": "691105d5bae580ddaefd4eddec96662595a7de16"
   },
   {
-   "title": "Language Exchange/language exchange",
+   "title": "Language exchange in Moabit",
    "start": "2027-01-07T13:00:00+01:00",
    "source": "cal:Berlin Sprachcafé Moabit",
    "url": "https://www.meetup.com/berlin-moabit-sprachcafe-learn-german-easily-a1-a2/events/317787489/",
@@ -16077,9 +16128,9 @@
    "title_orig": "Language Exchange/ Sprachaustausch",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "1f8dc6a48d331f979d5b17d92d8446cda2dcbb0c"
+   "summary": "First Thursday of every month: relaxed conversation about languages, life and whatever is on your mind.",
+   "classified_by": "claude-task",
+   "id": "cf941f8f1c6ec7c211ac27435a9cbb1b5df27dd5"
   },
   {
    "title": "Open Lab Evening: Routes into Robotics",
@@ -16134,7 +16185,7 @@
    "id": "34e31629fb60a3457178c9905e8fc60d8141abfb"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at Manifesto Market",
    "start": "2027-01-07T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/317764982/",
@@ -16155,9 +16206,9 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "fbf797a3def0783d32e25ea21578fef3ce3ecbc0"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "42dba218c83dcb32640b64aa7c4571d17cc05a95"
   },
   {
    "title": "Cashima & the Big Land Man – Acoustic Rock, Pop, Country",
@@ -16710,7 +16761,7 @@
    "id": "9f94b5d37299f450e84677b72446edc75fb73b16"
   },
   {
-   "title": "Repair-Café",
+   "title": "Repair café",
    "start": "2027-01-10T15:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2076577-repair-cafe",
@@ -16726,13 +16777,13 @@
    "recurring": false,
    "recurrence": "Every 2nd Sunday of the month",
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Repair-Café",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Neighbours repair things together that are too good to throw away, every second Sunday of the month. Registration requested by email.",
+   "classified_by": "claude-task",
    "id": "10aff976a9e96a86e8582c74dca94b969b544a3e"
   },
   {
@@ -16996,7 +17047,7 @@
    "id": "e0118ccbb9b250de763a8bbe3198b06be487e049"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at KERB Food Hall",
    "start": "2027-01-11T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/vgbwbvykccbpb/",
@@ -17017,9 +17068,9 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "ca5b8e22684291d7dbfe781ab8f3303b66fb9aef"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "4e99a45951fe2560d147eab477e37e5b94a02f58"
   },
   {
    "title": "Literature circle for women",
@@ -17055,7 +17106,7 @@
    "end": null,
    "venue": "Weisestraße 34 12049",
    "area": "Neukölln",
-   "category": "misc",
+   "category": "theatre",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -17067,10 +17118,10 @@
    "translated": false,
    "date_source": "daypage",
    "title_orig": null,
-   "kind": "misc",
+   "kind": "theatre",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "English-language stand-up comedy every second Monday at Frollein Langner bar, with hosts Willy and Dave and guests. Free entry, donations to the artists.",
+   "classified_by": "claude-task",
    "id": "f0a88c2b18726024d7b61b37b2a18917ac415121"
   },
   {
@@ -17095,8 +17146,8 @@
    "title_orig": null,
    "kind": "theatre",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "",
+   "classified_by": "claude-task",
    "id": "ff60642661d3258f8b210dd7b52331059438dc15"
   },
   {
@@ -17438,7 +17489,7 @@
    "id": "19af3fd75cd6854e52a9bfc96ac691774c164f5c"
   },
   {
-   "title": "Repair-Café",
+   "title": "Repair café",
    "start": "2027-01-13T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2076586-repair-cafe",
@@ -17454,13 +17505,13 @@
    "recurring": false,
    "recurrence": "Every 2nd Wednesday of the month",
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Repair-Café",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Help to fix small household appliances yourself: people with skills pass them on, others learn from the experts.",
+   "classified_by": "claude-task",
    "id": "1155a0acafc0860ed9abcf11935afa0eb690e7c1"
   },
   {
@@ -17880,7 +17931,7 @@
    "id": "a2ca6fd7be53b8546e20fdcf4f17d243d9c37d96"
   },
   {
-   "title": "Let's meet and speak German",
+   "title": "Let's meet and speak German at Manifesto Market",
    "start": "2027-01-14T18:30:00+01:00",
    "source": "cal:Socialize in German",
    "url": "https://www.meetup.com/%EF%B8%8Fberlin-socials/events/317764984/",
@@ -17901,9 +17952,9 @@
    "title_orig": "Lasst uns treffen und Deutsch sprechen",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "3d38bbe685ace88ca50c129e4d8082aff8f65ba4"
+   "summary": "Language café for learners from A1 to B2: practise German in a relaxed setting, have good conversations and meet new people.",
+   "classified_by": "claude-task",
+   "id": "68f514ac06999d1e5647a94d437433e9433598b7"
   },
   {
    "title": "Book Presentation: Giorgos Seferis, \"Days 1941–1944\"",
@@ -18140,7 +18191,7 @@
    "id": "e51db7eda070a4732da402fb522ba24b6cab4def"
   },
   {
-   "title": "Speed Language Exchange Berlin 🗣️",
+   "title": "Speed Language Exchange Berlin",
    "start": "2027-01-15T18:30:00+01:00",
    "source": "cal:Speed Language Exchange Berlin",
    "url": "https://www.meetup.com/speed-language-exchange-berlin/events/317451343/",
@@ -18156,13 +18207,13 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Speed Language Exchange Berlin 🗣️",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "Speed-dating-style language exchange: about 3-minute rounds with rotating partners, so you talk to many people in one evening.",
+   "classified_by": "claude-task",
    "id": "3073418aaf86ef9728b2b41727e800bf029c9da3"
   },
   {
@@ -18920,7 +18971,7 @@
    "id": "2007222a2d9941cd5801baca6c21756c623f16a2"
   },
   {
-   "title": "After Hours Tour Evening Exhibition Tour \"Access to Secrecy\"",
+   "title": "After-hours tour of the exhibition 'Access to Secrecy'",
    "start": "2027-01-20T17:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082471-after-hours-tour-evening-exhibition-tour-access-to-secrecy",
@@ -18936,24 +18987,24 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "After Hours Tour Evening Exhibition Tour \"Access to Secrecy\"",
    "kind": "tour",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "7db6c81ef5881c21c18002ebae85c5c03a5d87b6"
+   "summary": "Evening tour of the exhibition at the former Stasi headquarters in Lichtenberg, on how the Stasi worked and how citizens stopped it in 1990.",
+   "classified_by": "claude-task",
+   "id": "a24b6ad801fd2b130469a6bac11ba75774032c1b"
   },
   {
-   "title": "Kieztreff International in der Bibliothek Tempelhof",
+   "title": "Kieztreff International: language café at Tempelhof library",
    "start": "2027-01-20T17:00:00+01:00",
    "source": "web:Berlin libraries & VHS (berlin.de)",
    "url": "https://www.berlin.de/land/kalender/index.php?detail=248308&c=22",
    "end": "2027-01-20T18:30:00+01:00",
    "venue": "Bibliothek Tempelhof \"Eva-Maria-Buch-Haus\", Götzstr. 8-12, 12099 Berlin",
    "area": "Tempelhof-Schöneberg",
-   "category": "misc",
+   "category": "german",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -18962,14 +19013,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Kieztreff International in der Bibliothek Tempelhof",
+   "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "69225dba0cb098323c492224c30649b0894a0e88"
+   "summary": "Meet new people over snacks and drinks, talk about the neighbourhood and practise German. Beginners and advanced learners welcome.",
+   "classified_by": "claude-task",
+   "id": "10a0e843bf154b5536895e1aa2175365df11b567"
   },
   {
    "title": "Singing Together",
@@ -19518,7 +19569,7 @@
    "id": "c766952135229820d5850d586c5fb98aa15152e4"
   },
   {
-   "title": "Clothes swap",
+   "title": "Clothes swap at Bibliothek Tiergarten-Süd",
    "start": "2027-01-25T12:30:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2065950-kleidertausch-mit-der-anziehbar",
@@ -19539,9 +19590,9 @@
    "title_orig": "Kleidertausch",
    "kind": "market",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "2a96acc26567471fa66491b830822cdc5c6b41fe"
+   "summary": "'Swap instead of buy': every last Monday of the month, swap clothes for children or adults, or take items for a small donation. Run with AnziehBar.",
+   "classified_by": "claude-task",
+   "id": "36f840ecf1873d0dc9140249dcfb208fb5077c68"
   },
   {
    "title": "Repair Café in Brunnenviertel",
