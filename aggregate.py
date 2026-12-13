@@ -242,33 +242,68 @@ def _paused(e: Event) -> bool:
     return False
 
 
+_GENERIC_WORDS = {"sprachcafé", "sprachcafe", "sprachcaf", "sprach", "sprachtreff", "language", "languages", "café", "cafe", "language", "deutsch", "german",
+                  "berlin", "gemeinsam", "sprechen", "speaking", "together", "learn", "lernen", "practise",
+                  "practice", "üben", "offenes", "offener", "open", "alle", "everyone", "für", "with", "mit",
+                  "frauen", "women", "treff", "deutsche", "sprache"}
+
+
+def _same_place(a: str, b: str) -> bool:
+    """Same street and number, allowing one typo in the street ("Lütowstr. 28")."""
+    if a == b:
+        return True
+    na, nb = re.search(r"\d+$", a), re.search(r"\d+$", b)
+    if not (na and nb and na.group() == nb.group()):
+        return False
+    sa, sb = a[:na.start()], b[:nb.start()]
+    if abs(len(sa) - len(sb)) > 1 or min(len(sa), len(sb)) < 6:
+        return False
+    from difflib import SequenceMatcher
+    return SequenceMatcher(None, sa, sb).ratio() >= 0.9
+
+
 def _merge_same_session(events: list[Event]) -> list[Event]:
     """One entry per German-practice session.
 
     The same Sprachcafé often reaches us from two or three sources (the
     Sprachcafé directory, gratis-in-berlin, the library calendar, Meetup) under
-    slightly different titles. Same start time + same street and number = same
-    session; keep the record with a real place and the most detail. Limited to
-    German-practice titles, where two different events at one address at the
-    same minute do not happen."""
+    slightly different titles and sometimes with start times half an hour
+    apart. Limited to German-practice titles:
+      • same day + same street and number + starts within an hour = same session;
+      • a copy with no place at all is the same session as one at the same
+        minute whose title shares a distinctive word ("Prenzlauer", "SprachRaum").
+    The record with a real place and the most detail is kept."""
     from sources.classify import _place, has_place
-    def when(e):
+
+    def start(e):
         try:
-            return datetime.fromisoformat(e.start).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+            return datetime.fromisoformat(e.start).astimezone(timezone.utc)
         except ValueError:
-            return e.start
+            return None
+
     def score(e):
         return (0 if e.source.startswith("gib:") else 2) + _richness_of(e)
-    best: dict[tuple, Event] = {}
-    out: list[Event] = []
-    for e in events:
-        if not (_LANG_TITLE.search(e.title or "") and has_place(e.venue)):
-            out.append(e)
-            continue
-        k = (when(e), _place(e.venue))
-        if k not in best or score(e) > score(best[k]):
-            best[k] = e
-    return out + list(best.values())
+
+    def words(e):
+        t = re.findall(r"[a-zß\u00e0-\u00ff]{5,}", (e.title or "").lower())
+        return {w for w in t if w not in _GENERIC_WORDS}
+
+    lang = [e for e in events if _LANG_TITLE.search(e.title or "") and start(e)]
+    rest = [e for e in events if not (_LANG_TITLE.search(e.title or "") and start(e))]
+    placed = [e for e in lang if has_place(e.venue)]
+    unplaced = [e for e in lang if not has_place(e.venue)]
+
+    kept: list[Event] = []
+    for e in sorted(placed, key=lambda x: (-score(x), start(x))):
+        twin = next((k for k in kept if _same_place(_place(k.venue), _place(e.venue))
+                     and start(k).date() == start(e).date()
+                     and abs((start(k) - start(e)).total_seconds()) <= 3600), None)
+        if twin is None:
+            kept.append(e)
+    for e in unplaced:
+        if not any(start(k) == start(e) and words(k) & words(e) for k in kept):
+            kept.append(e)
+    return rest + kept
 
 
 def _richness_of(e: Event) -> int:
