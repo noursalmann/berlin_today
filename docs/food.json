@@ -1,0 +1,8175 @@
+{
+ "checked": "2026-11-03",
+ "places": [
+  {
+   "name": "Lavendel Viet",
+   "kind": "vietnamese",
+   "type": "Vietnamese / Asian snack bar",
+   "district": "Lichtenberg",
+   "address": "Weitlingstraße 13A, 10317",
+   "lunch": false,
+   "community": false,
+   "median": 7.5,
+   "min": 6.0,
+   "max": 8.5,
+   "price": null,
+   "when": "Mon–Fri 10:00–22:00, Sat closed, Sun 11:00–22:00",
+   "url": "https://cdn.website.dish.co/media/32/26/10000504/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Instant noodle soup with vegetables, egg and chicken",
+     6.0
+    ],
+    [
+     "Fried egg rice with vegetables and chicken",
+     6.0
+    ],
+    [
+     "Fried noodles with egg, vegetables and chicken",
+     6.0
+    ],
+    [
+     "Fried glass noodles with egg, vegetables and chicken",
+     6.5
+    ],
+    [
+     "Pho Hà Nội (rice noodle soup) with chicken",
+     7.5
+    ],
+    [
+     "Sweet-and-sour vegetables with chicken breast and jasmine rice",
+     7.5
+    ],
+    [
+     "Chop suey in dark sauce with chicken breast and rice",
+     7.5
+    ],
+    [
+     "Kung pao (gong bao) in dark sauce with chicken breast, garlic and celery, with rice",
+     7.5
+    ],
+    [
+     "Crispy chicken breast with pineapple sweet-and-sour sauce and rice",
+     7.5
+    ],
+    [
+     "Chicken breast in peanut sauce with coconut milk, with rice",
+     8.5
+    ],
+    [
+     "Red curry with chicken breast and rice",
+     8.5
+    ],
+    [
+     "Chicken breast in mango sauce with coconut milk, with rice",
+     8.5
+    ]
+   ]
+  },
+  {
+   "name": "Café Pinjo",
+   "kind": "german",
+   "type": "Social-enterprise café, German home cooking",
+   "district": "Wilmersdorf",
+   "address": "Brabanter Straße 18–20, 10713",
+   "lunch": true,
+   "community": false,
+   "median": 7.8,
+   "min": 7.8,
+   "max": 8.5,
+   "price": null,
+   "when": "Lunch Tue–Fri 12:00–14:30 (closed Mon)",
+   "url": "https://www.pinel.de/Restaurant_pdfs/Cafe_Pinjo/Pinjo_Speisekarte.pdf"
+  },
+  {
+   "name": "KulturKantine (KuKa)",
+   "kind": "german",
+   "type": "Canteen-café, German home cooking with organic meat",
+   "district": "Prenzlauer Berg",
+   "address": "Saarbrücker Straße 24, Haus E, 10405",
+   "lunch": true,
+   "community": false,
+   "median": 8.35,
+   "min": 7.5,
+   "max": 10.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–14:30; closes 15:00",
+   "url": "http://kuka-berlin.de/cafe-mittagstisch/"
+  },
+  {
+   "name": "Augustiner am Gendarmenmarkt",
+   "kind": "german",
+   "type": "Bavarian beer hall",
+   "district": "Mitte",
+   "address": "Charlottenstraße 55, 10117",
+   "lunch": true,
+   "community": false,
+   "median": 8.5,
+   "min": 8.5,
+   "max": 10.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–14:00 (restaurant open daily from 12:00, hot food all day)",
+   "url": "https://augustiner-braeu-berlin.de/event/mittagstisch/"
+  },
+  {
+   "name": "Dicke Wirtin",
+   "kind": "german",
+   "type": "Old-Berlin pub / German",
+   "district": "Charlottenburg",
+   "address": "Carmerstraße 9, 10623",
+   "lunch": true,
+   "community": false,
+   "median": 8.5,
+   "min": 7.9,
+   "max": 9.6,
+   "price": null,
+   "when": "Lunch Mon and Wed–Fri 11:00–15:00 (closed Tuesday); restaurant Mon and Wed–Sun 11:00–24:00",
+   "url": "https://www.dicke-wirtin.de/mittagstisch/"
+  },
+  {
+   "name": "Augustiner auf Bötzow",
+   "kind": "german",
+   "type": "Bavarian beer-hall restaurant (Wirtshaus)",
+   "district": "Prenzlauer Berg",
+   "address": "Prenzlauer Allee 244, 10405 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 8.9,
+   "min": 8.9,
+   "max": 10.9,
+   "price": null,
+   "when": "Lunch menu Mon–Fri 12:00–14:00; restaurant open daily from 12:00",
+   "url": "https://augustiner-boetzow.berlin/speisekarte/"
+  },
+  {
+   "name": "Kaiserstück",
+   "kind": "german",
+   "type": "Bistro / German–international lunch",
+   "district": "Charlottenburg",
+   "address": "Franklinstraße 24 (in the Audi Zentrum), 10587",
+   "lunch": true,
+   "community": false,
+   "median": 8.9,
+   "min": 8.9,
+   "max": 8.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:30–16:30; bistro Mon–Fri 8:00–18:30 (kitchen 8:30–16:30); closed weekends",
+   "url": "https://kaiserstueck.de/2026/10/30/mittagstisch-vom-2-6-november-2/"
+  },
+  {
+   "name": "Joseph-Roth-Diele",
+   "kind": "german",
+   "type": "German home cooking (tavern)",
+   "district": "Tiergarten",
+   "address": "Potsdamer Straße 75, 10785",
+   "lunch": true,
+   "community": false,
+   "median": 8.95,
+   "min": 8.95,
+   "max": 8.95,
+   "price": null,
+   "when": "Tue–Fri 10:00–22:00, kitchen 12:00–20:00; closed Sat–Mon",
+   "url": "https://www.joseph-roth-diele.de/index.php/mittagstisch/"
+  },
+  {
+   "name": "ExRotaprint Kantine",
+   "kind": "german",
+   "type": "German and seasonal home cooking, canteen",
+   "district": "Gesundbrunnen",
+   "address": "Gottschedstraße 4 (Aufgang 1), 13357 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 9.0,
+   "min": 6.5,
+   "max": 9.0,
+   "price": null,
+   "when": "Mon–Fri: breakfast 8:30–12:00, lunch 12:00–15:30, coffee and cake all day; closed at weekends",
+   "url": "https://www.exrotaprint.de/wp-content/uploads/2026/10/speisekarteNo4.pdf",
+   "dishes": [
+    [
+     "Baked potato with quark, salad and fermented vegetables",
+     6.5
+    ],
+    [
+     "Spaghetti Bolognese (beef or vegan)",
+     8.5
+    ],
+    [
+     "Fried homemade Maultaschen (Swabian pasta pockets, beef or pumpkin) with potato salad",
+     9.0
+    ],
+    [
+     "Homemade beef meatball with mustard and potato salad",
+     9.0
+    ],
+    [
+     "Pickled herring with onions and potato salad",
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "Mammam",
+   "kind": "thai",
+   "type": "Vietnamese and Thai street food",
+   "district": "Friedrichshain / Mitte",
+   "address": "Krossener Straße 14, 10245 Berlin (restaurant); Inselstraße 8, 10179 Berlin (street-food café)",
+   "lunch": true,
+   "community": false,
+   "median": 9.0,
+   "min": 7.5,
+   "max": 10.5,
+   "price": null,
+   "when": "Lunch offer daily 12:30–17:00 in Friedrichshain and 11:00–15:00 in Mitte; Friedrichshain opens daily from 12:30, Mitte daily from 11:00",
+   "url": "https://www.mammam-berlin.de/"
+  },
+  {
+   "name": "St.-Michaels-Heim Mittagstisch",
+   "kind": "german",
+   "type": "German home cooking (guesthouse restaurant, daily lunch)",
+   "district": "Grunewald",
+   "address": "Bismarckallee 23, 14193",
+   "lunch": true,
+   "community": false,
+   "median": 9.0,
+   "min": 8.5,
+   "max": 15.0,
+   "price": null,
+   "when": "Lunch daily (Mon–Sun) 11:30–14:30; breakfast buffet daily 7:00–10:30",
+   "url": "https://www.st-michaels-heim.de/gastronomie"
+  },
+  {
+   "name": "Erdinger am Gendarmenmarkt",
+   "kind": "german",
+   "type": "Bavarian / German",
+   "district": "Mitte",
+   "address": "Jägerstraße 56, 10117",
+   "lunch": true,
+   "community": false,
+   "median": 9.5,
+   "min": 8.9,
+   "max": 12.5,
+   "price": null,
+   "when": "Lunch daily 11:30–14:00; restaurant daily 11:30–24:00",
+   "url": "https://erdingerberlin.de/wp-content/uploads/2026/11/Mittags-Menue-02.11.26.pdf"
+  },
+  {
+   "name": "Mmaah! (Korean fried chicken) – Friedrichshain",
+   "kind": "japanese",
+   "type": "Korean fast food – fried chicken, rice bowls",
+   "district": "Friedrichshain",
+   "address": "Simon-Dach-Straße 11, 10245",
+   "lunch": false,
+   "community": false,
+   "median": 9.5,
+   "min": 8.5,
+   "max": 10.9,
+   "price": null,
+   "when": "Simon-Dach-Str. 11: Mon–Thu 11–23, Fri 11–24, Sat 12–24, Sun 12–22",
+   "url": "https://assets.ctfassets.net/hyc1xslyz8gg/MFtM8qyJ6nsBHmvHdavho/fb2e5288a222352a3161eb2659450f9c/2282e6c9-f836-4c2b-bc90-64e91c683978.pdf",
+   "dishes": [
+    [
+     "Korean katsu: breaded chicken fillet on rice",
+     8.5
+    ],
+    [
+     "Mandu Bap: vegan dumplings on rice",
+     8.5
+    ],
+    [
+     "Plant-based BBQ on rice (vegan)",
+     8.5
+    ],
+    [
+     "Hot Gogi: spicy marinated chicken on rice",
+     9.5
+    ],
+    [
+     "Chicken Galbi: sweet-savoury glazed chicken on rice",
+     9.5
+    ],
+    [
+     "Bulgogi: sweet-spicy marinated beef on rice",
+     10.5
+    ],
+    [
+     "BBQ Mix: marinated beef and chicken on rice",
+     10.9
+    ]
+   ]
+  },
+  {
+   "name": "Mmaah! (Korean fried chicken) – Kreuzberg / Neukölln",
+   "kind": "japanese",
+   "type": "Korean fast food (rice bowls, fried chicken)",
+   "district": "Kreuzberg / Neukölln",
+   "address": "Wiener Straße 31, 10999 · Columbiadamm 160, 12049 · Kiehlufer 75, 12059",
+   "lunch": false,
+   "community": false,
+   "median": 9.5,
+   "min": 8.5,
+   "max": 10.9,
+   "price": null,
+   "when": "Wiener Str. 31: Mon–Fri 11–22, Sat–Sun 12–22 · Columbiadamm 160: Mon–Thu 11–22, Fri 11–23, Sat 12–23, Sun 12–22 · Kiehlufer 75: Mon–Fri 11–22, Sat–Sun 12–22",
+   "url": "https://assets.ctfassets.net/hyc1xslyz8gg/MFtM8qyJ6nsBHmvHdavho/fb2e5288a222352a3161eb2659450f9c/2282e6c9-f836-4c2b-bc90-64e91c683978.pdf",
+   "dishes": [
+    [
+     "Korean katsu: breaded chicken fillet on rice",
+     8.5
+    ],
+    [
+     "Mandu Bap: vegan dumplings on rice",
+     8.5
+    ],
+    [
+     "Plant-based BBQ on rice (vegan)",
+     8.5
+    ],
+    [
+     "Hot Gogi: spicy marinated chicken on rice",
+     9.5
+    ],
+    [
+     "Chicken Galbi: sweet-savoury glazed chicken on rice",
+     9.5
+    ],
+    [
+     "Bulgogi: sweet-spicy marinated beef on rice",
+     10.5
+    ],
+    [
+     "BBQ Mix: marinated beef and chicken on rice",
+     10.9
+    ]
+   ]
+  },
+  {
+   "name": "Speisemanufaktur Adlershof",
+   "kind": "german",
+   "type": "German lunch bistro (weekly menu, Flammkuchen)",
+   "district": "Adlershof",
+   "address": "Johann-Hittorf-Straße 8, 12489",
+   "lunch": true,
+   "community": false,
+   "median": 9.5,
+   "min": 8.5,
+   "max": 9.95,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:00–14:00 (open Mon–Fri 8:00–14:30); closed weekends",
+   "url": "https://speisemanufaktur-adlershof.de/images/karte/Wochenkarte-45-26.pdf"
+  },
+  {
+   "name": "Aapka Alexanderplatz",
+   "kind": "indian",
+   "type": "Indian",
+   "district": "Mitte",
+   "address": "Karl-Liebknecht-Straße 23 / corner Memhardstraße 1–3, 10178",
+   "lunch": true,
+   "community": false,
+   "median": 9.7,
+   "min": 7.9,
+   "max": 10.9,
+   "price": null,
+   "when": "Lunch menu Mon–Fri 11:30–16:00; restaurant open daily from 11:30",
+   "url": "https://www.aapka.de/menu-alexanderplatz/"
+  },
+  {
+   "name": "Hofbräu Wirtshaus Berlin",
+   "kind": "german",
+   "type": "Bavarian beer hall",
+   "district": "Mitte",
+   "address": "Karl-Liebknecht-Str. 30, 10178",
+   "lunch": true,
+   "community": false,
+   "median": 9.9,
+   "min": 7.9,
+   "max": 11.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:00–15:00",
+   "url": "https://www.hofbraeu-wirtshaus.de/wp-content/uploads/mittagstisch/mittagstisch-berlin.jpeg"
+  },
+  {
+   "name": "Ännchen von Tharau",
+   "kind": "german",
+   "type": "German / East Prussian restaurant",
+   "district": "Mitte",
+   "address": "Rolandufer 6, 10179 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 9.9,
+   "min": 8.5,
+   "max": 14.9,
+   "price": null,
+   "when": "Lunch 12:00–15:00 on weekdays; open Mon–Fri 10:00–about 20:00, Sat 11:00–about 20:00, Sun 11:00–19:00",
+   "url": "http://www.aennchen-von-tharau.de/wp-content/uploads/weekly-menu.pdf"
+  },
+  {
+   "name": "Agata Torrisi",
+   "kind": "italian",
+   "type": "Sicilian trattoria and deli (pizza, pasta)",
+   "district": "Mitte",
+   "address": "Wöhlertstraße 5, 10115 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 10.0,
+   "min": 10.0,
+   "max": 10.0,
+   "price": null,
+   "when": "Mon–Fri 11:30–17:00",
+   "url": "https://www.agata-torrisi-berlin.de/speisekarte"
+  },
+  {
+   "name": "Café Lutetia",
+   "kind": "cafe",
+   "type": "Café-bar (salads, Flammkuchen, cheese spätzle, baguettes)",
+   "district": "Spandau",
+   "address": "Jüdenstraße 10, 13597",
+   "lunch": false,
+   "community": false,
+   "median": 10.0,
+   "min": 7.6,
+   "max": 11.8,
+   "price": null,
+   "when": "Tue–Thu 10:00–23:00 (kitchen until 22:00), Fri–Sat 10:00–02:00 (kitchen until 23:00), Sun 10:00–22:00 (kitchen until 18:00), Mon closed",
+   "url": "https://cdn.website.dish.co/media/e8/dc/9959457/Speise-Getrankekarte.pdf",
+   "dishes": [
+    [
+     "Baked baby potatoes with herb quark or sour cream, side salad",
+     7.6
+    ],
+    [
+     "Baked baby potatoes with chili con carne, gratinated with cheese, side salad",
+     8.6
+    ],
+    [
+     "Baked baby potatoes with grilled vegetables and guacamole (vegan), side salad",
+     8.9
+    ],
+    [
+     "Flammkuchen with bacon and spring onions",
+     9.8
+    ],
+    [
+     "Gratinated feta with Mediterranean vegetables, herbs and olives, side salad",
+     9.8
+    ],
+    [
+     "Flammkuchen with Camembert, cranberries, caramelised pear, walnuts and honey",
+     10.2
+    ],
+    [
+     "cheese spätzle (cheese Spätzle) with spring onions and ham, side salad",
+     10.2
+    ],
+    [
+     "Flammkuchen with grilled vegetables and Parmesan",
+     10.8
+    ],
+    [
+     "Flammkuchen with tuna, red onions and capers",
+     10.8
+    ],
+    [
+     "Flammkuchen with salmon and horseradish",
+     11.8
+    ]
+   ]
+  },
+  {
+   "name": "Kantine (Zander Catering)",
+   "kind": "german",
+   "type": "German home-style canteen",
+   "district": "Mitte",
+   "address": "Magazinstraße 15–16, 10179 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 10.0,
+   "min": 9.5,
+   "max": 12.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:30–14:00 (breakfast until 11:30); closed on public holidays",
+   "url": "https://cdn1.site-media.eu/images/document/29035917/Tagesgericht2026-45WochePreise1-L3Scd1HX4Ydkdmlsjs4sHQ-dq-1Gd0enxU9byiSTaELJw.pdf"
+  },
+  {
+   "name": "Suppeto – Die Suppenbar",
+   "kind": "soup",
+   "type": "Soup bar – soups, stews, pelmeni, pasta",
+   "district": "Mitte",
+   "address": "Krausnickstraße 11, 10115",
+   "lunch": false,
+   "community": false,
+   "median": 10.0,
+   "min": 7.5,
+   "max": 12.0,
+   "price": null,
+   "when": "Mon–Fri from 11:00",
+   "url": "https://www.suppeto.de/",
+   "dishes": [
+    [
+     "Chicken broth with boiled chicken",
+     7.5
+    ],
+    [
+     "West African peanut stew with beef, white cabbage, sweet potatoes, ginger, tomatoes, couscous and herbs",
+     9.0
+    ],
+    [
+     "Homemade blini (pancakes) filled with minced meat, ham-cheese or spinach-cheese, with side salad and sour cream",
+     9.0
+    ],
+    [
+     "Minced meat and courgette lasagne with tomatoes",
+     10.0
+    ],
+    [
+     "Homemade vareniki (dumplings) filled with potato, spinach or quark, side salad and sour cream",
+     10.0
+    ],
+    [
+     "Creamy risotto with radicchio, pear and Parmesan (vegetarian)",
+     12.0
+    ],
+    [
+     "Gnocchi with spinach and walnuts in almond-orange sauce (vegetarian)",
+     12.0
+    ],
+    [
+     "Homemade Caucasian pelmeni (meat dumplings) with turkey or beef, side salad and sour cream",
+     12.0
+    ]
+   ]
+  },
+  {
+   "name": "Viet Nam & Sushi Bar",
+   "kind": "vietnamese",
+   "type": "Vietnamese restaurant and sushi bar",
+   "district": "Friedrichshain",
+   "address": "Warschauer Straße 16, 10243 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 10.0,
+   "min": 10.0,
+   "max": 10.0,
+   "price": null,
+   "when": "Business lunch Mon–Fri 12:00–16:00",
+   "url": "https://friedrichshain.vietnamsushibar.com/wp-content/uploads/2026/10/Business-Lunch.pdf"
+  },
+  {
+   "name": "Weisser Elefant",
+   "kind": "german",
+   "type": "German café-restaurant with a weekly business lunch (social enterprise)",
+   "district": "Wilmersdorf",
+   "address": "Wegenerstraße 1, 10713 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 10.0,
+   "min": 10.0,
+   "max": 10.0,
+   "price": null,
+   "when": "Café Monday to Friday 11:00–17:00; business lunch 12:00–14:30",
+   "url": "https://weisser-elefant.de/"
+  },
+  {
+   "name": "Bistro im DAZ",
+   "kind": "german",
+   "type": "Bistro / German–international lunch",
+   "district": "Mitte",
+   "address": "Wilhelmine-Gemberg-Weg 6 (Deutsches Architektur Zentrum), 10179",
+   "lunch": true,
+   "community": false,
+   "median": 10.5,
+   "min": 9.5,
+   "max": 12.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:30–14:30",
+   "url": "https://bistro-im-daz.de/wp-content/uploads/2026/11/Speisekarte-02.11.26.pdf"
+  },
+  {
+   "name": "Good Friends",
+   "kind": "chinese",
+   "type": "Chinese / Cantonese",
+   "district": "Charlottenburg",
+   "address": "Kantstraße 30, 10623",
+   "lunch": true,
+   "community": false,
+   "median": 10.5,
+   "min": 10.5,
+   "max": 11.5,
+   "price": null,
+   "when": "Lunch menu Mon–Fri; restaurant open daily 12:00–22:45",
+   "url": "https://www.goodfriend-berlin.de/_files/ugd/b042f1_dfd5f3dc10614d2a82540704572b242c.pdf"
+  },
+  {
+   "name": "Restaurant Mundgerecht",
+   "kind": "german",
+   "type": "Bistro-restaurant (German home cooking)",
+   "district": "Steglitz",
+   "address": "Paulsenstraße 5–6, 12163",
+   "lunch": true,
+   "community": false,
+   "median": 10.5,
+   "min": 8.5,
+   "max": 12.5,
+   "price": null,
+   "when": "Open daily 12:00–17:00; lunch 12:00–14:30",
+   "url": "https://www.bethanien-diakonie.de/fileadmin/Agaplesion_bdk-berlin/PDF/Menuekarten/Menuekarte_Mundgerecht.pdf"
+  },
+  {
+   "name": "Bombay (Bombay II Tegel)",
+   "kind": "indian",
+   "type": "Indian restaurant",
+   "district": "Tegel",
+   "address": "Alt-Tegel 10, 13507",
+   "lunch": true,
+   "community": false,
+   "median": 10.9,
+   "min": 8.9,
+   "max": 11.9,
+   "price": null,
+   "when": "Business lunch Mon–Fri 11:00–15:00; restaurant Sun–Thu 11:00–22:00, Fri–Sat 11:00–23:00",
+   "url": "https://bombay5461.live-website.com/wp-content/uploads/2026/04/Mittagskarte.pdf"
+  },
+  {
+   "name": "Jelänger Jelieber",
+   "kind": "german",
+   "type": "German-Mediterranean café-restaurant",
+   "district": "Lichtenberg",
+   "address": "Kaskelstraße 49, 10317 (at Nöldnerplatz)",
+   "lunch": true,
+   "community": false,
+   "median": 10.9,
+   "min": 8.9,
+   "max": 15.9,
+   "price": null,
+   "when": "Lunch Tue-Fri 11:30-14:30 (closed Mon); dinner menu 14:30-21:00",
+   "url": "https://xn--jelngerjelieber-2kb.de/__l5e/assets-v1/48b1b156-8988-4245-952b-2e872fa90c98/mittags-specials.pdf"
+  },
+  {
+   "name": "Landhaus Grunewald",
+   "kind": "german",
+   "type": "German / café-restaurant",
+   "district": "Grunewald",
+   "address": "Delbrückstraße 37, 14193",
+   "lunch": true,
+   "community": false,
+   "median": 10.9,
+   "min": 10.9,
+   "max": 10.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–15:00, not on public holidays; restaurant open daily 8:00–24:00",
+   "url": "https://www.landhaus-grunewald.de/business-lunch/"
+  },
+  {
+   "name": "Landhaus Schöneberg",
+   "kind": "german",
+   "type": "German / café-restaurant",
+   "district": "Schöneberg",
+   "address": "Wartburgstraße 19, 10825",
+   "lunch": true,
+   "community": false,
+   "median": 10.9,
+   "min": 10.9,
+   "max": 10.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–15:00; restaurant open daily 8:00–23:00",
+   "url": "https://www.landhaus-schoeneberg.de/wp-content/uploads/2026/10/mittagstisch-2026-11-02.pdf"
+  },
+  {
+   "name": "Noriboi",
+   "kind": "vietnamese",
+   "type": "Vietnamese and Asian restaurant with sushi",
+   "district": "Alt-Treptow",
+   "address": "Harzer Straße 119, 12435 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 10.9,
+   "min": 10.9,
+   "max": 12.9,
+   "price": null,
+   "when": "Open daily 12:00–23:00 (kitchen closes 30 minutes earlier)",
+   "url": "https://noriboi.de/wp-content/uploads/2026/08/Mittagskarte.pdf"
+  },
+  {
+   "name": "Hanoi Bistro",
+   "kind": "vietnamese",
+   "type": "Vietnamese",
+   "district": "Friedenau",
+   "address": "Fregestraße 5, 12159",
+   "lunch": false,
+   "community": false,
+   "median": 11.0,
+   "min": 11.0,
+   "max": 15.5,
+   "price": null,
+   "when": "Sun–Fri 12:00–21:00, closed Sat",
+   "url": "https://cdn.website.dish.co/media/1e/9f/9801186/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Glass noodle soup, large, with chicken",
+     11.0
+    ],
+    [
+     "Pho Hanoi rice-noodle soup, large, with chicken",
+     11.0
+    ],
+    [
+     "Udon noodle soup with chicken",
+     11.0
+    ],
+    [
+     "Egg fried rice with chicken",
+     11.0
+    ],
+    [
+     "Bun Nam Bo lukewarm rice noodles with chicken",
+     11.0
+    ],
+    [
+     "Udon in coconut-curry cream with chicken",
+     11.0
+    ],
+    [
+     "Fried udon noodles with chicken",
+     11.0
+    ],
+    [
+     "Coconut curry with chicken, with rice",
+     11.0
+    ],
+    [
+     "Aroma tofu wok dish with rice",
+     11.0
+    ],
+    [
+     "Wok chicken with vegetables, with rice",
+     12.0
+    ],
+    [
+     "Ginger beef in oyster-ginger sauce, with rice",
+     12.5
+    ],
+    [
+     "Crispy chicken with vegetables, with rice (crispy duck version EUR 13.50)",
+     12.5
+    ],
+    [
+     "'My Hanoi' noodle stew with chicken, beef, prawns and dumplings",
+     13.0
+    ],
+    [
+     "'Three in One' chicken, beef and prawns, with rice",
+     13.5
+    ],
+    [
+     "'Curry Wunder' Thai curry with chicken, beef, prawns and tofu, with rice",
+     14.0
+    ],
+    [
+     "Crispy duck with prawns in oyster-ginger sauce, with rice",
+     15.5
+    ]
+   ]
+  },
+  {
+   "name": "Mitho Cha! (Prenzlauer Berg)",
+   "kind": "indian",
+   "type": "Nepalese / Tibetan restaurant (momos, curries)",
+   "district": "Prenzlauer Berg",
+   "address": "Rykestraße 40, 10405 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 11.0,
+   "min": 9.5,
+   "max": 13.0,
+   "price": null,
+   "when": "Mon–Thu 12:00–23:00, Fri–Sat 12:00–24:00, Sun 12:00–23:00 (kitchen closes 1 hour earlier); business lunch Mon–Fri 12:00–17:00",
+   "url": "https://www.mitho-cha.com/_files/ugd/7f5fca_f5cb339613504c3eb347ca43cd54cb66.pdf"
+  },
+  {
+   "name": "Sisaket",
+   "kind": "thai",
+   "type": "Thai",
+   "district": "Mitte",
+   "address": "Dircksenstraße 47, 10178",
+   "lunch": true,
+   "community": false,
+   "median": 11.0,
+   "min": 9.5,
+   "max": 11.5,
+   "price": null,
+   "when": "Tue–Thu 12:00–15:00 and 17:00–21:30, Fri 12:00–22:30, Sat 13:00–22:00, Sun 13:00–21:00, closed Mon; lunch menus Tue–Fri. Closed for holidays 21 Dec 2026 – 14 Jan 2027",
+   "url": "https://sisaket.de/wp-content/uploads/2026/03/sisaket-mittag-Di-2026.pdf"
+  },
+  {
+   "name": "Café & Restaurant Sonnenschein",
+   "kind": "german",
+   "type": "Berlin home cooking café-restaurant",
+   "district": "Friedenau",
+   "address": "Schmargendorfer Straße 33, 12159",
+   "lunch": false,
+   "community": false,
+   "median": 11.45,
+   "min": 9.9,
+   "max": 12.9,
+   "price": null,
+   "when": "Tue–Sat 10:00–21:00, closed Monday; breakfast 10:00–11:30",
+   "url": "https://www.cafe-sonnenschein-berlin.de/wochenkarte/",
+   "dishes": [
+    [
+     "Chili con carne with baguette (Tue)",
+     9.9
+    ],
+    [
+     "Meatballs in tomato sauce with saffron rice (Thu)",
+     9.9
+    ],
+    [
+     "Spaghetti with pesto, pine nuts and feta (Fri)",
+     10.5
+    ],
+    [
+     "Bratwurst with cauliflower and boiled potatoes (Tue)",
+     10.9
+    ],
+    [
+     "Schnitzel with fries and salad (Wed)",
+     12.0
+    ],
+    [
+     "Roast chicken leg with vegetables, potatoes and salad (Thu)",
+     12.5
+    ],
+    [
+     "Coley (pollock) fillet with lemon sauce, potato wedges and dip (Fri)",
+     12.9
+    ],
+    [
+     "Prague ham with green beans and baby potatoes (Sat)",
+     12.9
+    ]
+   ]
+  },
+  {
+   "name": "Café Restaurant am Salzufer",
+   "kind": "italian",
+   "type": "Italian-style weekday lunch restaurant (pizza, pasta, risotto)",
+   "district": "Charlottenburg",
+   "address": "Salzufer 13/14, 10587 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 11.5,
+   "min": 10.0,
+   "max": 13.5,
+   "price": null,
+   "when": "Mon–Fri from 10:00, closed weekends",
+   "url": "https://www.cafe-am-salzufer.de/wp-content/uploads/2026/03/speiseakarte_de.pdf",
+   "dishes": [
+    [
+     "Pizza margherita",
+     10.0
+    ],
+    [
+     "Pizza salami",
+     10.5
+    ],
+    [
+     "Pizza Hawaii",
+     10.5
+    ],
+    [
+     "Penne with broccoli and tomatoes",
+     10.5
+    ],
+    [
+     "Pizza funghi",
+     11.0
+    ],
+    [
+     "Pizza prosciutto",
+     11.0
+    ],
+    [
+     "Penne with gorgonzola",
+     11.0
+    ],
+    [
+     "Penne arrabbiata",
+     11.0
+    ],
+    [
+     "Spaghetti carbonara",
+     11.0
+    ],
+    [
+     "Spaghetti aglio e olio",
+     11.0
+    ],
+    [
+     "Spaghetti bolognese",
+     11.0
+    ],
+    [
+     "Spaghetti puttanesca",
+     11.0
+    ],
+    [
+     "Tagliatelle with creamed spinach",
+     11.0
+    ],
+    [
+     "Gnocchi with vegetables",
+     11.0
+    ],
+    [
+     "Gnocchi with gorgonzola",
+     11.0
+    ],
+    [
+     "Pizza mista",
+     11.5
+    ],
+    [
+     "Penne with pancetta",
+     11.5
+    ],
+    [
+     "Penne with pesto and vegetables",
+     11.5
+    ],
+    [
+     "Tagliatelle contadina (chicken, mushrooms, cream)",
+     11.5
+    ],
+    [
+     "Pizza caprese with pesto",
+     12.0
+    ],
+    [
+     "Pizza tonno",
+     12.0
+    ],
+    [
+     "Pizza diavolo",
+     12.0
+    ],
+    [
+     "Pizza vegetariana",
+     12.0
+    ],
+    [
+     "Pizza chicken barbecue",
+     12.5
+    ],
+    [
+     "Pizza Salzufer (Parma ham, rocket, parmesan)",
+     12.5
+    ],
+    [
+     "Pizza quattro formaggi",
+     12.5
+    ],
+    [
+     "Pizza gorgonzola",
+     12.5
+    ],
+    [
+     "Tagliatelle with beef strips and tomato",
+     12.5
+    ],
+    [
+     "Calzone",
+     12.9
+    ],
+    [
+     "Mushroom risotto with chicken",
+     13.0
+    ],
+    [
+     "Risotto with beef and vegetables",
+     13.5
+    ]
+   ]
+  },
+  {
+   "name": "NOAH'S",
+   "kind": "cafe",
+   "type": "Restaurant-café with a weekly lunch menu",
+   "district": "Schöneberg",
+   "address": "Ansbacher Straße 21, 10787 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 11.5,
+   "min": 10.9,
+   "max": 11.9,
+   "price": null,
+   "when": "Open daily 09:00–22:00; lunch menu daily 11:30–15:00",
+   "url": "https://www.noahs-berlin.de/de/lunchkarte.html"
+  },
+  {
+   "name": "Pinel Kiezkantine",
+   "kind": "german",
+   "type": "Social-enterprise canteen, German/international",
+   "district": "Prenzlauer Berg",
+   "address": "Oderberger Straße 50, 10435",
+   "lunch": true,
+   "community": false,
+   "median": 11.5,
+   "min": 10.5,
+   "max": 12.5,
+   "price": null,
+   "when": "Tue-Fri 12:00-15:00 (closed Mon)",
+   "url": "https://www.pinel.de/Restaurant_pdfs/Kiezkantine/Kiezkantine_Speisekarte.pdf"
+  },
+  {
+   "name": "Ristorante Ischia",
+   "kind": "italian",
+   "type": "Italian restaurant (pizza, pasta)",
+   "district": "Wilmersdorf",
+   "address": "Berliner Straße 124, 10713 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 11.75,
+   "min": 8.3,
+   "max": 21.5,
+   "price": null,
+   "when": "Food served 12:00–22:00",
+   "url": "http://www.ristoranteischia.de/PDF/Ischia_A5.pdf",
+   "dishes": [
+    [
+     "Pizza margherita",
+     8.3
+    ],
+    [
+     "Pizza with one topping of choice",
+     8.7
+    ],
+    [
+     "Pizza artichokes",
+     8.7
+    ],
+    [
+     "Pizza tuna",
+     8.9
+    ],
+    [
+     "Pizza salami and mushrooms",
+     8.9
+    ],
+    [
+     "Pizza salami and peppers",
+     8.9
+    ],
+    [
+     "Pizza ham and peppers",
+     8.9
+    ],
+    [
+     "Pizza ham and mushrooms",
+     8.9
+    ],
+    [
+     "Pizza Amore (tuna, onions)",
+     9.1
+    ],
+    [
+     "Pizza Ischia",
+     9.1
+    ],
+    [
+     "Pizza gorgonzola",
+     9.1
+    ],
+    [
+     "Spaghetti aglio e olio",
+     9.5
+    ],
+    [
+     "Penne arrabbiata",
+     9.8
+    ],
+    [
+     "Gnocchi with cherry tomato sauce",
+     10.5
+    ],
+    [
+     "Spaghetti bolognese",
+     10.5
+    ],
+    [
+     "Spaghetti carbonara",
+     10.5
+    ],
+    [
+     "Pizza mista",
+     10.6
+    ],
+    [
+     "Pizza ortolana",
+     10.7
+    ],
+    [
+     "Pizza capricciosa",
+     10.7
+    ],
+    [
+     "Baked macaroni with meat sauce",
+     10.8
+    ],
+    [
+     "Pizza vegetariana",
+     10.8
+    ],
+    [
+     "Linguine with papaccelle (cherry tomatoes, basil)",
+     10.9
+    ],
+    [
+     "Pizza quattro stagioni",
+     10.9
+    ],
+    [
+     "Pizza calabrese",
+     10.9
+    ],
+    [
+     "Pasta with gorgonzola",
+     11.1
+    ],
+    [
+     "Gnocchi with gorgonzola cream",
+     11.5
+    ],
+    [
+     "Linguine puttanesca",
+     11.5
+    ],
+    [
+     "Penne alla Capri (tomato, mozzarella)",
+     11.5
+    ],
+    [
+     "Pizza speciale",
+     11.7
+    ],
+    [
+     "Lasagne",
+     11.8
+    ],
+    [
+     "Pasta with vegetables",
+     11.8
+    ],
+    [
+     "Pasta with porcini",
+     12.4
+    ],
+    [
+     "Pizza frutti di mare",
+     12.5
+    ],
+    [
+     "Calzone",
+     12.5
+    ],
+    [
+     "Bavette montanara",
+     12.8
+    ],
+    [
+     "Linguine amatriciana",
+     12.9
+    ],
+    [
+     "Pizza prawns",
+     12.9
+    ],
+    [
+     "Pizza Parma",
+     13.3
+    ],
+    [
+     "Linguine with seafood",
+     13.4
+    ],
+    [
+     "Macaroni with chicken and mushrooms",
+     13.5
+    ],
+    [
+     "Grilled chicken breast with chips and salad",
+     13.5
+    ],
+    [
+     "Grilled pork fillet with chips",
+     13.9
+    ],
+    [
+     "Linguine bella Ischia (prawns)",
+     14.8
+    ],
+    [
+     "Chef's pasta with pork fillet and steak strips",
+     14.8
+    ],
+    [
+     "Squid livornese",
+     17.4
+    ],
+    [
+     "Medallions pizzaiola with spaghetti",
+     17.8
+    ],
+    [
+     "Pork fillet with pepper or mushroom sauce",
+     18.6
+    ],
+    [
+     "Grilled rump steak",
+     18.7
+    ],
+    [
+     "Medallions with gorgonzola",
+     18.9
+    ],
+    [
+     "Saltimbocca alla romana",
+     18.9
+    ],
+    [
+     "Rump steak pizzaiola",
+     20.5
+    ],
+    [
+     "Rump steak with pepper sauce",
+     20.9
+    ],
+    [
+     "King prawns livornese",
+     20.9
+    ],
+    [
+     "King prawns in white wine",
+     20.9
+    ],
+    [
+     "Oven-baked king prawns",
+     20.9
+    ],
+    [
+     "Pike-perch fillet in white wine",
+     20.9
+    ],
+    [
+     "Red mullet fillet",
+     20.9
+    ],
+    [
+     "Rump steak with gorgonzola",
+     21.5
+    ]
+   ]
+  },
+  {
+   "name": "Gaststätte Ambrosius",
+   "kind": "german",
+   "type": "German / old-Berlin tavern",
+   "district": "Tiergarten",
+   "address": "Karl-Heinrich-Ulrichs-Straße 14 (formerly Einemstraße), 10785",
+   "lunch": true,
+   "community": false,
+   "median": 11.9,
+   "min": 10.9,
+   "max": 16.9,
+   "price": null,
+   "when": "Business lunch Mon–Fri from 11:00; restaurant Mon–Fri 11:00–23:00, Sat–Sun 12:00–23:00",
+   "url": "https://gaststaette-ambrosius.de/Kueche-Kitchen/Mittagsangebot-Daily-offer/"
+  },
+  {
+   "name": "I Due Amici",
+   "kind": "italian",
+   "type": "Italian ristorante / pizzeria",
+   "district": "Adlershof",
+   "address": "Erich-Thilo-Straße 12, 12489",
+   "lunch": true,
+   "community": false,
+   "median": 11.9,
+   "min": 11.9,
+   "max": 13.9,
+   "price": null,
+   "when": "Lunch weekdays 11:00-14:30 (not public holidays); open daily 11:00-23:30",
+   "url": "https://idueamici.berlin/wp-content/uploads/idueamici-mittagsmenue-26-44.pdf"
+  },
+  {
+   "name": "Maximilians",
+   "kind": "german",
+   "type": "Bavarian restaurant",
+   "district": "Mitte",
+   "address": "Friedrichstraße 185–190, 10117",
+   "lunch": true,
+   "community": false,
+   "median": 11.9,
+   "min": 9.9,
+   "max": 11.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:30–14:30; restaurant open daily 11:30–23:30",
+   "url": "https://www.maximilians-berlin.de/mittagstisch"
+  },
+  {
+   "name": "Oppen's Diner & Fleischerei",
+   "kind": "german",
+   "type": "Butcher's diner (since 1779) / German",
+   "district": "Weißensee",
+   "address": "Mahlerstraße 3, 13088",
+   "lunch": false,
+   "community": false,
+   "median": 11.9,
+   "min": 8.5,
+   "max": 13.9,
+   "price": null,
+   "when": "Tue–Fri 9:30–16:00 (Mon closed)",
+   "url": "https://www.fleischerei-oppen.de/mittagstisch/",
+   "dishes": [
+    [
+     "Onion quark with potatoes",
+     8.5
+    ],
+    [
+     "Fresh blood sausage with potatoes and sauerkraut",
+     10.9
+    ],
+    [
+     "Brawn (pork in aspic) with fried potatoes",
+     10.9
+    ],
+    [
+     "Meatloaf with potatoes and red cabbage",
+     11.9
+    ],
+    [
+     "Schnitzel with potatoes and red cabbage",
+     12.9
+    ],
+    [
+     "Kasseler (smoked pork loin) with potatoes and sauerkraut",
+     12.9
+    ],
+    [
+     "Eisbein (boiled pork knuckle) with potatoes and sauerkraut",
+     13.9
+    ]
+   ]
+  },
+  {
+   "name": "Zhang Lala Beef Noodles",
+   "kind": "chinese",
+   "type": "Chinese Lanzhou hand-pulled beef noodles",
+   "district": "Prenzlauer Berg",
+   "address": "Schönhauser Allee 177, 10119 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 11.9,
+   "min": 9.5,
+   "max": 13.5,
+   "price": null,
+   "when": "Mon–Fri 11:30–15:00 and 17:00–22:00, Sat–Sun 16:00–22:00",
+   "url": "https://zhanglala-beefnoodles.de/wp-content/uploads/2026/04/Zhanglala-Speisekarte-Plakat-DE-2026-04-01-WEB.pdf",
+   "dishes": [
+    [
+     "Traditional Lanzhou beef noodle soup",
+     9.5
+    ],
+    [
+     "Seitan noodles (vegetarian)",
+     10.9
+    ],
+    [
+     "Lanzhou beef noodle soup with extra meat",
+     11.9
+    ],
+    [
+     "Beef noodle soup with pickled cabbage",
+     11.9
+    ],
+    [
+     "Beef noodles in tomato broth",
+     11.9
+    ],
+    [
+     "Lanzhou noodles with beef ragout",
+     11.9
+    ],
+    [
+     "Lanzhou noodles with tofu",
+     11.9
+    ],
+    [
+     "Braised beef in spicy noodle soup",
+     12.9
+    ],
+    [
+     "Noodles with large beef pieces",
+     12.9
+    ],
+    [
+     "Biang biang noodles with chilli oil and beef",
+     13.5
+    ],
+    [
+     "Chilli-seitan biang biang noodles (vegetarian)",
+     13.5
+    ]
+   ]
+  },
+  {
+   "name": "taz Kantine",
+   "kind": "german",
+   "type": "Canteen of the taz newspaper, open to everyone (seasonal, regional German food)",
+   "district": "Kreuzberg",
+   "address": "Friedrichstraße 21, 10969",
+   "lunch": false,
+   "community": false,
+   "median": 11.9,
+   "min": 9.9,
+   "max": 15.9,
+   "price": null,
+   "when": "Mon-Fri 8:00-19:30; lunch 12:00-15:00, breakfast 8-11, afternoon menu 15-19",
+   "url": "https://taz.de/kantine/unsere-speisekarte/!v=1d53a95d-ab9e-43f5-83ea-160ad9a2a062/",
+   "dishes": [
+    [
+     "Penne in creamy mushroom sauce with herbs (vegan, pasta of the week)",
+     9.9
+    ],
+    [
+     "Creamed savoy cabbage pan with potatoes, smoked tofu and pumpkin seeds (vegan)",
+     11.9
+    ],
+    [
+     "Meatloaf with peas and carrots and potatoes",
+     15.9
+    ]
+   ]
+  },
+  {
+   "name": "La Cantina Augusta",
+   "kind": "indian",
+   "type": "Italian café-restaurant with Sri Lankan dishes",
+   "district": "Moabit",
+   "address": "Kaiserin-Augusta-Allee 5, 10553 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 12.0,
+   "min": 9.5,
+   "max": 16.5,
+   "price": null,
+   "when": "Lunch 11:30–15:00",
+   "url": "https://augusta-berlin.de/wp-content/uploads/2026/11/Wochenkarte-02.11.2026.pdf"
+  },
+  {
+   "name": "Pagode Thai Kitchen",
+   "kind": "soup",
+   "type": "Thai street-food eatery (curries, wok dishes, noodle soups)",
+   "district": "Kreuzberg",
+   "address": "Bergmannstraße 88, 10961 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 12.0,
+   "min": 8.5,
+   "max": 16.0,
+   "price": null,
+   "when": "Monday to Thursday 12:00-22:00, Friday and Saturday 12:00-23:00, Sunday 12:00-22:00.",
+   "url": "https://pagode-thaifood.de/oockydsi/2026/07/deutsch.pdf",
+   "dishes": [
+    [
+     "Rice-noodle soup, clear broth, with chicken",
+     8.5
+    ],
+    [
+     "Tom yam rice-noodle soup with minced chicken",
+     9.5
+    ],
+    [
+     "Khao soi: egg noodles in yellow coconut curry with chicken",
+     9.5
+    ],
+    [
+     "Fried rice with chicken",
+     10.5
+    ],
+    [
+     "Sweet-and-sour with breaded chicken",
+     10.5
+    ],
+    [
+     "Fried glass noodles with chicken",
+     10.7
+    ],
+    [
+     "Pad si ew: wide rice noodles with chicken",
+     10.7
+    ],
+    [
+     "Bami goreng-style fried egg noodles with chicken",
+     10.7
+    ],
+    [
+     "Ginger stir-fry with chicken and rice",
+     11.5
+    ],
+    [
+     "Mixed wok vegetables with chicken",
+     11.5
+    ],
+    [
+     "Sam rod: crispy chicken with peppers and basil",
+     12.0
+    ],
+    [
+     "Green curry with chicken",
+     12.0
+    ],
+    [
+     "Panang red curry with chicken",
+     12.0
+    ],
+    [
+     "Red curry without coconut milk (pad phet) with chicken",
+     12.0
+    ],
+    [
+     "Massaman curry with chicken",
+     12.0
+    ],
+    [
+     "Breaded chicken with peanut sauce (Sukhothai)",
+     12.0
+    ],
+    [
+     "Pad thai with chicken",
+     12.5
+    ],
+    [
+     "Holy-basil chilli stir-fry with chicken and rice",
+     12.5
+    ],
+    [
+     "Garlic-pepper stir-fry with chicken",
+     12.5
+    ],
+    [
+     "Cashew stir-fry with chicken",
+     12.9
+    ],
+    [
+     "Breaded fish fillet with ginger stir-fry",
+     13.5
+    ],
+    [
+     "Crispy fish fillet with chilli-garlic sauce and Thai basil",
+     13.5
+    ],
+    [
+     "Beef in oyster sauce with broccoli",
+     13.5
+    ],
+    [
+     "Crispy duck on red curry with lychees",
+     15.0
+    ],
+    [
+     "Crispy duck in red curry with pineapple",
+     15.0
+    ],
+    [
+     "Crispy duck with green beans, chilli and basil",
+     15.0
+    ],
+    [
+     "Crispy duck Pagode with wok vegetables and hoisin",
+     15.0
+    ],
+    [
+     "Seafood with green pepper and basil",
+     16.0
+    ]
+   ]
+  },
+  {
+   "name": "BuchKantine",
+   "kind": "cafe",
+   "type": "Bookshop café / flammkuchen, quiche, salads",
+   "district": "Moabit",
+   "address": "Dortmunder Straße 1, 10555",
+   "lunch": false,
+   "community": false,
+   "median": 12.5,
+   "min": 11.0,
+   "max": 13.5,
+   "price": null,
+   "when": "Café/kitchen Mon-Wed 10-20, Thu-Sun 10-22 (bookshop Mon-Sat 10-19); lunch and dinner dishes from 12:30, breakfast until 12:30",
+   "url": "https://buchkantine.de/wp-content/uploads/2026/10/BuchKantine_Speisekarte_21.-Oktober-2026.pdf",
+   "dishes": [
+    [
+     "Flammkuchen with potatoes and rosemary oil",
+     11.0
+    ],
+    [
+     "Flammkuchen classic (crème fraîche, bacon, onions)",
+     11.5
+    ],
+    [
+     "Leek and spinach quiche with side salad",
+     12.0
+    ],
+    [
+     "Flammkuchen with gorgonzola and caramelised walnuts",
+     12.5
+    ],
+    [
+     "Vegan flammkuchen with smoked tofu",
+     12.5
+    ],
+    [
+     "Chicken and lentil curry with rice",
+     13.5
+    ],
+    [
+     "Flammkuchen with zucchini and goat's cream cheese",
+     13.5
+    ]
+   ]
+  },
+  {
+   "name": "Hamlet",
+   "kind": "german",
+   "type": "German-French restaurant with a weekly business lunch",
+   "district": "Wilmersdorf",
+   "address": "Ludwigkirchstraße 7, 10719 Berlin (on Ludwigkirchplatz)",
+   "lunch": true,
+   "community": false,
+   "median": 12.5,
+   "min": 9.5,
+   "max": 12.5,
+   "price": null,
+   "when": "Business lunch from 11:00, Monday to Friday",
+   "url": "https://www.restaurant-hamlet.de/businesslunch/"
+  },
+  {
+   "name": "Little Tibet",
+   "kind": "indian",
+   "type": "Tibetan (momos), Indian and Thai dishes",
+   "district": "Kreuzberg",
+   "address": "Gneisenaustraße 6a, 10961",
+   "lunch": false,
+   "community": false,
+   "median": 12.5,
+   "min": 11.5,
+   "max": 15.5,
+   "price": null,
+   "when": "Tue–Sun 17:00–23:30 (kitchen until 23:00), closed Mon",
+   "url": "https://cdn.website.dish.co/media/07/6f/10157747/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Spicy mixed vegetables with cashews",
+     11.5
+    ],
+    [
+     "Vegetables and potatoes in creamy Tibetan sauce (Norbu Tse)",
+     11.5
+    ],
+    [
+     "Navratan korma (vegetable and fruit cashew curry)",
+     11.5
+    ],
+    [
+     "Chana masala chickpea curry",
+     11.5
+    ],
+    [
+     "Steamed momos with chicken (vegetable or beef filling same price)",
+     12.5
+    ],
+    [
+     "Fried momos with chicken (vegetable or beef filling same price)",
+     12.5
+    ],
+    [
+     "Stir-fried chicken and vegetables in spicy sauce (beef same price)",
+     12.5
+    ],
+    [
+     "Wok-fried beef with spinach and garlic",
+     12.5
+    ],
+    [
+     "Beef with vegetables and Tibetan potatoes",
+     12.5
+    ],
+    [
+     "Murg masala chicken curry with cashew cream",
+     12.5
+    ],
+    [
+     "Chicken with spinach curry (chicken saag)",
+     12.5
+    ],
+    [
+     "Thai red curry with chicken (vegetable EUR 11.50, beef EUR 12.50, crispy duck EUR 15.50)",
+     12.5
+    ],
+    [
+     "Mixed momo plate, steamed and fried",
+     14.5
+    ],
+    [
+     "Crispy duck in spicy dark sauce with cashews",
+     15.5
+    ],
+    [
+     "Crispy duck in peanut sauce",
+     15.5
+    ]
+   ]
+  },
+  {
+   "name": "Neue Republik Reger",
+   "kind": "street",
+   "type": "Vegan burgers and fries",
+   "district": "Alt-Treptow",
+   "address": "Bouchéstraße 79A, 12435",
+   "lunch": false,
+   "community": false,
+   "median": 12.5,
+   "min": 11.9,
+   "max": 12.5,
+   "price": null,
+   "when": "daily 12:30-22:00",
+   "url": "https://www.republik.sexy/_files/ugd/73abcb_cc2cf846eba44224b5fcbfb6e0a034b7.pdf",
+   "dishes": [
+    [
+     "BBQ burger (black-bean patty)",
+     11.9
+    ],
+    [
+     "Magic mushroom burger (marinated portobello)",
+     11.9
+    ],
+    [
+     "Cheezy burger (black-bean patty, cheezy sauce)",
+     12.5
+    ],
+    [
+     "Pulled seitan burger",
+     12.5
+    ],
+    [
+     "Crunchy tempeh burger",
+     12.5
+    ],
+    [
+     "Angry Crowd burger (vegan Leberkäse, sweet mustard, sauerkraut)",
+     12.5
+    ]
+   ]
+  },
+  {
+   "name": "Q Garden",
+   "kind": "vietnamese",
+   "type": "Vietnamese / Japanese / sushi (Asia fusion)",
+   "district": "Karow",
+   "address": "Bahnhofstraße 1, 13125",
+   "lunch": true,
+   "community": false,
+   "median": 12.5,
+   "min": 11.5,
+   "max": 14.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 11:30–14:30. Restaurant Sun–Thu 11:30–21:30, Fri–Sat 11:30–22:00.",
+   "url": "https://qgarden-karow.de/mittagskarte.pdf"
+  },
+  {
+   "name": "Reinhard Bär",
+   "kind": "german",
+   "type": "German and international restaurant-café",
+   "district": "Moabit",
+   "address": "Am Hamburger Bahnhof 4, 10557 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 12.6,
+   "min": 10.5,
+   "max": 16.9,
+   "price": null,
+   "when": "Mon–Thu 11:00–22:00; closed Friday, weekends and public holidays",
+   "url": "https://reinhard-baer.berlin/wp-content/uploads/Reinhard-Baer-Tageskarte.pdf"
+  },
+  {
+   "name": "Ajanta",
+   "kind": "indian",
+   "type": "Indian restaurant",
+   "district": "Köpenick",
+   "address": "Bahnhofstraße 12, 12555 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 12.7,
+   "min": 8.5,
+   "max": 16.9,
+   "price": null,
+   "when": "Daily 11:00–23:00",
+   "url": "https://www.ajanta-koepenick.de/app/download/8284936263/flyer-speisekarte-2026.pdf",
+   "dishes": [
+    [
+     "Lentil curry (Dal Tarka) with rice",
+     8.5
+    ],
+    [
+     "Malai kofta (cheese-vegetable balls in tomato curry) with rice",
+     8.5
+    ],
+    [
+     "Banana curry with rice",
+     8.5
+    ],
+    [
+     "Chicken curry with rice",
+     8.9
+    ],
+    [
+     "Vegetable biryani",
+     9.9
+    ],
+    [
+     "Lamb curry with rice",
+     9.9
+    ],
+    [
+     "Peas with paneer (Matter Panir) with rice",
+     10.9
+    ],
+    [
+     "Spinach with paneer (Palak Panir) with rice",
+     10.9
+    ],
+    [
+     "Aubergine curry with rice",
+     10.9
+    ],
+    [
+     "Mushroom curry with rice",
+     10.9
+    ],
+    [
+     "Chicken biryani",
+     10.9
+    ],
+    [
+     "Fish curry (redfish) with rice",
+     10.9
+    ],
+    [
+     "Chicken Kohlapuri with rice",
+     11.5
+    ],
+    [
+     "Chicken with spinach (Saag) with rice",
+     11.5
+    ],
+    [
+     "Chicken Madras with rice",
+     11.5
+    ],
+    [
+     "Shahi paneer with rice",
+     11.9
+    ],
+    [
+     "Paneer mango curry with rice",
+     11.9
+    ],
+    [
+     "Paneer korma with rice",
+     11.9
+    ],
+    [
+     "Paneer tikka masala with rice",
+     12.5
+    ],
+    [
+     "Grilled paneer tikka with rice",
+     12.5
+    ],
+    [
+     "Chilli chicken with rice",
+     12.5
+    ],
+    [
+     "Butter chicken with rice",
+     12.5
+    ],
+    [
+     "Duck with vegetables (Ente Sabzi) with rice",
+     12.9
+    ],
+    [
+     "Lamb with vegetables with rice",
+     12.9
+    ],
+    [
+     "Mutton biryani",
+     13.9
+    ],
+    [
+     "Chicken tikka with rice",
+     13.9
+    ],
+    [
+     "Tandoori chicken with rice",
+     13.9
+    ],
+    [
+     "Chicken mango curry with rice",
+     13.9
+    ],
+    [
+     "Chicken korma with rice",
+     13.9
+    ],
+    [
+     "Chicken tikka masala with rice",
+     13.9
+    ],
+    [
+     "Lamb with spinach with rice",
+     13.9
+    ],
+    [
+     "Spicy mutton with rice",
+     13.9
+    ],
+    [
+     "Chilli duck with rice",
+     14.9
+    ],
+    [
+     "Duck special with paneer with rice",
+     14.9
+    ],
+    [
+     "Lamb tikka with rice",
+     14.9
+    ],
+    [
+     "Lamb korma with rice",
+     14.9
+    ],
+    [
+     "Mutton tikka masala with rice",
+     14.9
+    ],
+    [
+     "Fish Kohlapuri with rice",
+     14.9
+    ],
+    [
+     "Fish with vegetables in coconut curry with rice",
+     14.9
+    ],
+    [
+     "Duck mango curry with rice",
+     15.9
+    ],
+    [
+     "Duck korma with rice",
+     15.9
+    ],
+    [
+     "Prawns Madras with rice",
+     15.9
+    ],
+    [
+     "Prawns jalfrezi with rice",
+     15.9
+    ],
+    [
+     "Mixed tikka grill with rice",
+     16.9
+    ]
+   ]
+  },
+  {
+   "name": "CHOTTO",
+   "kind": "japanese",
+   "type": "Japanese – ramen, bento, sushi",
+   "district": "Prenzlauer Berg",
+   "address": "Kollwitzstraße 84, 10435",
+   "lunch": true,
+   "community": false,
+   "median": 12.7,
+   "min": 10.2,
+   "max": 14.2,
+   "price": null,
+   "when": "Lunch Mon-Fri 12:00-15:00 (not public holidays); restaurant Sun-Thu 12:00-22:30, Fri-Sat 12:00-23:00",
+   "url": "https://hallochotto.weebly.com/uploads/1/2/7/2/127235643/mittagskarte_eng_05.pdf"
+  },
+  {
+   "name": "Kokoro",
+   "kind": "vietnamese",
+   "type": "Pan-Asian / Vietnamese restaurant with sushi",
+   "district": "Marzahn",
+   "address": "Geißenweide 6, 12685 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 12.9,
+   "min": 7.9,
+   "max": 25.9,
+   "price": null,
+   "when": "Tue–Fri 11:30–15:00 and 17:00–22:30, Sat 11:30–22:30, Sun 11:30–21:00, closed Mon",
+   "url": "https://kokoro-restaurant.de/wp-content/uploads/2026/06/Kokoro-Speisekarte.pdf",
+   "dishes": [
+    [
+     "Veggie burger (tofu)",
+     7.9
+    ],
+    [
+     "Crispy chicken burger",
+     8.9
+    ],
+    [
+     "Beef burger",
+     9.5
+    ],
+    [
+     "Salmon burger",
+     9.5
+    ],
+    [
+     "Prawn burger",
+     9.9
+    ],
+    [
+     "Pho rice-noodle soup with chicken",
+     10.5
+    ],
+    [
+     "Fried egg or glass noodles with vegetables and chicken",
+     10.9
+    ],
+    [
+     "Noodle bowl with salad and chicken",
+     10.9
+    ],
+    [
+     "Rice bowl with teriyaki and grilled boneless chicken thigh",
+     11.9
+    ],
+    [
+     "Rice dish in lime-ginger sweet-and-sour sauce with crispy chicken",
+     11.9
+    ],
+    [
+     "Rice dish in creamy mango sauce with chicken",
+     11.9
+    ],
+    [
+     "Rice dish in creamy peanut sauce with chicken",
+     11.9
+    ],
+    [
+     "Rice dish in hoisin sauce with chicken",
+     11.9
+    ],
+    [
+     "Thai red curry with chicken and rice",
+     11.9
+    ],
+    [
+     "Rice dish in chilli-galangal sauce with chicken",
+     11.9
+    ],
+    [
+     "Beef goulash noodle bowl (Vietnamese spices)",
+     12.9
+    ],
+    [
+     "Bún nem (noodles with spring rolls, Hanoi style)",
+     12.9
+    ],
+    [
+     "Bún chả (grilled marinated chicken with rice noodles)",
+     12.9
+    ],
+    [
+     "Bún bò Nam Bộ (beef with rice noodles)",
+     12.9
+    ],
+    [
+     "Chicken with avocado and cashews (special)",
+     14.9
+    ],
+    [
+     "Sushi set Mix 1",
+     14.9
+    ],
+    [
+     "Beef with green beans (special)",
+     15.9
+    ],
+    [
+     "Sunrise crispy chicken sweet-and-sour (special)",
+     15.9
+    ],
+    [
+     "Ginger fusion with beef (special)",
+     15.9
+    ],
+    [
+     "Sushi set Mix 2",
+     15.9
+    ],
+    [
+     "Chicken Queen crispy chicken (special)",
+     16.5
+    ],
+    [
+     "Honey duck hoisin (special)",
+     16.9
+    ],
+    [
+     "Autumn red curry with crispy duck (special)",
+     16.9
+    ],
+    [
+     "Fried pike-perch fillet with potatoes",
+     18.9
+    ],
+    [
+     "Grilled salmon with linguine in orange-coconut sauce",
+     18.9
+    ],
+    [
+     "Bento box 1",
+     19.9
+    ],
+    [
+     "Bento box 2",
+     19.9
+    ],
+    [
+     "Sushi set Mix 3 (salmon)",
+     20.9
+    ],
+    [
+     "Sushi set Mix 4 (tuna)",
+     23.9
+    ],
+    [
+     "Prawns and salmon seafood (special)",
+     24.9
+    ],
+    [
+     "King of the sea – scallops, prawns, salmon in red curry",
+     25.9
+    ]
+   ]
+  },
+  {
+   "name": "Repke Spätzlerei",
+   "kind": "german",
+   "type": "Swabian / German",
+   "district": "Charlottenburg",
+   "address": "Bleibtreustraße 46, 10623",
+   "lunch": false,
+   "community": false,
+   "median": 12.9,
+   "min": 8.9,
+   "max": 21.9,
+   "price": null,
+   "when": "Daily from 11:30. Lunch offer 11:30–15:30; weekly lunch plan Mon–Fri from 11:30. Day specials Mon–Wed from 16:00 and all day Sunday.",
+   "url": "http://www.spaetzlerei.de/Karte-Repke-Spaetzlerei.pdf",
+   "dishes": [
+    [
+     "Meatballs (Buletten) with potato salad",
+     8.9
+    ],
+    [
+     "Cheese spätzle with melted onions",
+     9.9
+    ],
+    [
+     "Flammkuchen with bacon and onions",
+     9.9
+    ],
+    [
+     "Potatoes with herb quark and linseed oil, with salad",
+     9.9
+    ],
+    [
+     "Fried potatoes with bacon, fried eggs and pickle",
+     9.9
+    ],
+    [
+     "Flammkuchen with tomato, onions and Emmentaler",
+     10.5
+    ],
+    [
+     "Cheese spätzle with bacon and onions",
+     10.9
+    ],
+    [
+     "Cheese spätzle with fresh spinach",
+     10.9
+    ],
+    [
+     "Cabbage spätzle with bacon and onions",
+     10.9
+    ],
+    [
+     "Spätzle with green pepper, baked with gorgonzola",
+     10.9
+    ],
+    [
+     "Flammkuchen with salami, rocket and parmesan",
+     10.9
+    ],
+    [
+     "Flammkuchen with fried vegetables, rocket and feta-style cheese",
+     10.9
+    ],
+    [
+     "Spätzle with mushrooms in cream",
+     11.5
+    ],
+    [
+     "Spätzle piri-piri with chili, tomato, onions and spinach",
+     11.5
+    ],
+    [
+     "Spätzle omelette with bacon and salad",
+     11.9
+    ],
+    [
+     "Flammkuchen with pear and gorgonzola",
+     11.9
+    ],
+    [
+     "Maultaschen baked with gorgonzola",
+     11.9
+    ],
+    [
+     "Maultaschen in tomato-basil sauce baked with cheese",
+     11.9
+    ],
+    [
+     "Maultaschen with tomato and chili",
+     11.9
+    ],
+    [
+     "Farmer's omelette (fried potatoes, bacon, egg) with salad and pickle",
+     11.9
+    ],
+    [
+     "Leberkäse (Bavarian meatloaf) with fried egg and fried potatoes",
+     11.9
+    ],
+    [
+     "Flammkuchen with spinach and smoked salmon",
+     12.9
+    ],
+    [
+     "Maultaschen on wine sauerkraut baked with cheese",
+     12.9
+    ],
+    [
+     "Potato noodles (Schupfnudeln) in cream with mushrooms",
+     12.9
+    ],
+    [
+     "Potato noodles with spinach, tomato and feta-style cheese",
+     12.9
+    ],
+    [
+     "Potato noodles with spicy fried vegetables in cream",
+     12.9
+    ],
+    [
+     "Potato noodles with sauerkraut, bacon and onions",
+     12.9
+    ],
+    [
+     "Spätzle with sweet-and-sour lentils and sausages",
+     13.9
+    ],
+    [
+     "Mountain-cheese spätzle with fried onions",
+     13.9
+    ],
+    [
+     "Maultaschen (filled pasta) with warm potato salad",
+     13.9
+    ],
+    [
+     "Maultaschen with sweet-and-sour lentils",
+     13.9
+    ],
+    [
+     "Königsberg meatballs in caper sauce with potatoes and salad",
+     13.9
+    ],
+    [
+     "Matjes herring fillets with cream sauce, potatoes and salad",
+     13.9
+    ],
+    [
+     "Creamed chicken strips with mushrooms and spätzle",
+     15.9
+    ],
+    [
+     "Allgäu spätzle with chicken strips, mushrooms and leek, baked with cheese",
+     15.9
+    ],
+    [
+     "Baden pot: pork steaks on cheese spätzle with mushroom cream",
+     15.9
+    ],
+    [
+     "Schnitzel with mushroom cream sauce, spätzle and salad",
+     15.9
+    ],
+    [
+     "Gorgonzola schnitzel with spätzle and salad",
+     15.9
+    ],
+    [
+     "Onion schnitzel with spätzle and salad",
+     15.9
+    ],
+    [
+     "Two small Wiener-style schnitzel with warm potato salad and lingonberries",
+     16.5
+    ],
+    [
+     "Smoked salmon with potato pancakes, horseradish cream and salad",
+     16.9
+    ],
+    [
+     "Tyrolean spätzle with beef strips in tomato sauce, baked with cheese",
+     16.9
+    ],
+    [
+     "Baden-style sauerbraten (marinated pot roast) with spätzle and salad",
+     18.9
+    ],
+    [
+     "Young-pork goulash with butter spätzle and salad",
+     18.9
+    ],
+    [
+     "Pike-perch fillet with spinach, dill potatoes and caper butter",
+     20.9
+    ],
+    [
+     "Onion roast beef (Zwiebelrostbraten) with spätzle and salad",
+     21.9
+    ]
+   ]
+  },
+  {
+   "name": "Tapas y más",
+   "kind": "german",
+   "type": "Spanish tapas restaurant with a German-style business lunch",
+   "district": "Mitte",
+   "address": "Neue Grünstraße 17/18, 10179 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 12.9,
+   "min": 11.9,
+   "max": 13.5,
+   "price": null,
+   "when": "Business lunch Mon–Fri 11:00–16:00 (not on public holidays); open Mon–Fri from 11:00, Sat–Sun from 17:00",
+   "url": "https://www.tapasymas-berlin.de/app/download/5826889173/45WK_02.11.-06.11.2026_Tapas.pdf"
+  },
+  {
+   "name": "Trattoria Romana",
+   "kind": "italian",
+   "type": "Italian trattoria (pizza, pasta)",
+   "district": "Lichterfelde",
+   "address": "Unter den Eichen 84D, 12205 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 12.9,
+   "min": 9.9,
+   "max": 28.5,
+   "price": null,
+   "when": "Lunch menu Monday to Friday 11:00–17:00 (not public holidays)",
+   "url": "https://cdn.website.dish.co/media/2a/8b/9840366/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Spaghetti with tomato",
+     9.9
+    ],
+    [
+     "Pizza margherita",
+     9.9
+    ],
+    [
+     "Spaghetti aglio, olio e peperoncino",
+     10.9
+    ],
+    [
+     "Penne arrabbiata",
+     10.9
+    ],
+    [
+     "Pizza salami",
+     10.9
+    ],
+    [
+     "Pizza mushrooms",
+     10.9
+    ],
+    [
+     "Spaghetti carbonara",
+     11.9
+    ],
+    [
+     "Spaghetti bolognese",
+     11.9
+    ],
+    [
+     "Penne della casa (pork fillet, mushrooms, green pepper)",
+     11.9
+    ],
+    [
+     "Tagliatelle Pasolini (pork fillet, mushrooms)",
+     11.9
+    ],
+    [
+     "Tagliatelle with vegetables",
+     11.9
+    ],
+    [
+     "Gnocchi caprese",
+     11.9
+    ],
+    [
+     "Gnocchi with gorgonzola",
+     11.9
+    ],
+    [
+     "Lasagne",
+     11.9
+    ],
+    [
+     "Pizza Travatore",
+     11.9
+    ],
+    [
+     "Pizza Parma",
+     11.9
+    ],
+    [
+     "Pizza Toscana",
+     11.9
+    ],
+    [
+     "Pizza Vesuvio",
+     11.9
+    ],
+    [
+     "Pizza calabrese",
+     11.9
+    ],
+    [
+     "Pizza with sheep's cheese",
+     11.9
+    ],
+    [
+     "Pizza vegetariana",
+     11.9
+    ],
+    [
+     "Pizza Giardino (spinach, gorgonzola)",
+     11.9
+    ],
+    [
+     "Pizza tuna",
+     11.9
+    ],
+    [
+     "Pizza Hawaii",
+     11.9
+    ],
+    [
+     "Calzone",
+     11.9
+    ],
+    [
+     "Pizza quattro stagioni",
+     11.9
+    ],
+    [
+     "Pizza four cheeses",
+     11.9
+    ],
+    [
+     "Pizza Napoli",
+     11.9
+    ],
+    [
+     "Spaghetti marinara (seafood)",
+     12.9
+    ],
+    [
+     "Tagliatelle with chicken and mushrooms",
+     12.9
+    ],
+    [
+     "Tagliatelle with calf's liver",
+     12.9
+    ],
+    [
+     "Pizza marinara (tuna, seafood)",
+     12.9
+    ],
+    [
+     "Pizza pescatore (salmon)",
+     13.9
+    ],
+    [
+     "Spaghetti with prawns",
+     14.9
+    ],
+    [
+     "Tagliatelle with salmon",
+     14.9
+    ],
+    [
+     "Pizza paesana (prawns)",
+     14.9
+    ],
+    [
+     "Breaded schnitzel Milanese",
+     14.9
+    ],
+    [
+     "Pork medallions with mushrooms",
+     14.9
+    ],
+    [
+     "Pork medallions with green pepper",
+     14.9
+    ],
+    [
+     "Calf's liver in butter and sage",
+     14.9
+    ],
+    [
+     "Calf's liver Venetian style",
+     14.9
+    ],
+    [
+     "Chicken breast in mustard sauce",
+     14.9
+    ],
+    [
+     "Chicken breast with mushrooms",
+     14.9
+    ],
+    [
+     "Chicken breast with gorgonzola",
+     15.9
+    ],
+    [
+     "Pizza truffle",
+     16.9
+    ],
+    [
+     "Saltimbocca alla romana",
+     16.9
+    ],
+    [
+     "Tagliatelle with truffle from the parmesan wheel",
+     17.9
+    ],
+    [
+     "Pike-perch alla romana",
+     17.9
+    ],
+    [
+     "Pike-perch with lemon",
+     17.9
+    ],
+    [
+     "Pike-perch and salmon in lobster sauce",
+     18.9
+    ],
+    [
+     "Grilled salmon fillet",
+     18.9
+    ],
+    [
+     "Salmon with pink pepper",
+     18.9
+    ],
+    [
+     "Grilled sea bream",
+     20.9
+    ],
+    [
+     "Grilled king prawns",
+     21.9
+    ],
+    [
+     "Oven-baked king prawns",
+     22.9
+    ],
+    [
+     "King prawns with pepper",
+     22.9
+    ],
+    [
+     "Grilled rump steak",
+     23.9
+    ],
+    [
+     "Rump steak pizzaiola",
+     24.9
+    ],
+    [
+     "Grilled beef fillet",
+     25.9
+    ],
+    [
+     "Beef fillet with mushrooms",
+     26.9
+    ],
+    [
+     "Beef fillet Barolo",
+     28.5
+    ]
+   ]
+  },
+  {
+   "name": "Wilhelm Hoeck 1892",
+   "kind": "german",
+   "type": "Old-Berlin pub / German",
+   "district": "Charlottenburg",
+   "address": "Wilmersdorfer Straße 149, 10585",
+   "lunch": true,
+   "community": false,
+   "median": 12.9,
+   "min": 12.9,
+   "max": 12.9,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–15:00. Pub open Mon–Sat 12:00–01:00, Sun 14:00–00:00.",
+   "url": "https://wilhelm-hoeck.de/wp-content/uploads/2026/09/Mittagstisch-25.09.26-730x1024.jpg"
+  },
+  {
+   "name": "Simorgh",
+   "kind": "other",
+   "type": "Persian restaurant (kebabs, stews, rice dishes)",
+   "district": "Westend",
+   "address": "Masurenallee 4–6 (1st floor of the central bus station ZOB), 14057 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 12.99,
+   "min": 6.99,
+   "max": 21.99,
+   "price": null,
+   "when": "Daily 09:00–23:00",
+   "url": "https://casasimorgh.de/speisekarte.pdf",
+   "dishes": [
+    [
+     "Chicken burger with Persian spices",
+     6.99
+    ],
+    [
+     "Herb-omelette (kuku) burger, vegetarian",
+     7.49
+    ],
+    [
+     "Minced-meat kebab burger",
+     7.49
+    ],
+    [
+     "Vegetarian balls with saffron rice and peas",
+     9.99
+    ],
+    [
+     "Grilled chicken leg with rice",
+     12.99
+    ],
+    [
+     "Gheymeh lamb and split-pea stew with rice",
+     12.99
+    ],
+    [
+     "Courgette and aubergine stew with saffron rice (vegetarian)",
+     12.99
+    ],
+    [
+     "Half grilled chicken with chips or rice",
+     12.99
+    ],
+    [
+     "Ghormeh sabzi herb stew with rice",
+     13.99
+    ],
+    [
+     "Grilled marinated turkey liver skewers with bread",
+     14.99
+    ],
+    [
+     "Saffron rice with barberries and braised chicken (zereshk polo)",
+     15.99
+    ],
+    [
+     "Kubideh minced-meat kebab, 2 skewers, with saffron rice",
+     16.99
+    ],
+    [
+     "Djudje chicken kebab with saffron rice",
+     16.99
+    ],
+    [
+     "Djudje Soltani (chicken and minced-meat kebab) with rice",
+     21.99
+    ]
+   ]
+  },
+  {
+   "name": "martas Restaurant Alvis",
+   "kind": "german",
+   "type": "German / seasonal (hotel restaurant of Berliner Stadtmission)",
+   "district": "Mitte",
+   "address": "Albrechtstraße 8 (Albrechtshof), 10117",
+   "lunch": true,
+   "community": false,
+   "median": 13.0,
+   "min": 13.0,
+   "max": 13.0,
+   "price": null,
+   "when": "Business lunch Mon–Sat 12:00–15:00. Restaurant Mon–Sat 6:00–22:00; Sunday breakfast, and brunch 12:00–15:00 (not July/August).",
+   "url": "https://www.alvis-restaurant.de/speisekarte/business-lunch-karte"
+  },
+  {
+   "name": "Ausbildungsrestaurant Am Kuhgraben",
+   "kind": "german",
+   "type": "Organic training restaurant (seasonal modern German)",
+   "district": "Rummelsburg (Lichtenberg)",
+   "address": "Pfarrstraße 111, 10317",
+   "lunch": true,
+   "community": false,
+   "median": 13.3,
+   "min": 11.2,
+   "max": 15.8,
+   "price": null,
+   "when": "Lunch Mon–Thu 12:00–14:30, Fri 12:00–14:00; breakfast Tue–Fri 9:00–11:00. Restaurant open Mon 12–15, Tue–Thu 9–15, Fri 9–14:30.",
+   "url": "https://www.sozdia.de/fileadmin/user_upload/Bereiche/Uebergaenge_in_Arbeit/Kuhgraben/speisekarte.pdf"
+  },
+  {
+   "name": "Bistro Ribelle",
+   "kind": "italian",
+   "type": "Italian (South Tyrolean) bistro",
+   "district": "Mitte",
+   "address": "Reinhardtstraße 9, 10117 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 13.5,
+   "min": 13.5,
+   "max": 18.9,
+   "price": null,
+   "when": "Lunch menu Mon–Fri until about 16:00; open Mon–Thu 11:30–22:00, Fri 11:30–23:00, Sat 12:00–23:00, Sun 12:00–22:00",
+   "url": "https://cdn3.site-media.eu/images/document/28811222/2026-10-20mittags-dF718djN9Hy9XMppoznfXw.pdf"
+  },
+  {
+   "name": "Frau Bünger macht Mittag",
+   "kind": "german",
+   "type": "German lunch bistro (meat from the Bünger butcher's)",
+   "district": "Charlottenburg",
+   "address": "Bleibtreustraße 12a, 10623",
+   "lunch": true,
+   "community": false,
+   "median": 13.5,
+   "min": 7.5,
+   "max": 14.9,
+   "price": null,
+   "when": "Mon–Fri 11:00–16:00, hot food from 12:00.",
+   "url": "https://cdn5.site-media.eu/images/document/29035065/Wochenkarte02.11.-06.11.2026-4NDPab9ZN5B2ZW5OEPBOKA.pdf"
+  },
+  {
+   "name": "Punto e Virgola",
+   "kind": "italian",
+   "type": "Italian trattoria (stone-oven pizza, pasta)",
+   "district": "Schöneberg",
+   "address": "Motzstraße 68, 10777 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 13.5,
+   "min": 10.5,
+   "max": 25.5,
+   "price": null,
+   "when": "Monday to Sunday 11:30–22:00",
+   "url": "https://punto-e-virgola.de/wp-content/uploads/2026/06/Speisekarte-23-05-2026-Korektur.pdf",
+   "dishes": [
+    [
+     "Spaghetti with tomato sauce",
+     10.5
+    ],
+    [
+     "Spaghetti aglio e olio",
+     10.5
+    ],
+    [
+     "Pizza margherita",
+     10.5
+    ],
+    [
+     "Penne arrabbiata",
+     12.0
+    ],
+    [
+     "Spaghetti carbonara",
+     12.0
+    ],
+    [
+     "Pizza salami",
+     12.0
+    ],
+    [
+     "Pizza ham and mushrooms",
+     12.0
+    ],
+    [
+     "Spaghetti bolognese",
+     12.5
+    ],
+    [
+     "Penne with gorgonzola",
+     12.5
+    ],
+    [
+     "Penne with tuna and onions",
+     12.5
+    ],
+    [
+     "Tagliatelle with basil pesto and pine nuts",
+     12.5
+    ],
+    [
+     "Pizza ortolana (vegetables)",
+     12.5
+    ],
+    [
+     "Pizza capricciosa",
+     12.5
+    ],
+    [
+     "Pizza spinach",
+     12.5
+    ],
+    [
+     "Pizza quattro formaggi",
+     13.0
+    ],
+    [
+     "Pizza Hawaii",
+     13.0
+    ],
+    [
+     "Pizza paesana (mushrooms, artichokes)",
+     13.0
+    ],
+    [
+     "Penne with chicken",
+     13.5
+    ],
+    [
+     "Pizza Cicerone",
+     13.5
+    ],
+    [
+     "Pizza diavola",
+     13.5
+    ],
+    [
+     "Pizza tuna",
+     13.5
+    ],
+    [
+     "Pizza gorgonzola and walnuts",
+     13.5
+    ],
+    [
+     "Calzone",
+     13.5
+    ],
+    [
+     "Pizza mista",
+     13.5
+    ],
+    [
+     "Pizza Bella Emilia",
+     14.0
+    ],
+    [
+     "Penne Punto e Virgola (beef tips)",
+     14.5
+    ],
+    [
+     "Tagliatelle with salmon",
+     15.5
+    ],
+    [
+     "Pizza salmon",
+     15.5
+    ],
+    [
+     "Linguine with seafood",
+     16.0
+    ],
+    [
+     "Linguine with prawns",
+     16.0
+    ],
+    [
+     "Pizza Mare Chiaro (seafood)",
+     16.0
+    ],
+    [
+     "Pizza prawns",
+     16.0
+    ],
+    [
+     "Chicken breast with mushrooms",
+     17.9
+    ],
+    [
+     "Chicken diavola",
+     17.9
+    ],
+    [
+     "Grilled steak",
+     23.5
+    ],
+    [
+     "Steak pizzaiola",
+     24.5
+    ],
+    [
+     "Steak with green pepper",
+     24.5
+    ],
+    [
+     "Grilled salmon",
+     24.5
+    ],
+    [
+     "Pike-perch in white wine",
+     24.5
+    ],
+    [
+     "Grilled king prawns",
+     24.5
+    ],
+    [
+     "King prawns livornese",
+     25.5
+    ]
+   ]
+  },
+  {
+   "name": "Restaurant Bharat",
+   "kind": "indian",
+   "type": "Indian restaurant",
+   "district": "Kaulsdorf",
+   "address": "Cecilienplatz 3, 12619",
+   "lunch": false,
+   "community": false,
+   "median": 13.5,
+   "min": 11.0,
+   "max": 20.0,
+   "price": null,
+   "when": "Tue-Sun 12:00-22:00, Monday closed; lunch menus Tue-Fri 12:00-16:00 (not on public holidays)",
+   "url": "http://restaurant-bharat.de/",
+   "dishes": [
+    [
+     "Lamb jukhni (yogurt-saffron sauce)",
+     11.0
+    ],
+    [
+     "Lamb shahi korma",
+     11.0
+    ],
+    [
+     "Lamb madras",
+     11.0
+    ],
+    [
+     "Tofu with vegetables (vegan)",
+     11.5
+    ],
+    [
+     "Lamb moghlai",
+     11.5
+    ],
+    [
+     "Lamb kashmiri",
+     11.5
+    ],
+    [
+     "Lamb banglori",
+     11.5
+    ],
+    [
+     "Peas with spinach",
+     11.9
+    ],
+    [
+     "Potato with spinach",
+     11.9
+    ],
+    [
+     "Bharat mixed vegetables",
+     11.9
+    ],
+    [
+     "Potato and cauliflower",
+     11.9
+    ],
+    [
+     "Tofu with spinach (vegan)",
+     11.9
+    ],
+    [
+     "Aubergine curry",
+     12.0
+    ],
+    [
+     "Malai kofta (vegetable balls in cream sauce)",
+     12.0
+    ],
+    [
+     "Vegetable korma",
+     12.0
+    ],
+    [
+     "Bharat lamb",
+     12.0
+    ],
+    [
+     "Peas with paneer (Matter Panir)",
+     12.5
+    ],
+    [
+     "Spinach with paneer",
+     12.5
+    ],
+    [
+     "Tofu shahi (vegan)",
+     12.5
+    ],
+    [
+     "Chicken curry",
+     12.5
+    ],
+    [
+     "Shahi paneer",
+     13.0
+    ],
+    [
+     "Paneer jalfrezi",
+     13.0
+    ],
+    [
+     "Fish curry",
+     13.0
+    ],
+    [
+     "Vegetable biryani",
+     13.0
+    ],
+    [
+     "Mango paneer",
+     13.5
+    ],
+    [
+     "Butter paneer",
+     13.5
+    ],
+    [
+     "Chicken with vegetables",
+     13.5
+    ],
+    [
+     "Chicken with spinach",
+     13.5
+    ],
+    [
+     "Butter chicken",
+     13.5
+    ],
+    [
+     "Chicken madras",
+     13.5
+    ],
+    [
+     "Chicken vindaloo",
+     13.5
+    ],
+    [
+     "Chicken jalfrezi",
+     13.5
+    ],
+    [
+     "Chicken korma",
+     13.5
+    ],
+    [
+     "Chicken mango",
+     13.5
+    ],
+    [
+     "Chili chicken",
+     13.5
+    ],
+    [
+     "Chicken biryani",
+     13.5
+    ],
+    [
+     "Chicken moghlai",
+     14.0
+    ],
+    [
+     "Chicken mirch masala",
+     14.0
+    ],
+    [
+     "Chicken jukhni",
+     14.0
+    ],
+    [
+     "Fish masala",
+     14.0
+    ],
+    [
+     "Chicken kashmiri",
+     14.5
+    ],
+    [
+     "Lamb curry",
+     14.5
+    ],
+    [
+     "Fish vindaloo",
+     14.5
+    ],
+    [
+     "Tandoori chicken",
+     15.0
+    ],
+    [
+     "Fish tikka",
+     15.0
+    ],
+    [
+     "Lamb with vegetables",
+     15.5
+    ],
+    [
+     "Lamb biryani",
+     15.5
+    ],
+    [
+     "Chicken tikka",
+     16.0
+    ],
+    [
+     "Bharat fish special (fish and prawns)",
+     16.5
+    ],
+    [
+     "Duck curry",
+     16.5
+    ],
+    [
+     "Prawn curry",
+     17.0
+    ],
+    [
+     "Duck with vegetables",
+     17.0
+    ],
+    [
+     "Lamb tikka",
+     17.0
+    ],
+    [
+     "Prawn korma",
+     17.5
+    ],
+    [
+     "Prawn masala",
+     17.5
+    ],
+    [
+     "Bharat duck",
+     17.5
+    ],
+    [
+     "Duck kashmiri",
+     17.5
+    ],
+    [
+     "Duck jukhni",
+     17.5
+    ],
+    [
+     "Duck vindaloo",
+     17.5
+    ],
+    [
+     "Shahi duck",
+     17.5
+    ],
+    [
+     "Duck mango",
+     17.5
+    ],
+    [
+     "Duck madras",
+     17.5
+    ],
+    [
+     "Paneer tikka",
+     17.5
+    ],
+    [
+     "Prawn biryani",
+     18.0
+    ],
+    [
+     "Bharat mixed biryani",
+     18.0
+    ],
+    [
+     "Tandoori duck",
+     18.0
+    ],
+    [
+     "Duck tikka",
+     18.5
+    ],
+    [
+     "Bharat mixed grill",
+     19.0
+    ],
+    [
+     "Prawn tikka",
+     20.0
+    ]
+   ]
+  },
+  {
+   "name": "TOMASA Lichterfelde",
+   "kind": "cafe",
+   "type": "Café-restaurant (international)",
+   "district": "Lichterfelde",
+   "address": "Bäkestraße 15, 12207",
+   "lunch": true,
+   "community": false,
+   "median": 13.5,
+   "min": 13.0,
+   "max": 14.0,
+   "price": null,
+   "when": "Lunch menu Mon–Fri 12:00–15:00 (not weekends or public holidays). Open daily 9:00–23:00; breakfast until 15:00.",
+   "url": "https://cdn.sanity.io/files/m3jiamzm/production/55f1f152eecc14f0498fdb4b361a46e8f3c26ca8.pdf"
+  },
+  {
+   "name": "YamYam",
+   "kind": "japanese",
+   "type": "Korean",
+   "district": "Mitte",
+   "address": "Alte Schönhauser Straße 6, 10119",
+   "lunch": true,
+   "community": false,
+   "median": 13.5,
+   "min": 13.5,
+   "max": 13.5,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–14:30. Open Mon–Thu 12:00–23:00, Fri–Sat 12:00–23:30, Sun 13:00–22:30.",
+   "url": "https://www.yamyam-berlin.de/menue.pdf"
+  },
+  {
+   "name": "Emira",
+   "kind": "vietnamese",
+   "type": "Vegan Vietnamese and vegan sushi restaurant",
+   "district": "Prenzlauer Berg",
+   "address": "Schönhauser Allee 72A, 10437 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 13.7,
+   "min": 12.0,
+   "max": 14.5,
+   "price": null,
+   "when": "Mon–Sun 12:00–23:00",
+   "url": "https://www.emira-restaurant.de/_files/ugd/0869bb_e716af05264540f49ace91a2def3eb93.pdf",
+   "dishes": [
+    [
+     "Rice noodles with lemongrass-chilli tofu",
+     12.0
+    ],
+    [
+     "Pho (vegan)",
+     12.5
+    ],
+    [
+     "Rice noodles with betel-leaf rolls",
+     12.5
+    ],
+    [
+     "Braised tofu in a clay pot (kho to)",
+     12.9
+    ],
+    [
+     "'Red light' red curry with tofu and seitan in a clay pot, rice",
+     12.9
+    ],
+    [
+     "Fried udon",
+     12.9
+    ],
+    [
+     "Stir-fried flat rice noodles",
+     12.9
+    ],
+    [
+     "'Bite my rice' marinated tofu with gochujang sauce and rice",
+     13.5
+    ],
+    [
+     "'Pimp your bowl' teriyaki udon bowl",
+     13.9
+    ],
+    [
+     "Tin don rice bowl",
+     13.9
+    ],
+    [
+     "Kheo bowl with marinated vegan soy meat",
+     13.9
+    ],
+    [
+     "Buddha bowl",
+     13.9
+    ],
+    [
+     "Yakii bowl",
+     13.9
+    ],
+    [
+     "Miso ramen with vegan chicken",
+     14.5
+    ],
+    [
+     "Tantanmen with spicy soy mince",
+     14.5
+    ],
+    [
+     "Curry ramen",
+     14.5
+    ]
+   ]
+  },
+  {
+   "name": "Greek Food Olympia",
+   "kind": "mideast",
+   "type": "Greek restaurant",
+   "district": "Adlershof",
+   "address": "Rudower Chaussee 5a, 12489",
+   "lunch": true,
+   "community": false,
+   "median": 13.9,
+   "min": 13.9,
+   "max": 13.9,
+   "price": null,
+   "when": "Restaurant Mon-Fri 11:45-23:00, Sat, Sun and public holidays 12:30-23:00; business lunch Mon-Thu 11:45-14:30",
+   "url": "https://greekfoodolympia.de/wp-content/uploads/2026/05/Mittagskarte.pdf"
+  },
+  {
+   "name": "Saigon Com Nieu",
+   "kind": "vietnamese",
+   "type": "Vietnamese restaurant (pho, bún, clay pots, curries)",
+   "district": "Schöneberg",
+   "address": "Bülowstraße 9, 10783 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 13.9,
+   "min": 12.9,
+   "max": 16.9,
+   "price": null,
+   "when": "Daily 12:00–23:00; business lunch Monday to Friday 12:00–17:00",
+   "url": "https://saigoncomnieu.com/wp-content/uploads/2026/09/menu-tages.pdf",
+   "dishes": [
+    [
+     "Bún with fried tofu",
+     12.9
+    ],
+    [
+     "Stir-fried rice noodles with chicken",
+     13.5
+    ],
+    [
+     "Stir-fried egg noodles with chicken",
+     13.5
+    ],
+    [
+     "Egg fried rice with chicken",
+     13.5
+    ],
+    [
+     "Vegetarian sizzling crêpe with tofu and mushrooms",
+     13.9
+    ],
+    [
+     "Pho noodle soup with chicken",
+     13.9
+    ],
+    [
+     "Hủ tiếu Nam Vang rice noodle soup with pork and prawns",
+     13.9
+    ],
+    [
+     "Bún with Saigon spring rolls",
+     13.9
+    ],
+    [
+     "Red coconut curry with chicken",
+     13.9
+    ],
+    [
+     "Peanut sauce with chicken and vegetables",
+     13.9
+    ],
+    [
+     "Lemongrass-chilli wok with chicken",
+     13.9
+    ],
+    [
+     "Vegetables in dark soy sauce with chicken",
+     13.9
+    ],
+    [
+     "Clay-pot chicken with lemongrass and chilli",
+     13.9
+    ],
+    [
+     "Clay-pot chicken with ginger",
+     13.9
+    ],
+    [
+     "Saigon sizzling crêpe with pork and prawns",
+     14.9
+    ],
+    [
+     "Bún bò Huế spicy beef noodle soup",
+     14.9
+    ],
+    [
+     "Bún bò Nam Bộ (beef noodle salad bowl)",
+     14.9
+    ],
+    [
+     "Bún with beef in betel leaves",
+     14.9
+    ],
+    [
+     "Clay-pot caramelised basa fish",
+     14.9
+    ],
+    [
+     "Clay-pot pork belly with quail eggs (thịt kho tàu)",
+     14.9
+    ],
+    [
+     "Dry hủ tiếu noodles with pork and prawns",
+     15.9
+    ],
+    [
+     "Clay-pot salmon with ginger",
+     15.9
+    ],
+    [
+     "Seafood sizzling crêpe (bánh xèo)",
+     16.9
+    ],
+    [
+     "Thick noodle soup with crab and prawns (bánh canh)",
+     16.9
+    ],
+    [
+     "Bún with grilled pork belly and spring rolls",
+     16.9
+    ]
+   ]
+  },
+  {
+   "name": "Vegan Garden",
+   "kind": "vietnamese",
+   "type": "Vegan Vietnamese restaurant",
+   "district": "Friedrichshain",
+   "address": "Frankfurter Allee 21, 10247 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 13.9,
+   "min": 12.9,
+   "max": 14.9,
+   "price": null,
+   "when": "Tue–Sun 12:00–22:00 (kitchen until 21:30); closed Monday",
+   "url": "https://vegan-garden.berlin/menu/Druck_Speisekarte_VeganGarden.pdf",
+   "dishes": [
+    [
+     "Pho (rice noodle soup), tofu",
+     12.9
+    ],
+    [
+     "Udon noodle soup with mushrooms, vegan chicken and tofu",
+     12.9
+    ],
+    [
+     "Rice noodle bowl with grilled betel-leaf rolls",
+     13.9
+    ],
+    [
+     "Rice noodle bowl with crispy spring rolls",
+     13.9
+    ],
+    [
+     "Rice noodle bowl with spicy vegan lemongrass-chilli chicken",
+     13.9
+    ],
+    [
+     "Rice noodle bowl with fried vegan beef strips, southern style",
+     13.9
+    ],
+    [
+     "Rice bowl with purple fragrant rice",
+     13.9
+    ],
+    [
+     "Fried rice with mushrooms, vegetables and tofu",
+     13.9
+    ],
+    [
+     "Hue-style spicy rice noodle soup",
+     13.9
+    ],
+    [
+     "Thai-style sour rice noodle soup",
+     13.9
+    ],
+    [
+     "Vegan Garden special herbal noodle soup",
+     13.9
+    ],
+    [
+     "Red curry with vegetables and tofu, purple rice",
+     13.9
+    ],
+    [
+     "Golden coconut curry with tofu, sweet potato and taro, purple rice",
+     13.9
+    ],
+    [
+     "Vegetables in peanut sauce with tofu, purple rice",
+     13.9
+    ],
+    [
+     "Fried pak choi with mushrooms and tofu in pepper sauce, purple rice",
+     13.9
+    ],
+    [
+     "Spicy lemongrass-chilli vegetables with tofu, purple rice",
+     13.9
+    ],
+    [
+     "Clay pot: mushrooms braised in green-pepper sauce",
+     13.9
+    ],
+    [
+     "Clay pot: king oyster mushrooms braised in soy sauce",
+     13.9
+    ],
+    [
+     "Clay pot: 'four treasures' in fermented-tofu sauce",
+     13.9
+    ],
+    [
+     "Clay pot: Vietnamese garden ragout",
+     13.9
+    ],
+    [
+     "Signature rice noodle bowl (betel-leaf rolls, spring roll, vegan chicken and shrimp)",
+     14.9
+    ],
+    [
+     "Fried flat rice noodles with tofu, seitan and vegetables",
+     14.9
+    ],
+    [
+     "Fried udon noodles with tofu, seitan and vegetables",
+     14.9
+    ]
+   ]
+  },
+  {
+   "name": "Belmundo",
+   "kind": "german",
+   "type": "German café and wine bar with a changing hot menu",
+   "district": "Schöneberg",
+   "address": "Winterfeldtstraße 36, 10781 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.0,
+   "min": 12.5,
+   "max": 16.5,
+   "price": null,
+   "when": "Kitchen Tuesday to Friday 11:00–21:00, Saturday 11:00–19:00, Sunday 13:00–19:00; closed Monday",
+   "url": "https://das-belmundo.com/pdf/wochenkarte.pdf",
+   "dishes": [
+    [
+     "Eggs in mustard sauce with mashed potatoes and beetroot",
+     12.5
+    ],
+    [
+     "Königsberg meatballs in caper sauce with boiled potatoes and beetroot",
+     13.0
+    ],
+    [
+     "Pumpkin gnocchi with sage butter and mountain cheese",
+     13.0
+    ],
+    [
+     "Ratatouille with raclette potatoes",
+     13.5
+    ],
+    [
+     "Chicken fricassee with asparagus, peas, mushrooms and basmati rice",
+     14.0
+    ],
+    [
+     "Beef goulash with porcini and hazelnut Spätzle",
+     15.5
+    ],
+    [
+     "Beef roulade with cherry red cabbage and mashed potatoes",
+     15.5
+    ],
+    [
+     "Redfish fillet with cucumber potato salad",
+     15.5
+    ],
+    [
+     "Kale with smoked sausage or smoked pork loin and fried potatoes",
+     16.5
+    ]
+   ]
+  },
+  {
+   "name": "Block House (lunch time)",
+   "kind": "other",
+   "type": "Steakhouse chain, weekday lunch",
+   "district": "Mitte / Friedrichshain / Tiergarten",
+   "address": "Friedrichstraße 100, 10117; Karl-Liebknecht-Straße 7, 10178; Karl-Marx-Allee 91, 10243; Budapester Straße 42–50, 10787 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 14.0,
+   "min": 14.0,
+   "max": 15.0,
+   "price": null,
+   "when": "Lunch Mon–Fri 12:00–15:00, while stocks last",
+   "url": "https://www.block-house.de/speisekarte/lunch-time/"
+  },
+  {
+   "name": "Gran Casino",
+   "kind": "italian",
+   "type": "Italian pizzeria (wood-fired Neapolitan pizza, pasta)",
+   "district": "Neukölln",
+   "address": "Weserstraße 208, 12047",
+   "lunch": false,
+   "community": false,
+   "median": 14.0,
+   "min": 9.0,
+   "max": 17.0,
+   "price": null,
+   "when": "Daily 12:00–24:00, kitchen 12:00–23:00.",
+   "url": "https://gran-casino.de/wp-content/uploads/2026/06/202606_Gran-Casino-Speisekarte.pdf",
+   "dishes": [
+    [
+     "Pizza marinara (vegan)",
+     9.0
+    ],
+    [
+     "Linguine with garlic, chili and olive oil",
+     10.5
+    ],
+    [
+     "Pizza margherita",
+     11.0
+    ],
+    [
+     "Linguine with tomato and basil",
+     11.5
+    ],
+    [
+     "Pizza salami",
+     12.0
+    ],
+    [
+     "Pizza funghi",
+     12.0
+    ],
+    [
+     "Pizza leggera (potato, rosemary, artichokes; vegan)",
+     12.5
+    ],
+    [
+     "Pizza spianata (spicy salami)",
+     13.0
+    ],
+    [
+     "Linguine alla sorrentina (tomato, buffalo mozzarella)",
+     13.5
+    ],
+    [
+     "Pizza rucola",
+     13.5
+    ],
+    [
+     "Linguine alla puttanesca",
+     14.0
+    ],
+    [
+     "Lasagne bolognese from the wood oven",
+     14.0
+    ],
+    [
+     "Pizza Napoli (anchovies, olives, capers)",
+     14.0
+    ],
+    [
+     "Spinach-ricotta ravioli in sage butter",
+     14.5
+    ],
+    [
+     "Pizza regina (extra buffalo mozzarella)",
+     14.5
+    ],
+    [
+     "Pizza originale (fresh tomato, scamorza, marjoram)",
+     14.5
+    ],
+    [
+     "Pizza diavola (no tomato, spicy salami)",
+     14.5
+    ],
+    [
+     "Pizza ortolana (grilled vegetables)",
+     14.5
+    ],
+    [
+     "Home-made pappardelle with beef ragù",
+     15.0
+    ],
+    [
+     "Tagliatelle carbonara",
+     15.5
+    ],
+    [
+     "Pizza Parma (prosciutto, rocket, parmesan)",
+     15.5
+    ],
+    [
+     "Pizza with salsiccia and friarielli",
+     15.5
+    ],
+    [
+     "Pizza tonno",
+     15.5
+    ],
+    [
+     "Calzone with escarole, olives, capers and anchovies",
+     16.5
+    ],
+    [
+     "Pizza with a whole burrata",
+     17.0
+    ]
+   ]
+  },
+  {
+   "name": "Ristorante Roma (Bundesplatz)",
+   "kind": "italian",
+   "type": "Italian restaurant (pizza, pasta)",
+   "district": "Wilmersdorf",
+   "address": "Bundesplatz 8, 10715 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.0,
+   "min": 9.5,
+   "max": 23.5,
+   "price": null,
+   "when": "Lunch menu Monday to Saturday until 16:00 (not public holidays); Italian buffet Sunday 12:00–16:00",
+   "url": "https://www.roma-bundesplatz.de/Ristorante-Roma-Speisekarte.pdf",
+   "dishes": [
+    [
+     "Spaghetti Sicilia (cherry tomatoes, garlic, chilli)",
+     9.5
+    ],
+    [
+     "Pizza mediterranea",
+     10.0
+    ],
+    [
+     "Pizza caprese (pizza bread with mozzarella)",
+     10.0
+    ],
+    [
+     "Spaghetti carbonara",
+     10.5
+    ],
+    [
+     "Pizza vegetables",
+     10.5
+    ],
+    [
+     "Penne with vegetables",
+     11.0
+    ],
+    [
+     "Lasagne",
+     11.5
+    ],
+    [
+     "Tortellini with ham cream sauce",
+     11.5
+    ],
+    [
+     "Pizza tuna",
+     11.5
+    ],
+    [
+     "Pizza Roma",
+     11.5
+    ],
+    [
+     "Pizza Italia (buffalo mozzarella)",
+     11.5
+    ],
+    [
+     "Spaghetti Rossini (chicken, mushrooms, cognac cream)",
+     12.0
+    ],
+    [
+     "Penne primavera (chicken)",
+     12.0
+    ],
+    [
+     "Pizza diavola",
+     12.5
+    ],
+    [
+     "Pizza Giotto (speck, gorgonzola)",
+     12.5
+    ],
+    [
+     "Spaghetti Roma (beef, onions, tomato cream)",
+     13.0
+    ],
+    [
+     "Linguine with dried tomatoes and sheep's cheese",
+     13.0
+    ],
+    [
+     "Pizza rustica",
+     13.0
+    ],
+    [
+     "Risotto milanese with mushrooms",
+     13.5
+    ],
+    [
+     "Pizza salsiccia",
+     13.5
+    ],
+    [
+     "Pizza seafood",
+     14.0
+    ],
+    [
+     "Pizza salmon",
+     14.0
+    ],
+    [
+     "Pizza prawns",
+     14.0
+    ],
+    [
+     "Pizza 5 stagioni",
+     14.0
+    ],
+    [
+     "Seafood risotto",
+     14.5
+    ],
+    [
+     "Pork schnitzel Viennese style",
+     14.5
+    ],
+    [
+     "Chicken strips with vegetables (Pollo ortolana)",
+     14.5
+    ],
+    [
+     "Grilled chicken breast",
+     14.5
+    ],
+    [
+     "Fried squid rings",
+     14.5
+    ],
+    [
+     "Linguine with octopus",
+     15.0
+    ],
+    [
+     "Linguine with prawns",
+     15.0
+    ],
+    [
+     "Linguine with salmon",
+     15.0
+    ],
+    [
+     "Pork schnitzel bolognese, baked with ham and cheese",
+     16.5
+    ],
+    [
+     "Pork medallions Michelangelo",
+     17.5
+    ],
+    [
+     "Pork medallions with gorgonzola",
+     17.5
+    ],
+    [
+     "Saltimbocca alla romana",
+     17.5
+    ],
+    [
+     "Mixed grill for one",
+     18.5
+    ],
+    [
+     "Calf's liver in sage butter",
+     18.5
+    ],
+    [
+     "Pike-perch in lobster cream",
+     18.5
+    ],
+    [
+     "Grilled king prawns",
+     21.5
+    ],
+    [
+     "Grilled salmon",
+     21.5
+    ],
+    [
+     "Grilled rump steak",
+     22.5
+    ],
+    [
+     "Rump steak with rosemary",
+     23.5
+    ],
+    [
+     "Rump steak with onions",
+     23.5
+    ],
+    [
+     "Grilled rack of lamb",
+     23.5
+    ]
+   ]
+  },
+  {
+   "name": "Saravanaa Bhavan",
+   "kind": "indian",
+   "type": "South Indian vegetarian restaurant (dosas, curries, Indo-Chinese)",
+   "district": "Tiergarten",
+   "address": "Potsdamer Platz 5, 10785 Berlin (second branch: St. Wolfgang-Straße 4, 10178 Berlin)",
+   "lunch": false,
+   "community": false,
+   "median": 14.0,
+   "min": 11.0,
+   "max": 21.5,
+   "price": null,
+   "when": "Potsdamer Platz: Mon–Fri 9:00–22:00, Sat–Sun 9:00–22:30",
+   "url": "https://www.saravanaabhavan-berlin.de/speisekarte/",
+   "dishes": [
+    [
+     "Bisibelebath (spiced lentil rice)",
+     11.0
+    ],
+    [
+     "Bagalabath (yoghurt rice)",
+     11.0
+    ],
+    [
+     "Mixed vegetable parotta",
+     11.0
+    ],
+    [
+     "Plain Uthappam",
+     11.5
+    ],
+    [
+     "Plain Dosa",
+     12.0
+    ],
+    [
+     "Special rice of the day",
+     12.0
+    ],
+    [
+     "Chole bhature (chickpea curry with fried bread)",
+     12.0
+    ],
+    [
+     "Onion Uthappam",
+     12.5
+    ],
+    [
+     "Vegetable Pulao",
+     12.5
+    ],
+    [
+     "Masala Dosa",
+     13.0
+    ],
+    [
+     "Milagaipodi Dosa",
+     13.0
+    ],
+    [
+     "Rava Dosa",
+     13.0
+    ],
+    [
+     "Vegetable Uthappam",
+     13.0
+    ],
+    [
+     "Onion & Chilli Uthappam",
+     13.0
+    ],
+    [
+     "Tomato & Onion Uthappam",
+     13.0
+    ],
+    [
+     "Vegetable Fried Rice",
+     13.0
+    ],
+    [
+     "Vegetable Noodles",
+     13.0
+    ],
+    [
+     "Cauliflower Manchurian",
+     13.0
+    ],
+    [
+     "Mysore Dosa",
+     13.3
+    ],
+    [
+     "Dal Butter Fry (curry)",
+     13.3
+    ],
+    [
+     "Ghee Roast",
+     13.5
+    ],
+    [
+     "Paper Roast",
+     13.5
+    ],
+    [
+     "Onion Rava Dosa",
+     13.5
+    ],
+    [
+     "Tomato, Onion & Chilli Uthappam",
+     13.5
+    ],
+    [
+     "Szechwan Fried Rice",
+     13.5
+    ],
+    [
+     "Hakka Fried Rice",
+     13.5
+    ],
+    [
+     "Szechwan Noodles",
+     13.5
+    ],
+    [
+     "Mushroom Manchurian",
+     13.5
+    ],
+    [
+     "Babycorn Manchurian",
+     13.5
+    ],
+    [
+     "Aloo Gobi (curry)",
+     13.5
+    ],
+    [
+     "Aloo Capsicum (curry)",
+     13.5
+    ],
+    [
+     "Plain Palak (curry)",
+     13.5
+    ],
+    [
+     "Vegetable Curry (curry)",
+     13.5
+    ],
+    [
+     "Vegetable Butter Masala (curry)",
+     13.5
+    ],
+    [
+     "Gobi Butter Masala (curry)",
+     13.5
+    ],
+    [
+     "Channa Masala (curry)",
+     13.5
+    ],
+    [
+     "Dal Makhani (curry)",
+     13.5
+    ],
+    [
+     "Paneer Pulao",
+     13.5
+    ],
+    [
+     "Cheese Dosa",
+     14.0
+    ],
+    [
+     "Milagaipodi Masala Dosa",
+     14.0
+    ],
+    [
+     "Rava Masala Dosa",
+     14.0
+    ],
+    [
+     "Ghee Onion Rava Dosa",
+     14.0
+    ],
+    [
+     "Chilly Baby Corn",
+     14.0
+    ],
+    [
+     "Kadai Vegetable (curry)",
+     14.0
+    ],
+    [
+     "Kadai Gobi (curry)",
+     14.0
+    ],
+    [
+     "Mushroom Rogan Josh (curry)",
+     14.0
+    ],
+    [
+     "Baingan Bartha (curry)",
+     14.0
+    ],
+    [
+     "Vegetable Briyani",
+     14.0
+    ],
+    [
+     "Paneer Fried Rice",
+     14.2
+    ],
+    [
+     "Mysore Masala Dosa",
+     14.3
+    ],
+    [
+     "Mushroom Briyani",
+     14.3
+    ],
+    [
+     "Paneer Manchurian",
+     14.4
+    ],
+    [
+     "Ghee Roast Masala",
+     14.5
+    ],
+    [
+     "Paper Roast Masala",
+     14.5
+    ],
+    [
+     "Onion Rava Masala Dosa",
+     14.5
+    ],
+    [
+     "Ghee Rava Masala Dosa",
+     14.5
+    ],
+    [
+     "Palak Paneer (curry)",
+     14.5
+    ],
+    [
+     "Paneer Butter Masala (curry)",
+     14.5
+    ],
+    [
+     "Mutter Paneer (curry)",
+     14.5
+    ],
+    [
+     "Kadai Paneer (curry)",
+     14.5
+    ],
+    [
+     "Kadai Paneer Punjabi (curry)",
+     14.5
+    ],
+    [
+     "Vegetable Kola Puri (curry)",
+     14.5
+    ],
+    [
+     "Paneer Briyani",
+     14.8
+    ],
+    [
+     "Cheese Masala Dosa",
+     15.0
+    ],
+    [
+     "Paneer Dosa",
+     15.0
+    ],
+    [
+     "Ghee Onion Rava Masala Dosa",
+     15.0
+    ],
+    [
+     "Podi Kara Dosa",
+     15.0
+    ],
+    [
+     "Cheese Kara Dosa",
+     15.0
+    ],
+    [
+     "Chilly Paneer",
+     15.0
+    ],
+    [
+     "Onion Rava Kara Masala Dosa",
+     15.5
+    ],
+    [
+     "Chettinad Spicy Masala Cheese Dosa",
+     16.0
+    ],
+    [
+     "Paneer Butter Cheese Masala Dosa",
+     16.0
+    ],
+    [
+     "Szechwan Mushroom Cheese Dosa",
+     16.0
+    ],
+    [
+     "Paneer Mushroom Cheese Dosa",
+     16.0
+    ],
+    [
+     "Paneer Baby Corn Cheese Dosa",
+     16.0
+    ],
+    [
+     "Palak Mushroom Cheese Dosa",
+     16.0
+    ],
+    [
+     "Baby Corn Chilly Cheese Dosa",
+     16.0
+    ],
+    [
+     "Mushroom Chilly Cheese Dosa",
+     16.0
+    ],
+    [
+     "Palak Paneer Cheese Dosa",
+     16.0
+    ],
+    [
+     "Mini meals (small thali)",
+     16.0
+    ],
+    [
+     "Saravanaa special meals (South Indian thali)",
+     21.5
+    ],
+    [
+     "North Indian thali",
+     21.5
+    ]
+   ]
+  },
+  {
+   "name": "Thai Aroma",
+   "kind": "thai",
+   "type": "Thai / Vietnamese",
+   "district": "Prenzlauer Berg",
+   "address": "Dunckerstraße 18, 10437",
+   "lunch": false,
+   "community": false,
+   "median": 14.0,
+   "min": 13.0,
+   "max": 17.0,
+   "price": null,
+   "when": "Daily 12:00–22:00",
+   "url": "https://thaiaroma.de/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Tofu in red curry with coconut milk and vegetables",
+     13.0
+    ],
+    [
+     "Tofu in peanut sauce with coconut milk and vegetables",
+     13.0
+    ],
+    [
+     "Chicken in red curry with coconut milk and vegetables",
+     13.0
+    ],
+    [
+     "Chicken in peanut sauce with coconut milk and vegetables",
+     13.0
+    ],
+    [
+     "Chicken massaman curry",
+     13.0
+    ],
+    [
+     "Pad Thai with chicken",
+     13.0
+    ],
+    [
+     "Large rice-noodle soup with chicken",
+     13.0
+    ],
+    [
+     "Spiced mince rolled in betel leaves with rice noodles and salad",
+     13.0
+    ],
+    [
+     "Lemongrass and Thai basil beef with rice noodles and salad",
+     13.0
+    ],
+    [
+     "Crispy tofu with vegetables and rice in mango-coconut sauce (vegan)",
+     13.0
+    ],
+    [
+     "Vegan green curry with tofu, vegetables and rice",
+     13.0
+    ],
+    [
+     "Lemongrass and basil fried tofu with rice noodles and salad (vegan)",
+     13.0
+    ],
+    [
+     "Green Chicken: crispy chicken breast in green curry",
+     14.0
+    ],
+    [
+     "Beef in red curry",
+     14.0
+    ],
+    [
+     "Beef with vegetables in garlic-chili sauce",
+     14.0
+    ],
+    [
+     "Spicy papaya salad with rice and tofu in coconut-peanut sauce (vegan)",
+     14.0
+    ],
+    [
+     "Golden Autumn: beef braised in coconut milk with sweet potato and pumpkin, rice",
+     15.0
+    ],
+    [
+     "Papaya-Sate: spicy papaya salad with 4 chicken skewers, peanut sauce and rice",
+     15.0
+    ],
+    [
+     "Thai water spinach with beef, garlic sauce and rice",
+     15.0
+    ],
+    [
+     "Duck Special: crispy duck on salad with rice and two sauces",
+     15.5
+    ],
+    [
+     "Duck Mango: crispy duck in mango-coconut sauce with vegetables",
+     15.5
+    ],
+    [
+     "Sommerlied: crispy duck on salad with rice and teriyaki sauce",
+     15.5
+    ],
+    [
+     "Crispy duck in red curry",
+     15.5
+    ],
+    [
+     "Crispy duck in peanut sauce",
+     15.5
+    ],
+    [
+     "King prawns in red curry",
+     15.5
+    ],
+    [
+     "King prawns with vegetables in garlic-chili sauce",
+     15.5
+    ],
+    [
+     "Pad Thai with crispy duck",
+     15.5
+    ],
+    [
+     "Pad Thai with king prawns",
+     15.5
+    ],
+    [
+     "Day Dream: crispy duck on spicy papaya salad, peanut sauce, sweet potato fries",
+     17.0
+    ],
+    [
+     "Salmon fillet in red curry or garlic-chili sauce",
+     17.0
+    ]
+   ]
+  },
+  {
+   "name": "China-Restaurant Sun Wah",
+   "kind": "chinese",
+   "type": "Chinese restaurant",
+   "district": "Tegel",
+   "address": "Alt-Tegel 4, 13507",
+   "lunch": false,
+   "community": false,
+   "median": 14.2,
+   "min": 9.3,
+   "max": 22.0,
+   "price": null,
+   "when": "Wed–Sun 11:30–22:00 (kitchen until 21:00); closed Mon–Tue",
+   "url": "https://cdn.website.dish.co/media/e3/e3/10225820/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Fried bean sprouts (vegetarian)",
+     9.3
+    ],
+    [
+     "Vegetable curry",
+     9.8
+    ],
+    [
+     "Morels with glass noodles and bean sprouts",
+     9.8
+    ],
+    [
+     "Vegetable chop suey",
+     9.8
+    ],
+    [
+     "Fried rice with pork",
+     10.5
+    ],
+    [
+     "Fried rice with chicken",
+     10.5
+    ],
+    [
+     "Fried noodles with chicken and vegetables",
+     10.7
+    ],
+    [
+     "Vegetable omelette",
+     11.0
+    ],
+    [
+     "Fried curry rice with beef",
+     11.5
+    ],
+    [
+     "Tofu with celery and vegetables",
+     11.5
+    ],
+    [
+     "Tofu with morels, glass noodles and bean sprouts",
+     11.5
+    ],
+    [
+     "Fried noodles with beef and vegetables",
+     12.0
+    ],
+    [
+     "Fried tofu with vegetables, sweet-and-sour",
+     12.0
+    ],
+    [
+     "Pork chop suey",
+     12.2
+    ],
+    [
+     "Chicken chop suey",
+     12.2
+    ],
+    [
+     "Tofu in Thai green curry",
+     12.5
+    ],
+    [
+     "Nasi goreng (fried rice with pork, chicken, shrimps)",
+     12.8
+    ],
+    [
+     "Fried rice with twice-fried chicken, onion and pineapple",
+     12.8
+    ],
+    [
+     "Chicken liver with onions",
+     12.8
+    ],
+    [
+     "Chicken with vegetables in pepper sauce",
+     12.8
+    ],
+    [
+     "Bami goreng",
+     13.0
+    ],
+    [
+     "China pan: fried glass noodles with pork, chicken, shrimps",
+     13.0
+    ],
+    [
+     "Duck chop suey",
+     13.0
+    ],
+    [
+     "Duck with bean sprouts",
+     13.0
+    ],
+    [
+     "Omelette with chicken and vegetables",
+     13.0
+    ],
+    [
+     "Pork with mushrooms and bamboo",
+     13.2
+    ],
+    [
+     "Pork curry",
+     13.2
+    ],
+    [
+     "Pork with morels and glass noodles",
+     13.2
+    ],
+    [
+     "Fried pork with vegetables, sweet-and-sour sauce",
+     13.2
+    ],
+    [
+     "Pork with celery and vegetables",
+     13.2
+    ],
+    [
+     "Chicken with celery and vegetables",
+     13.2
+    ],
+    [
+     "Chicken with mushrooms and bamboo",
+     13.2
+    ],
+    [
+     "Chicken curry",
+     13.2
+    ],
+    [
+     "Chicken with peppers, bamboo and black beans",
+     13.2
+    ],
+    [
+     "Chicken with morels, bamboo and glass noodles",
+     13.2
+    ],
+    [
+     "Pork with peppers, bamboo and black beans",
+     13.5
+    ],
+    [
+     "Beef chop suey",
+     13.5
+    ],
+    [
+     "Duck with vegetables in pepper sauce",
+     13.5
+    ],
+    [
+     "Pork with asparagus and mushrooms",
+     13.8
+    ],
+    [
+     "Chicken with asparagus and mushrooms",
+     13.8
+    ],
+    [
+     "Canton chicken: breaded chicken breast, sweet-and-sour sauce",
+     13.8
+    ],
+    [
+     "Fish fillet with vegetables in pepper sauce",
+     13.9
+    ],
+    [
+     "Fish fillet curry",
+     13.9
+    ],
+    [
+     "Duck with peppers, bamboo and black beans",
+     14.0
+    ],
+    [
+     "Duck with asparagus and mushrooms",
+     14.0
+    ],
+    [
+     "Duck with morels and bamboo",
+     14.0
+    ],
+    [
+     "House-style twice-fried pork",
+     14.2
+    ],
+    [
+     "House-style twice-fried chicken",
+     14.2
+    ],
+    [
+     "Breaded fish fillet with vegetables",
+     14.3
+    ],
+    [
+     "Beef with mushrooms and bamboo",
+     14.5
+    ],
+    [
+     "Beef with onions",
+     14.5
+    ],
+    [
+     "Beef curry",
+     14.5
+    ],
+    [
+     "Beef with celery and vegetables",
+     14.5
+    ],
+    [
+     "Duck with pineapple and cashews, sweet-and-sour",
+     14.5
+    ],
+    [
+     "Chicken with vegetables and cashews",
+     14.8
+    ],
+    [
+     "Beef with peppers, bamboo and black beans",
+     15.0
+    ],
+    [
+     "Beef with asparagus and mushrooms",
+     15.0
+    ],
+    [
+     "Beef with white cabbage and bamboo in pepper sauce",
+     15.0
+    ],
+    [
+     "Chicken in Thai green curry with coconut milk",
+     15.2
+    ],
+    [
+     "House-style twice-fried beef",
+     15.5
+    ],
+    [
+     "Sukiyaki beef with glass noodles",
+     15.5
+    ],
+    [
+     "Three meats twice-fried, house style",
+     15.9
+    ],
+    [
+     "Beef with vegetables and cashews",
+     16.0
+    ],
+    [
+     "House fried noodles with pork, chicken, king prawns",
+     16.8
+    ],
+    [
+     "Noodle soup pot with pork, chicken, king prawns",
+     16.8
+    ],
+    [
+     "Chow sam sing: chicken, pork, king prawns and vegetables",
+     16.8
+    ],
+    [
+     "Fried rice with king prawns",
+     17.2
+    ],
+    [
+     "Pork with king prawns, Chinese mushrooms and bamboo",
+     17.2
+    ],
+    [
+     "Chicken with king prawns, Chinese mushrooms and bamboo",
+     17.2
+    ],
+    [
+     "Fried noodles with king prawns",
+     17.5
+    ],
+    [
+     "Crispy duck with bean sprouts",
+     17.5
+    ],
+    [
+     "Shanghai duck: crispy duck with vegetables",
+     17.5
+    ],
+    [
+     "Canton duck: breaded duck with vegetables",
+     17.5
+    ],
+    [
+     "Crispy duck with pineapple, sweet-and-sour",
+     17.5
+    ],
+    [
+     "King prawn chop suey",
+     17.5
+    ],
+    [
+     "Crispy duck with vegetables in pepper sauce",
+     17.8
+    ],
+    [
+     "Crispy duck with mushrooms and bamboo",
+     17.8
+    ],
+    [
+     "Crispy duck with morels and bamboo",
+     17.8
+    ],
+    [
+     "Crispy duck with peppers, bamboo and black beans",
+     18.0
+    ],
+    [
+     "Crispy duck with asparagus and mushrooms",
+     18.0
+    ],
+    [
+     "King prawns with mushrooms and bamboo",
+     18.0
+    ],
+    [
+     "King prawn curry",
+     18.0
+    ],
+    [
+     "King prawns with vegetables in oyster sauce",
+     18.0
+    ],
+    [
+     "King prawns with vegetables in pepper sauce",
+     18.0
+    ],
+    [
+     "King prawns with duck and mushrooms",
+     18.0
+    ],
+    [
+     "Beef with king prawns, Chinese mushrooms and bamboo",
+     18.5
+    ],
+    [
+     "Hong Kong duck with oyster sauce",
+     18.5
+    ],
+    [
+     "Crispy duck with vegetables and cashews",
+     18.5
+    ],
+    [
+     "King prawns with peppers, bamboo and black beans",
+     18.5
+    ],
+    [
+     "Crispy duck in orange sauce",
+     18.9
+    ],
+    [
+     "Crispy duck in Thai green curry",
+     18.9
+    ],
+    [
+     "Fried king prawns with vegetables, sweet-and-sour",
+     19.0
+    ],
+    [
+     "King prawns with vegetables and cashews",
+     19.5
+    ],
+    [
+     "King prawns with Chinese mushrooms and bamboo",
+     19.5
+    ],
+    [
+     "Crispy duck with mushrooms and fried king prawns",
+     22.0
+    ]
+   ]
+  },
+  {
+   "name": "Blumental",
+   "kind": "cafe",
+   "type": "Vegan-vegetarian café-restaurant (brunch & dinner)",
+   "district": "Mitte",
+   "address": "Engeldamm 64, 10179",
+   "lunch": false,
+   "community": false,
+   "median": 14.4,
+   "min": 12.9,
+   "max": 17.0,
+   "price": null,
+   "when": "Mon, Tue, Sun 10:00–17:00; Wed–Sat 10:00–17:00 and 18:00–22:00 (these dishes: Wed–Sat evenings)",
+   "url": "https://blumental-berlin.de/wp-content/uploads/2026/08/260720_BT_Dinner-E.pdf",
+   "dishes": [
+    [
+     "Blumi's baked cauliflower with tahini sauce, pomegranate and hazelnut crunch",
+     12.9
+    ],
+    [
+     "Kimchi pancakes with beetroot-apple salad, peanut and tahini sauces",
+     13.9
+    ],
+    [
+     "Cabbage Cravings: grilled pointed cabbage on hummus with yogurt, hazelnut crunch and sourdough bread",
+     14.9
+    ],
+    [
+     "BBQ Fantastico: marinated mushrooms with sweet potato, chimichurri and chipotle mayo",
+     17.0
+    ]
+   ]
+  },
+  {
+   "name": "Diener Tattersall",
+   "kind": "german",
+   "type": "Traditional pub / German",
+   "district": "Charlottenburg",
+   "address": "Grolmanstraße 47, 10623",
+   "lunch": false,
+   "community": false,
+   "median": 14.4,
+   "min": 10.9,
+   "max": 23.9,
+   "price": null,
+   "when": "Mon-Sat from 18:00, Sunday closed; table reservations by phone from 18:00",
+   "url": "https://diener-berlin.de/wp-content/uploads/2026/01/Diener_Speisenkarte_2026.pdf",
+   "dishes": [
+    [
+     "Meatball patty (Bulette) with potato salad",
+     10.9
+    ],
+    [
+     "Potato pancakes with apple sauce",
+     11.9
+    ],
+    [
+     "Eggs in mustard sauce with mashed potatoes",
+     11.9
+    ],
+    [
+     "Creamed spinach with eggs and potatoes",
+     11.9
+    ],
+    [
+     "Fried eggs with fried potatoes and salad",
+     12.9
+    ],
+    [
+     "Cheese spätzle with ham, with salad",
+     13.9
+    ],
+    [
+     "Fried herring with fried potatoes",
+     13.9
+    ],
+    [
+     "Leberkäse (meat loaf) with fried egg and fried potatoes",
+     14.9
+    ],
+    [
+     "Farmhouse brawn (Sülze) with fried potatoes",
+     15.9
+    ],
+    [
+     "Blood and liver sausage with sauerkraut and potatoes",
+     15.9
+    ],
+    [
+     "Matjes herring with potatoes",
+     15.9
+    ],
+    [
+     "Potato pancakes with smoked salmon",
+     16.9
+    ],
+    [
+     "Königsberg meatballs in caper sauce",
+     16.9
+    ],
+    [
+     "Veal schnitzel with potato salad",
+     23.9
+    ]
+   ]
+  },
+  {
+   "name": "Aapka Kastanienallee",
+   "kind": "indian",
+   "type": "Indian",
+   "district": "Mitte",
+   "address": "Kastanienallee 50 (at Zionskirchplatz)",
+   "lunch": false,
+   "community": false,
+   "median": 14.5,
+   "min": 10.9,
+   "max": 19.9,
+   "price": null,
+   "when": "Daily 12:00-23:00; lunch menu Mon-Fri 12:00-16:00",
+   "url": "https://www.aapka.de/menu-kastanienallee/",
+   "dishes": [
+    [
+     "Dal makhani (black lentils)",
+     10.9
+    ],
+    [
+     "Chana masala (chickpeas)",
+     11.5
+    ],
+    [
+     "Mixed vegetable curry",
+     11.9
+    ],
+    [
+     "Peas with paneer",
+     12.5
+    ],
+    [
+     "Spinach with paneer",
+     12.5
+    ],
+    [
+     "Tofu-licious (tofu curry)",
+     12.5
+    ],
+    [
+     "Vegetable jalfrezi",
+     12.9
+    ],
+    [
+     "Shahi baingan (aubergine)",
+     12.9
+    ],
+    [
+     "Paneer makhani",
+     12.9
+    ],
+    [
+     "Malai kofta",
+     12.9
+    ],
+    [
+     "Chicken curry",
+     12.9
+    ],
+    [
+     "Vegetable biryani",
+     12.9
+    ],
+    [
+     "Chicken madras",
+     13.5
+    ],
+    [
+     "Chicken with vegetables",
+     13.5
+    ],
+    [
+     "Vegetable tikka (tandoor)",
+     13.9
+    ],
+    [
+     "Chicken biryani",
+     13.9
+    ],
+    [
+     "Butter chicken",
+     14.5
+    ],
+    [
+     "Chicken korma",
+     14.5
+    ],
+    [
+     "Mango chicken",
+     14.5
+    ],
+    [
+     "Chicken tikka masala",
+     14.9
+    ],
+    [
+     "Lamb curry",
+     14.9
+    ],
+    [
+     "Lamb saag (with spinach)",
+     14.9
+    ],
+    [
+     "Tandoori chicken",
+     14.9
+    ],
+    [
+     "Lamb kebab Dilpasand",
+     14.9
+    ],
+    [
+     "Lamb banglori",
+     15.5
+    ],
+    [
+     "Lamb vindaloo",
+     15.5
+    ],
+    [
+     "Chicken tikka",
+     15.9
+    ],
+    [
+     "Lamb biryani",
+     15.9
+    ],
+    [
+     "Duck curry",
+     16.9
+    ],
+    [
+     "Fish coconut curry",
+     16.9
+    ],
+    [
+     "Prawn makhani",
+     16.9
+    ],
+    [
+     "Lamb tikka",
+     16.9
+    ],
+    [
+     "Vegetable thali (3 small dishes, for one person)",
+     16.9
+    ],
+    [
+     "Mixed thali (3 small dishes, for one person)",
+     18.9
+    ],
+    [
+     "Prawn tikka",
+     19.9
+    ],
+    [
+     "Mixed grill platter",
+     19.9
+    ]
+   ]
+  },
+  {
+   "name": "China Haus",
+   "kind": "chinese",
+   "type": "Chinese restaurant",
+   "district": "Mahlsdorf",
+   "address": "Mannheimer Straße 39, 12623",
+   "lunch": true,
+   "community": false,
+   "median": 14.5,
+   "min": 12.0,
+   "max": 16.0,
+   "price": null,
+   "when": "Weekday set menus Mon–Fri 11:30–22:00 (not on public holidays). Restaurant open daily 11:30–22:30.",
+   "url": "http://www.chinahaus-berlin.de/China-Haus-Speisekarte.pdf"
+  },
+  {
+   "name": "Cobui's Kitchen",
+   "kind": "vietnamese",
+   "type": "Vietnamese restaurant with a large vegan menu and sushi",
+   "district": "Friedenau",
+   "address": "Friedrich-Wilhelm-Platz 3, 12161 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.5,
+   "min": 11.5,
+   "max": 29.5,
+   "price": null,
+   "when": "Monday to Friday 11:30–22:30; Saturday, Sunday and holidays 12:00–22:30",
+   "url": "https://cobuiskitchen.de/wp-content/uploads/2026/07/20260723-Cobui_Speisekarte_Web.pdf",
+   "dishes": [
+    [
+     "Pho with tofu (vegetable broth)",
+     11.5
+    ],
+    [
+     "Sweet-potato coconut curry with chicken",
+     11.9
+    ],
+    [
+     "Cobui's bún bowl with chicken",
+     12.0
+    ],
+    [
+     "Pho with chicken",
+     12.5
+    ],
+    [
+     "Mixed pho noodles with chicken and tamarind sauce",
+     12.5
+    ],
+    [
+     "Pho with beef",
+     12.9
+    ],
+    [
+     "Vegan funky tofu curry",
+     12.9
+    ],
+    [
+     "Spring-roll bún bowl",
+     13.5
+    ],
+    [
+     "Cobui's funky crispy chicken curry",
+     13.5
+    ],
+    [
+     "Crispy chia-seed tofu curry",
+     13.5
+    ],
+    [
+     "Vegan bún bowl with soy 'beef' and tofu",
+     13.5
+    ],
+    [
+     "Bún bò Huế spicy beef noodle soup",
+     13.9
+    ],
+    [
+     "Wok vegetables with chicken in coconut curry",
+     13.9
+    ],
+    [
+     "Vegan chia-seed tofu curry",
+     13.9
+    ],
+    [
+     "Special pho with beef, meatballs and chicken",
+     14.5
+    ],
+    [
+     "Vegan spring-roll bún bowl",
+     14.5
+    ],
+    [
+     "Vegan mixed pho noodles",
+     14.5
+    ],
+    [
+     "Vegan sweet-potato tofu curry",
+     16.5
+    ],
+    [
+     "Mr. Salmon (salmon in coconut curry)",
+     16.9
+    ],
+    [
+     "Crispy duck in coconut curry",
+     16.9
+    ],
+    [
+     "Grilled satay chicken with peanut sauce and rice",
+     17.5
+    ],
+    [
+     "Vegan soy 'prawns' in garlic-chilli sauce",
+     17.9
+    ],
+    [
+     "Vegan soy 'fish' in pepper sauce",
+     17.9
+    ],
+    [
+     "Crispy vegan 'chicken' with peanut sauce",
+     17.9
+    ],
+    [
+     "Flying prawns in garlic-chilli sauce with rice",
+     18.5
+    ],
+    [
+     "Grilled salmon in pepper sauce with rice",
+     18.5
+    ],
+    [
+     "Grilled prawns with avocado and sweet potato",
+     18.9
+    ],
+    [
+     "Shaking beef with sweet-potato fries",
+     22.0
+    ],
+    [
+     "Grilled salmon",
+     24.5
+    ],
+    [
+     "Black tiger prawns with lemongrass and sweet-potato fries",
+     29.5
+    ]
+   ]
+  },
+  {
+   "name": "Froindlichst",
+   "kind": "street",
+   "type": "Vegan burger and Flammkuchen restaurant",
+   "district": "Prenzlauer Berg",
+   "address": "Immanuelkirchstraße 31, 10405 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.5,
+   "min": 13.5,
+   "max": 17.5,
+   "price": null,
+   "when": "Mon–Fri 9:30–14:30 and 17:30–22:00, Sat–Sun 9:30–22:00; breakfast daily 9:30–12:45",
+   "url": "https://www.froindlichst.com/speisekarte_berlin.pdf",
+   "dishes": [
+    [
+     "Truffle burger",
+     13.5
+    ],
+    [
+     "Flammkuchen with vegan bacon and onions",
+     14.0
+    ],
+    [
+     "Chicken teriyaki burger (vegan)",
+     14.5
+    ],
+    [
+     "'Barbie Kuh' beef-style burger with vegan bacon",
+     14.5
+    ],
+    [
+     "'Flying Pumpkin' vegan chicken burger with pumpkin",
+     14.5
+    ],
+    [
+     "Falafel burger",
+     14.5
+    ],
+    [
+     "Flammkuchen with pumpkin and vegan feta",
+     14.5
+    ],
+    [
+     "Flammkuchen with peach and vegan brie",
+     14.5
+    ],
+    [
+     "Baked mac 'n' cheese",
+     15.5
+    ],
+    [
+     "'Smoky Slaw' pulled-jackfruit burger",
+     16.5
+    ],
+    [
+     "'Hüttengaudi' burger with vegan camembert",
+     17.5
+    ]
+   ]
+  },
+  {
+   "name": "MARS Küche & Bar",
+   "kind": "other",
+   "type": "Organic / regional modern",
+   "district": "Wedding",
+   "address": "Gerichtstraße 35 (silent green), 13347",
+   "lunch": true,
+   "community": false,
+   "median": 14.5,
+   "min": 14.0,
+   "max": 15.5,
+   "price": null,
+   "when": "Lunch Mon-Fri 12:00-15:00 (café to 18:00); dinner Mon-Sat 17:30-21:00; Sunday from 17:30 special menu; brunch Sat-Sun 10:00-14:30",
+   "url": "https://www.mars-berlin.net/mars/mittags"
+  },
+  {
+   "name": "Mitho Cha! (Neukölln)",
+   "kind": "indian",
+   "type": "Nepalese / Tibetan restaurant (momos, curries)",
+   "district": "Neukölln",
+   "address": "Weserstraße 203, 12047 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.5,
+   "min": 9.9,
+   "max": 21.9,
+   "price": null,
+   "when": "Mon–Thu 13:00–24:00, Fri–Sat 13:00–01:00, Sun 13:00–23:00 (kitchen closes 30 min earlier); lunch Mon–Fri 13:00–17:00",
+   "url": "https://www.mitho-cha.com/_files/ugd/7f5fca_3513d1a2239f41639b31339b5df4cf24.pdf",
+   "dishes": [
+    [
+     "Potato-spinach curry with rice",
+     9.9
+    ],
+    [
+     "Tofu stir-fry",
+     9.9
+    ],
+    [
+     "Chickpea-courgette curry",
+     10.9
+    ],
+    [
+     "Tofu-vegetable thukpa (Tibetan noodle soup, large)",
+     11.9
+    ],
+    [
+     "Paneer in spinach (sag paneer) with rice",
+     11.9
+    ],
+    [
+     "Potato-cauliflower curry with rice",
+     11.9
+    ],
+    [
+     "Potato-aubergine curry with rice",
+     11.9
+    ],
+    [
+     "Vegan chow mein",
+     11.9
+    ],
+    [
+     "Potatoes with jimbu herb in curry",
+     11.9
+    ],
+    [
+     "Vegan momos (steamed dumplings)",
+     12.5
+    ],
+    [
+     "Paneer momos",
+     12.5
+    ],
+    [
+     "Yogi bhat (fried rice with paneer)",
+     12.5
+    ],
+    [
+     "Pad thai",
+     12.5
+    ],
+    [
+     "Chicken momos",
+     12.9
+    ],
+    [
+     "Mixed momos (9)",
+     12.9
+    ],
+    [
+     "Chicken curry with rice",
+     12.9
+    ],
+    [
+     "Vegan jhol momo (dumplings in Sichuan tomato-sesame broth)",
+     13.5
+    ],
+    [
+     "Paneer jhol momo",
+     13.5
+    ],
+    [
+     "Vegetable chilli momo",
+     13.9
+    ],
+    [
+     "Paneer chilli momo",
+     13.9
+    ],
+    [
+     "Vegetables in coconut curry with nuts",
+     13.9
+    ],
+    [
+     "Chicken jhol momo",
+     14.5
+    ],
+    [
+     "Green curry with tofu",
+     14.5
+    ],
+    [
+     "Red coconut curry with soya chunks",
+     14.5
+    ],
+    [
+     "Tofu in peanut curry",
+     14.5
+    ],
+    [
+     "Lamb thukpa (large)",
+     14.9
+    ],
+    [
+     "Chicken chilli momo",
+     14.9
+    ],
+    [
+     "Paneer chilli with rice",
+     14.9
+    ],
+    [
+     "Soya chunks stir-fry",
+     14.9
+    ],
+    [
+     "Shiitake sizzler (vegan)",
+     14.9
+    ],
+    [
+     "Crispy duck in coconut curry",
+     14.9
+    ],
+    [
+     "Chicken with spinach",
+     15.5
+    ],
+    [
+     "Coconut chicken with nuts",
+     15.9
+    ],
+    [
+     "Lamb-potato goulash (khasi alu)",
+     15.9
+    ],
+    [
+     "Chicken sizzler",
+     15.9
+    ],
+    [
+     "Chicken chilli",
+     16.9
+    ],
+    [
+     "Crispy duck in red coconut curry",
+     16.9
+    ],
+    [
+     "Lamb with spinach",
+     17.5
+    ],
+    [
+     "Grilled paneer skewer (sekuwa)",
+     17.5
+    ],
+    [
+     "Kung pao soya (vegan)",
+     17.9
+    ],
+    [
+     "Crispy duck in peanut curry",
+     18.5
+    ],
+    [
+     "Crispy duck green curry",
+     18.9
+    ],
+    [
+     "Grilled chicken skewer (sekuwa)",
+     18.9
+    ],
+    [
+     "Lamb fry on a hot plate",
+     19.9
+    ],
+    [
+     "Kung pao lamb",
+     21.9
+    ]
+   ]
+  },
+  {
+   "name": "Van Long",
+   "kind": "vietnamese",
+   "type": "Modern Vietnamese restaurant",
+   "district": "Mitte",
+   "address": "Reinhardtstraße 8, 10117 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.5,
+   "min": 13.5,
+   "max": 17.0,
+   "price": null,
+   "when": "Mon–Fri 11:30–21:00, Sat 15:00–21:00, closed Sunday (Reinhardtstraße)",
+   "url": "https://www.van-long.de/s/Speisekarte-Van-Long-210x210mm_Small.pdf",
+   "dishes": [
+    [
+     "Tofu in yellow coconut curry with rice",
+     13.5
+    ],
+    [
+     "Breaded aubergine with chilli paste and rice",
+     13.5
+    ],
+    [
+     "Stir-fried wide rice noodles with garlic and grilled aubergine",
+     14.0
+    ],
+    [
+     "Vegetarian pho with tofu and wild mushrooms",
+     14.0
+    ],
+    [
+     "Rice noodles with crispy spring rolls",
+     14.0
+    ],
+    [
+     "Bun bo nam bo (stir-fried beef with rice noodles)",
+     14.0
+    ],
+    [
+     "Mixed flat rice noodles with char-siu chicken leg",
+     14.0
+    ],
+    [
+     "Chicken curry with coconut milk and rice",
+     14.0
+    ],
+    [
+     "Tofu in coconut milk with ginger and rice",
+     14.0
+    ],
+    [
+     "Rice noodles with minced beef in betel leaves",
+     14.5
+    ],
+    [
+     "Battered chicken breast in peanut sauce with rice",
+     14.5
+    ],
+    [
+     "Orange chicken with rice",
+     14.5
+    ],
+    [
+     "Shaking beef with vegetables and rice",
+     14.5
+    ],
+    [
+     "Stir-fried flat rice noodles with chicken, egg, peanuts and tamarind",
+     15.0
+    ],
+    [
+     "Pho with beef brisket",
+     15.0
+    ],
+    [
+     "Chicken pho",
+     15.0
+    ],
+    [
+     "Bun cha (grilled pork with rice noodles)",
+     16.0
+    ],
+    [
+     "Salmon in green sauce with rice",
+     16.0
+    ],
+    [
+     "Stir-fried udon with crispy duck and pak choi",
+     17.0
+    ],
+    [
+     "Special beef pho with meatballs",
+     17.0
+    ],
+    [
+     "Deep-fried duck with rice",
+     17.0
+    ],
+    [
+     "Tempura prawns with rice",
+     17.0
+    ]
+   ]
+  },
+  {
+   "name": "Zollpackhof",
+   "kind": "german",
+   "type": "Bavarian-Austrian beer garden restaurant",
+   "district": "Moabit",
+   "address": "Elisabeth-Abegg-Straße 1, 10557",
+   "lunch": true,
+   "community": false,
+   "median": 14.5,
+   "min": 14.5,
+   "max": 14.5,
+   "price": null,
+   "when": "Restaurant daily 12:00-23:00 (kitchen 12:00-21:00); business lunch Mon-Fri 12:00-15:00",
+   "url": "https://www.zollpackhof.de/files/menus/Restaurant/Businesslunch_komplett_DE.pdf"
+  },
+  {
+   "name": "Eiffel",
+   "kind": "other",
+   "type": "European restaurant with a weekly business lunch",
+   "district": "Halensee",
+   "address": "Kurfürstendamm 105, 10711 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 14.75,
+   "min": 14.0,
+   "max": 15.5,
+   "price": null,
+   "when": "Business lunch 11:30–15:00, Monday to Friday",
+   "url": "https://eiffel-restaurant.de/business-lunch.html"
+  },
+  {
+   "name": "Osteria Angelini",
+   "kind": "italian",
+   "type": "Italian restaurant (pizza, pasta)",
+   "district": "Steglitz",
+   "address": "Schloßstraße 54, 12165 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.75,
+   "min": 9.0,
+   "max": 37.0,
+   "price": null,
+   "when": "Lunch Mon–Fri until 15:00",
+   "url": "https://osteria-angelini.de/pdf/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Pizza margherita",
+     9.0
+    ],
+    [
+     "Spaghetti aglio, olio e peperoncino",
+     9.5
+    ],
+    [
+     "Spaghetti with tomato sauce",
+     9.5
+    ],
+    [
+     "Pizza salami",
+     10.0
+    ],
+    [
+     "Spaghetti carbonara",
+     11.0
+    ],
+    [
+     "Spaghetti bolognese",
+     11.0
+    ],
+    [
+     "Penne arrabbiata",
+     11.0
+    ],
+    [
+     "Penne puttanesca",
+     11.0
+    ],
+    [
+     "Tortellini with ham in cream sauce",
+     11.0
+    ],
+    [
+     "Tagliatelle paesana (cherry tomatoes, pine nuts)",
+     12.0
+    ],
+    [
+     "Pizza primavera",
+     12.0
+    ],
+    [
+     "Pizza diavolo",
+     12.0
+    ],
+    [
+     "Pizza vegetale",
+     12.0
+    ],
+    [
+     "Pizza Sicilia",
+     12.0
+    ],
+    [
+     "Tagliatelle Angelini (dried tomatoes, olives, rocket)",
+     12.5
+    ],
+    [
+     "Pizza tonno",
+     12.5
+    ],
+    [
+     "Tagliatelle with gorgonzola and walnuts",
+     13.0
+    ],
+    [
+     "Tagliatelle with plums and pine nuts",
+     13.5
+    ],
+    [
+     "Pappardelle with pears, raisins and walnuts",
+     13.5
+    ],
+    [
+     "Gnocchi with tomato and mozzarella",
+     13.5
+    ],
+    [
+     "Gnocchi in butter and sage",
+     13.5
+    ],
+    [
+     "Pizza spinach and gorgonzola",
+     13.5
+    ],
+    [
+     "Pizza caprese with buffalo mozzarella",
+     13.5
+    ],
+    [
+     "Pizza pugliese",
+     13.5
+    ],
+    [
+     "Linguine with chicken in lemon sauce",
+     14.5
+    ],
+    [
+     "Pizza Angelini",
+     14.5
+    ],
+    [
+     "Pizza salmon",
+     14.5
+    ],
+    [
+     "Pizza Parma",
+     14.5
+    ],
+    [
+     "Pizza chicken",
+     15.0
+    ],
+    [
+     "Pizza Bellucci (prawns, salmon)",
+     15.5
+    ],
+    [
+     "Penne with beef fillet tips and mushrooms in cream",
+     16.5
+    ],
+    [
+     "Tagliatelle with salmon and courgette",
+     16.5
+    ],
+    [
+     "Pappardelle with chicken and porcini",
+     16.5
+    ],
+    [
+     "Linguine with prawns",
+     16.5
+    ],
+    [
+     "Linguine with baby squid and prawns",
+     16.5
+    ],
+    [
+     "Pizza with burrata and truffle",
+     18.5
+    ],
+    [
+     "Chicken breast with mushrooms in cream",
+     19.0
+    ],
+    [
+     "Gnocchi with porcini in truffle cream",
+     20.5
+    ],
+    [
+     "Pork medallions in gorgonzola sauce",
+     20.5
+    ],
+    [
+     "Saltimbocca alla romana",
+     21.0
+    ],
+    [
+     "Pork medallions with plums in red wine sauce",
+     21.0
+    ],
+    [
+     "Calf's liver in butter and sage",
+     21.0
+    ],
+    [
+     "Tagliatelle with truffle cream",
+     22.5
+    ],
+    [
+     "Pork medallions with porcini",
+     22.5
+    ],
+    [
+     "Calf's liver Angelini with apple and onion",
+     22.5
+    ],
+    [
+     "Salmon fillet on vegetables",
+     23.5
+    ],
+    [
+     "Tagliatelle with porcini in truffle cream",
+     24.5
+    ],
+    [
+     "Salmon fillet in mustard-champagne sauce",
+     24.5
+    ],
+    [
+     "Sea bream fillet with prawns",
+     25.5
+    ],
+    [
+     "Black tagliatelle with prawns and salmon in truffle cream",
+     26.5
+    ],
+    [
+     "Rump steak with green pepper sauce",
+     27.5
+    ],
+    [
+     "Grilled king prawns",
+     28.5
+    ],
+    [
+     "King prawns Angelini",
+     29.5
+    ],
+    [
+     "Beef fillet with green pepper sauce",
+     35.5
+    ],
+    [
+     "Beef fillet medallions Rossini",
+     36.5
+    ],
+    [
+     "Beef fillet in truffle cream",
+     37.0
+    ]
+   ]
+  },
+  {
+   "name": "Feel Seoul Good",
+   "kind": "japanese",
+   "type": "Vegan Korean and pan-Asian restaurant",
+   "district": "Prenzlauer Berg",
+   "address": "Husemannstraße 2, 10435 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.8,
+   "min": 13.8,
+   "max": 14.8,
+   "price": null,
+   "when": "Daily 12:00–23:00",
+   "url": "https://www-static.feelseoulgood.de/wp-content/uploads/2026/05/FSG-4s2.pdf",
+   "dishes": [
+    [
+     "'Red bowl' ramen with vegetables and kimchi",
+     13.8
+    ],
+    [
+     "'Kim bowl' udon with spicy soy balls",
+     13.8
+    ],
+    [
+     "Spicy glass-noodle soup with soy strips",
+     13.8
+    ],
+    [
+     "Ramen in red coconut curry with tofu",
+     13.8
+    ],
+    [
+     "Rice, udon or ramen noodle soup with tofu and vegetables",
+     13.8
+    ],
+    [
+     "Ramen noodle soup with tofu, vegan meat and soy milk",
+     13.8
+    ],
+    [
+     "Bibimbap with organic tofu in pumpkin cream",
+     14.8
+    ],
+    [
+     "Bibimbap with soy strips and avocado pancake",
+     14.8
+    ],
+    [
+     "Bibimbap with marinated soy medallions and green beans",
+     14.8
+    ],
+    [
+     "Bibimbap with wok-tossed tempeh",
+     14.8
+    ],
+    [
+     "Bibimbap with vegan seitan, tofu and vegan egg",
+     14.8
+    ],
+    [
+     "Tteokbokki (fried rice cakes) with rice",
+     14.8
+    ],
+    [
+     "Wok ramen with baked tofu",
+     14.8
+    ],
+    [
+     "Wok ramen with soy strips",
+     14.8
+    ],
+    [
+     "Sweet-potato glass noodles with soy medallions",
+     14.8
+    ],
+    [
+     "Fried udon with soy medallions and garlic",
+     14.8
+    ],
+    [
+     "Glass noodles with tofu, vegan meat and vegetables",
+     14.8
+    ],
+    [
+     "Fried udon with tofu, vegan chicken and vegan beef",
+     14.8
+    ],
+    [
+     "Bibim guksu (spicy fried noodles)",
+     14.8
+    ],
+    [
+     "Jjajangmyeon (udon in black-bean sauce)",
+     14.8
+    ],
+    [
+     "Fried tofu with vegetables and rice",
+     14.8
+    ],
+    [
+     "Vegan meat in saté sauce with rice",
+     14.8
+    ],
+    [
+     "Mixed vegan meat with lemongrass and rice",
+     14.8
+    ],
+    [
+     "Vegan beef with pak choi and rice",
+     14.8
+    ],
+    [
+     "Tofu and seitan in peanut sauce with rice",
+     14.8
+    ],
+    [
+     "Baked vegan chicken in curry with rice",
+     14.8
+    ],
+    [
+     "Vegan duck in curry with rice",
+     14.8
+    ],
+    [
+     "Baked vegan chicken in peanut sauce with rice",
+     14.8
+    ],
+    [
+     "Vegan duck in peanut sauce with rice",
+     14.8
+    ],
+    [
+     "Baked vegan duck in a cast-iron pot with rice",
+     14.8
+    ],
+    [
+     "Tofu and seitan in coconut curry with rice",
+     14.8
+    ],
+    [
+     "Mixed vegan meat with fried udon",
+     14.8
+    ],
+    [
+     "Tofu with vegan chicken",
+     14.8
+    ],
+    [
+     "Flat rice noodles with mixed vegan meat",
+     14.8
+    ],
+    [
+     "Vegan chicken and tofu with lemongrass on rice noodles",
+     14.8
+    ],
+    [
+     "Tofu with seitan",
+     14.8
+    ],
+    [
+     "Pad Thai (vegan)",
+     14.8
+    ],
+    [
+     "Vegan beef",
+     14.8
+    ],
+    [
+     "Vegan rice-noodle soup (pho style)",
+     14.8
+    ],
+    [
+     "Soy medallions with rice",
+     14.8
+    ]
+   ]
+  },
+  {
+   "name": "Fam Ngo",
+   "kind": "vietnamese",
+   "type": "Vietnamese restaurant and sushi",
+   "district": "Pankow",
+   "address": "Mühlenstraße 38, 13187 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 13.5,
+   "max": 22.9,
+   "price": null,
+   "when": "Daily 11:30–22:30",
+   "url": "https://famngo.de/wp-content/uploads/2026/06/A4-Famngo-09.06.2026_30_Wring-mini.pdf",
+   "dishes": [
+    [
+     "Fam Ngo pho noodle soup",
+     13.5
+    ],
+    [
+     "Chicken rice noodle soup (bun ga)",
+     13.5
+    ],
+    [
+     "'Pho love' noodle soup, chicken",
+     13.5
+    ],
+    [
+     "Vegan broken rice plate",
+     13.5
+    ],
+    [
+     "Vegan rice with aubergine",
+     13.5
+    ],
+    [
+     "Seitan stir-fry with rice (vegan)",
+     13.5
+    ],
+    [
+     "Bun nam bo (rice noodles with salad), chicken",
+     13.9
+    ],
+    [
+     "Coconut curry special with rice, chicken",
+     13.9
+    ],
+    [
+     "Teriyaki special with rice, chicken",
+     13.9
+    ],
+    [
+     "Peanut sauce with rice, chicken",
+     13.9
+    ],
+    [
+     "Lemongrass-chilli stir-fry with rice, chicken",
+     13.9
+    ],
+    [
+     "Lemon-turmeric special with rice, chicken",
+     13.9
+    ],
+    [
+     "Stir-fried flat rice noodles, chicken",
+     14.9
+    ],
+    [
+     "Udon in mushroom sauce, chicken",
+     14.9
+    ],
+    [
+     "Udon special, chicken",
+     14.9
+    ],
+    [
+     "Pho noodles in coconut cream, chicken",
+     14.9
+    ],
+    [
+     "Pad Thai, chicken",
+     14.9
+    ],
+    [
+     "Steamed-bun burger, chicken",
+     14.9
+    ],
+    [
+     "Fam Ngo bowl, chicken",
+     14.9
+    ],
+    [
+     "Fam Ngo special, chicken",
+     15.9
+    ],
+    [
+     "Rice noodles with grilled pork (bun thit nuong)",
+     17.9
+    ],
+    [
+     "Grilled plate, chicken",
+     17.9
+    ],
+    [
+     "Broken rice plate (com tam)",
+     18.9
+    ],
+    [
+     "Shaking beef (bo luc lac)",
+     22.9
+    ],
+    [
+     "Flavour duck",
+     22.9
+    ]
+   ]
+  },
+  {
+   "name": "IL FALCO",
+   "kind": "italian",
+   "type": "Italian trattoria and pizzeria",
+   "district": "Prenzlauer Berg",
+   "address": "Pappelallee 36 (corner of Stargarder Straße), 10437 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 10.5,
+   "max": 27.5,
+   "price": null,
+   "when": "Mon–Fri 16:00–23:00, Sat–Sun 12:00–23:00",
+   "url": "https://il-falco.de/wp-content/uploads/go-x/u/60396b1e-c1f7-4fd1-9f4f-f456c2e735d9/il-falco-Speisekarte-2026_web.pdf",
+   "dishes": [
+    [
+     "Pizza margherita",
+     10.5
+    ],
+    [
+     "Pizza salami",
+     11.0
+    ],
+    [
+     "Spaghetti Napoli",
+     11.9
+    ],
+    [
+     "Spaghetti with garlic, oil and chilli",
+     11.9
+    ],
+    [
+     "Pizza vegetariana",
+     12.5
+    ],
+    [
+     "Gnocchi Sorrento style",
+     12.9
+    ],
+    [
+     "Penne arrabbiata",
+     12.9
+    ],
+    [
+     "Spaghetti carbonara",
+     13.5
+    ],
+    [
+     "Tagliatelle with vegetables",
+     13.5
+    ],
+    [
+     "Pizza with spinach and gorgonzola",
+     13.5
+    ],
+    [
+     "Spaghetti Bolognese",
+     13.9
+    ],
+    [
+     "Pizza mista",
+     13.9
+    ],
+    [
+     "Pizza with tuna and onion",
+     13.9
+    ],
+    [
+     "Pizza Napoli",
+     13.9
+    ],
+    [
+     "Pizza primavera",
+     13.9
+    ],
+    [
+     "Tagliatelle with chicken",
+     14.9
+    ],
+    [
+     "Linguine with chicken",
+     14.9
+    ],
+    [
+     "Penne contadino",
+     14.9
+    ],
+    [
+     "Lasagne",
+     14.9
+    ],
+    [
+     "Chef's tagliatelle",
+     14.9
+    ],
+    [
+     "Pizza Calabrese",
+     14.9
+    ],
+    [
+     "Pizza with buffalo mozzarella",
+     14.9
+    ],
+    [
+     "Pizza Parma",
+     15.5
+    ],
+    [
+     "Pizza with prawns",
+     15.9
+    ],
+    [
+     "Penne with beef",
+     16.5
+    ],
+    [
+     "Tagliatelle with salmon",
+     16.9
+    ],
+    [
+     "Linguine with prawns",
+     16.9
+    ],
+    [
+     "Grilled chicken breast",
+     18.5
+    ],
+    [
+     "Chicken breast with mushrooms",
+     19.9
+    ],
+    [
+     "Chicken breast in gorgonzola sauce",
+     19.9
+    ],
+    [
+     "Pork fillet",
+     24.9
+    ],
+    [
+     "Pork fillet in pepper sauce",
+     24.9
+    ],
+    [
+     "Grilled salmon",
+     24.9
+    ],
+    [
+     "Veal saltimbocca",
+     25.5
+    ],
+    [
+     "Salmon Sicilian style",
+     26.9
+    ],
+    [
+     "Salmon Il Falco",
+     26.9
+    ],
+    [
+     "Sliced beef steak (tagliata)",
+     27.5
+    ],
+    [
+     "Steak in green-pepper sauce",
+     27.5
+    ],
+    [
+     "Steak with mushrooms",
+     27.5
+    ],
+    [
+     "Steak with gorgonzola",
+     27.5
+    ]
+   ]
+  },
+  {
+   "name": "La Strada",
+   "kind": "italian",
+   "type": "Italian restaurant and ice-cream parlour (pizza, pasta)",
+   "district": "Biesdorf",
+   "address": "Oberfeldstraße 148, 12683 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 10.9,
+   "max": 26.9,
+   "price": null,
+   "when": "Mon and Wed–Sun 12:00–22:00, closed Tuesday",
+   "url": "http://la-strada-berlin.de/Hauptspeisekarte_La_Strada.pdf",
+   "dishes": [
+    [
+     "Spaghetti carbonara",
+     10.9
+    ],
+    [
+     "Spaghetti aglio, olio e peperoncino",
+     10.9
+    ],
+    [
+     "Pizza Margherita",
+     10.9
+    ],
+    [
+     "Spaghetti bolognese",
+     11.9
+    ],
+    [
+     "Penne arrabbiata",
+     11.9
+    ],
+    [
+     "Lasagne",
+     11.9
+    ],
+    [
+     "Pizza with mushrooms",
+     11.9
+    ],
+    [
+     "Fried Leberkäse with fried egg and fried potatoes",
+     12.9
+    ],
+    [
+     "Pizza salami",
+     12.9
+    ],
+    [
+     "Pizza ham",
+     12.9
+    ],
+    [
+     "Pizza Hawaii",
+     13.9
+    ],
+    [
+     "Pizza tuna",
+     13.9
+    ],
+    [
+     "Penne Ortolana (vegetables and pesto)",
+     13.9
+    ],
+    [
+     "Tagliatelle with chicken in tomato-cream sauce",
+     14.9
+    ],
+    [
+     "Tagliatelle with pork fillet tips in mushroom cream",
+     14.9
+    ],
+    [
+     "Tagliatelle with shrimps",
+     14.9
+    ],
+    [
+     "Pizza La Strada",
+     14.9
+    ],
+    [
+     "Calzone",
+     14.9
+    ],
+    [
+     "Vegetarian pizza",
+     14.9
+    ],
+    [
+     "Vegetable pan in cream with potatoes",
+     14.9
+    ],
+    [
+     "Pizza Diavolo",
+     15.9
+    ],
+    [
+     "Pizza Parma",
+     15.9
+    ],
+    [
+     "Tagliatelle with salmon",
+     16.9
+    ],
+    [
+     "Chicken breast with spinach and cheese",
+     20.9
+    ],
+    [
+     "Chicken breast in cornflake crust with spaghetti",
+     20.9
+    ],
+    [
+     "Onion roast beef with fried potatoes",
+     21.9
+    ],
+    [
+     "Pork medallions in pepper-orange sauce",
+     21.9
+    ],
+    [
+     "Pork medallions in mushroom cream",
+     21.9
+    ],
+    [
+     "Pork medallions with ham and mozzarella",
+     21.9
+    ],
+    [
+     "Saltimbocca alla Romana (pork)",
+     23.9
+    ],
+    [
+     "Ossobuco (braised veal shank)",
+     24.9
+    ],
+    [
+     "Sous-vide beef cheeks",
+     24.9
+    ],
+    [
+     "Grilled salmon fillet with croquettes",
+     24.9
+    ],
+    [
+     "Steamed salmon on spinach",
+     25.9
+    ],
+    [
+     "Veal Wiener Schnitzel with fried potatoes",
+     26.9
+    ],
+    [
+     "Grilled rump steak",
+     26.9
+    ],
+    [
+     "Fried char fillet",
+     26.9
+    ]
+   ]
+  },
+  {
+   "name": "Mokka",
+   "kind": "cafe",
+   "type": "Italian and Mediterranean restaurant-café (pizza, pasta)",
+   "district": "Moabit",
+   "address": "Dortmunder Straße 9, 10555 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 9.0,
+   "max": 26.5,
+   "price": null,
+   "when": "Mon–Fri 15:00–23:00, Sat–Sun 12:00–23:00",
+   "url": "https://mokka.online/speisekarte.pdf",
+   "dishes": [
+    [
+     "Spaghetti in tomato sauce",
+     9.0
+    ],
+    [
+     "Pizza Margherita",
+     9.5
+    ],
+    [
+     "Spaghetti Bolognese",
+     9.5
+    ],
+    [
+     "Spaghetti with garlic, oil and chilli",
+     9.5
+    ],
+    [
+     "Pizza with salami",
+     10.5
+    ],
+    [
+     "Spaghetti carbonara",
+     11.0
+    ],
+    [
+     "Penne arrabbiata",
+     11.0
+    ],
+    [
+     "Pizza with salami, mushrooms, peppers and olives",
+     12.5
+    ],
+    [
+     "Pizza with tuna and onions",
+     12.5
+    ],
+    [
+     "Pizza with spinach, gorgonzola and walnuts",
+     12.5
+    ],
+    [
+     "Penne with broccoli and walnuts in gorgonzola sauce",
+     12.5
+    ],
+    [
+     "Lasagne with beef mince",
+     12.5
+    ],
+    [
+     "Pizza with fresh vegetables",
+     12.9
+    ],
+    [
+     "Pizza Diavolo (spicy salami, chillies, red onion)",
+     12.9
+    ],
+    [
+     "Linguine with vegetables in tomato sauce",
+     12.9
+    ],
+    [
+     "Pizza with buffalo mozzarella and cherry tomatoes",
+     13.5
+    ],
+    [
+     "Linguine with grilled chicken in mushroom cream sauce",
+     13.5
+    ],
+    [
+     "Pizza Mokka (tuna, feta, dried tomatoes, olives)",
+     13.9
+    ],
+    [
+     "Linguine with basil pesto, pine nuts and cherry tomatoes",
+     13.9
+    ],
+    [
+     "Pizza with four cheeses",
+     14.5
+    ],
+    [
+     "Pizza with Parma ham, rocket and parmesan",
+     14.5
+    ],
+    [
+     "Pappardelle with veal ragù",
+     14.9
+    ],
+    [
+     "Penne Mokka (beef fillet tips, mushrooms, tomato cream)",
+     14.9
+    ],
+    [
+     "Linguine with prawns, garlic and white wine",
+     14.9
+    ],
+    [
+     "Linguine with fried salmon, courgette and dill",
+     14.9
+    ],
+    [
+     "Pizza with bresaola, rocket, figs and truffle oil",
+     15.9
+    ],
+    [
+     "Pizza with fried salmon, crème fraîche and rocket",
+     15.9
+    ],
+    [
+     "Pizza with prawns, cherry tomatoes and garlic",
+     15.9
+    ],
+    [
+     "Pappardelle with porcini in parmesan cream",
+     15.9
+    ],
+    [
+     "Breaded chicken schnitzel Milanese with vegetables and potatoes",
+     16.9
+    ],
+    [
+     "Grilled chicken breast in basil pesto",
+     17.5
+    ],
+    [
+     "Grilled chicken breast in balsamic-honey sauce",
+     17.5
+    ],
+    [
+     "Pork medallions Toscana (tomato, mozzarella)",
+     18.9
+    ],
+    [
+     "Pork medallions in gorgonzola sauce",
+     18.9
+    ],
+    [
+     "Calf's liver in sage butter",
+     19.9
+    ],
+    [
+     "Calf's liver with braised onions",
+     19.9
+    ],
+    [
+     "Pike-perch fillet in Dijon mustard sauce",
+     19.9
+    ],
+    [
+     "Pike-perch fillet in lemon butter",
+     19.9
+    ],
+    [
+     "Grilled salmon fillet",
+     22.5
+    ],
+    [
+     "Veal saltimbocca",
+     23.5
+    ],
+    [
+     "Veal medallions with porcini",
+     23.9
+    ],
+    [
+     "Grilled salmon fillet in prosecco-herb sauce",
+     23.9
+    ],
+    [
+     "Argentine rump steak 220 g with herb butter",
+     24.9
+    ],
+    [
+     "Grilled king prawns",
+     25.5
+    ],
+    [
+     "Argentine rump steak 220 g in Barolo sauce with porcini",
+     26.5
+    ],
+    [
+     "Grilled king prawns in lemon butter",
+     26.5
+    ]
+   ]
+  },
+  {
+   "name": "Phở – Asia Fusion & Sushi",
+   "kind": "vietnamese",
+   "type": "Vietnamese and pan-Asian restaurant with sushi",
+   "district": "Moabit",
+   "address": "Wilsnacker Straße 22, 10559 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 11.9,
+   "max": 18.9,
+   "price": null,
+   "when": "Mon–Fri 11:00–22:00, Sat 12:00–22:00, closed Sunday",
+   "url": "https://phorestaurant.de/wp-content/uploads/2026/05/Pho_2026.pdf",
+   "dishes": [
+    [
+     "Vegetarian pho with tofu",
+     11.9
+    ],
+    [
+     "Peanut tofu curry with rice",
+     11.9
+    ],
+    [
+     "Glass-noodle bowl with vegan chicken and tofu",
+     11.9
+    ],
+    [
+     "Chicken pho",
+     12.9
+    ],
+    [
+     "Bun with fried chicken",
+     12.9
+    ],
+    [
+     "Bun with marinated chicken",
+     12.9
+    ],
+    [
+     "Pad Thai, chicken",
+     12.9
+    ],
+    [
+     "Yakisoba noodles, chicken",
+     12.9
+    ],
+    [
+     "Basil udon, chicken",
+     12.9
+    ],
+    [
+     "Teriyaki chicken with rice",
+     12.9
+    ],
+    [
+     "Poke bowl with tofu tempura teriyaki",
+     12.9
+    ],
+    [
+     "Glass-noodle bowl with marinated vegan chicken",
+     12.9
+    ],
+    [
+     "Miso udon with vegetables (vegan)",
+     12.9
+    ],
+    [
+     "Green vita bowl with brown rice (vegan)",
+     12.9
+    ],
+    [
+     "Black rice with vegetables in chilli-garlic sauce (vegan)",
+     12.9
+    ],
+    [
+     "Beef pho",
+     13.9
+    ],
+    [
+     "Special beef pho",
+     14.9
+    ],
+    [
+     "Chicken pho in spicy coconut broth",
+     14.9
+    ],
+    [
+     "Bun bo (beef on rice noodles and salad)",
+     14.9
+    ],
+    [
+     "Mixed flat rice noodles with beef",
+     14.9
+    ],
+    [
+     "Mixed glass noodles with beef",
+     14.9
+    ],
+    [
+     "Spicy garlic-basil beef with rice",
+     14.9
+    ],
+    [
+     "Katsu chicken poke bowl",
+     14.9
+    ],
+    [
+     "Teriyaki salmon poke bowl",
+     14.9
+    ],
+    [
+     "Glass noodle soup with king prawns",
+     15.9
+    ],
+    [
+     "Chicken tempura in coconut-mango sauce with rice",
+     15.9
+    ],
+    [
+     "Spicy salmon poke bowl",
+     15.9
+    ],
+    [
+     "Grilled chicken with yellow rice",
+     16.9
+    ],
+    [
+     "Red curry with prawns and rice",
+     16.9
+    ],
+    [
+     "Spicy tuna poke bowl",
+     16.9
+    ],
+    [
+     "Crispy duck fried rice",
+     17.9
+    ],
+    [
+     "Salmon lemon curry with rice",
+     17.9
+    ],
+    [
+     "Flamed salmon poke bowl",
+     17.9
+    ],
+    [
+     "Flamed tuna poke bowl",
+     18.9
+    ]
+   ]
+  },
+  {
+   "name": "Ristorante Vesuvio",
+   "kind": "italian",
+   "type": "Italian restaurant and pizzeria",
+   "district": "Friedrichshain",
+   "address": "Strausberger Platz 8, 10243 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 14.9,
+   "min": 14.9,
+   "max": 14.9,
+   "price": null,
+   "when": "Business lunch Mon–Fri 12:00–15:00 (not on public holidays or weekends); restaurant open daily 12:00–24:00",
+   "url": "https://www.ristorante-vesuvio-berlin.de/business-lunch/"
+  },
+  {
+   "name": "TiDi Sushi & Asian Cuisine",
+   "kind": "vietnamese",
+   "type": "Vietnamese-Asian restaurant with sushi",
+   "district": "Lichterfelde",
+   "address": "Baseler Straße 10, 12205 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 12.5,
+   "max": 24.9,
+   "price": null,
+   "when": "Daily 11:30–23:00",
+   "url": "https://www.tidi-restaurant.de/wp-content/uploads/2026/04/Website_TiDi_Speisekarte.pdf",
+   "dishes": [
+    [
+     "Steamed bao burger with tofu",
+     12.5
+    ],
+    [
+     "Pho Hanoi noodle soup with chicken",
+     12.9
+    ],
+    [
+     "Stir-fried rice noodles (pho xao) with chicken",
+     12.9
+    ],
+    [
+     "TiDi red coconut curry with chicken",
+     12.9
+    ],
+    [
+     "Egg fried rice with fried chicken",
+     13.5
+    ],
+    [
+     "Tofu with lemongrass and chilli",
+     13.5
+    ],
+    [
+     "Bún bò Nam Bộ noodle bowl with chicken",
+     13.9
+    ],
+    [
+     "Stir-fried udon with chicken",
+     13.9
+    ],
+    [
+     "Peanut-coconut sauce with fried chicken",
+     13.9
+    ],
+    [
+     "Chicken with garlic and chilli",
+     14.5
+    ],
+    [
+     "TiDi rice bowl with crispy chicken",
+     14.5
+    ],
+    [
+     "Vegan pho",
+     14.5
+    ],
+    [
+     "Bún with organic tofu",
+     14.5
+    ],
+    [
+     "Seitan 'chicken' with vegetables",
+     14.5
+    ],
+    [
+     "Steamed bao burger with beef",
+     14.5
+    ],
+    [
+     "Bún with home-made spring rolls",
+     14.9
+    ],
+    [
+     "Beef with vegetables in dark sauce",
+     14.9
+    ],
+    [
+     "Tofu with seitan 'chicken'",
+     14.9
+    ],
+    [
+     "Prawns with celery and vegetables",
+     15.5
+    ],
+    [
+     "Crispy seitan 'duck'",
+     15.5
+    ],
+    [
+     "Crispy duck with vegetables",
+     15.9
+    ],
+    [
+     "Grilled salmon with vegetables",
+     16.9
+    ],
+    [
+     "Golden crispy duck special",
+     17.9
+    ],
+    [
+     "Caramelised grilled chicken thighs in teriyaki",
+     17.9
+    ],
+    [
+     "Grilled king prawns",
+     19.5
+    ],
+    [
+     "Grilled salmon special",
+     19.5
+    ],
+    [
+     "Grilled tuna",
+     19.9
+    ],
+    [
+     "Grilled duck breast",
+     21.9
+    ],
+    [
+     "Grilled entrecôte (220 g)",
+     22.9
+    ],
+    [
+     "Grilled rack of lamb",
+     22.9
+    ],
+    [
+     "Prawn skewers with entrecôte",
+     24.9
+    ]
+   ]
+  },
+  {
+   "name": "Wirtshaus Heuberger",
+   "kind": "german",
+   "type": "German pub-restaurant (Wirtshaus) with a weekly lunch menu",
+   "district": "Schöneberg",
+   "address": "Gotenstraße 1, 10829 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 14.9,
+   "min": 13.9,
+   "max": 15.9,
+   "price": null,
+   "when": "Lunch menu Monday to Friday 12:00–15:00 (not public holidays); warm kitchen Sunday–Friday 12:00–22:00, Saturday 15:00–22:00",
+   "url": "http://wirtshaus-heuberger.de/"
+  },
+  {
+   "name": "ammAmma",
+   "kind": "indian",
+   "type": "South Indian and Sri Lankan",
+   "district": "Kreuzberg",
+   "address": "Urbanstraße 28A, 10967",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 9.9,
+   "max": 18.9,
+   "price": null,
+   "when": "Daily 12:00–23:00; business lunch Mon–Fri 12:00–16:00",
+   "url": "https://www.ammamma.de/_files/ugd/24b79f_d2c460a40e904cd5a5712933905d264d.pdf",
+   "dishes": [
+    [
+     "Plain dosai (rice-flour pancake) with sambar and chutneys",
+     9.9
+    ],
+    [
+     "Idly (steamed rice cakes) with sambar",
+     10.9
+    ],
+    [
+     "Lentil curry (paruppu karri)",
+     10.9
+    ],
+    [
+     "Chickpea masala",
+     11.5
+    ],
+    [
+     "Mixed vegetable curry",
+     11.9
+    ],
+    [
+     "Masala dosai",
+     12.5
+    ],
+    [
+     "Onion uttapam",
+     12.5
+    ],
+    [
+     "Aubergine masala",
+     12.9
+    ],
+    [
+     "Paneer in soy-cream curry",
+     12.9
+    ],
+    [
+     "Paneer with spinach curry",
+     12.9
+    ],
+    [
+     "Vegetable kurma",
+     12.9
+    ],
+    [
+     "Chicken curry (kozhi karri)",
+     12.9
+    ],
+    [
+     "Paneer dosai",
+     13.5
+    ],
+    [
+     "Chicken with vegetables curry",
+     13.5
+    ],
+    [
+     "Vegetable biryani",
+     13.5
+    ],
+    [
+     "Appam: 3 rice pancakes with coconut milk and chutneys",
+     13.9
+    ],
+    [
+     "Vegetable kottu (chopped flatbread)",
+     13.9
+    ],
+    [
+     "Egg roast",
+     13.9
+    ],
+    [
+     "Chicken with spinach curry",
+     13.9
+    ],
+    [
+     "Chicken masala curry",
+     14.5
+    ],
+    [
+     "Chicken biryani",
+     14.5
+    ],
+    [
+     "Chicken kottu",
+     14.9
+    ],
+    [
+     "Paneer chettinadu",
+     14.9
+    ],
+    [
+     "Paneer chilli",
+     14.9
+    ],
+    [
+     "Chicken cream curry",
+     14.9
+    ],
+    [
+     "Lamb curry (adu karri)",
+     14.9
+    ],
+    [
+     "Fish curry (meen karri)",
+     14.9
+    ],
+    [
+     "Lamb with vegetables curry",
+     15.5
+    ],
+    [
+     "Lamb biryani",
+     15.5
+    ],
+    [
+     "Lamb kottu",
+     15.9
+    ],
+    [
+     "Chicken roast",
+     15.9
+    ],
+    [
+     "Chicken chettinadu",
+     15.9
+    ],
+    [
+     "Chicken chilli",
+     15.9
+    ],
+    [
+     "King prawn curry",
+     15.9
+    ],
+    [
+     "King prawn masala curry",
+     15.9
+    ],
+    [
+     "Flammen grill: paneer",
+     15.9
+    ],
+    [
+     "Flammen grill: chicken",
+     15.9
+    ],
+    [
+     "Lamb masala curry",
+     16.5
+    ],
+    [
+     "Lamb cream curry",
+     16.9
+    ],
+    [
+     "Fish chettinadu",
+     16.9
+    ],
+    [
+     "Mutton roast",
+     17.9
+    ],
+    [
+     "Mutton fry (dry)",
+     17.9
+    ],
+    [
+     "Mutton chettinadu",
+     17.9
+    ],
+    [
+     "Mutton chilli",
+     17.9
+    ],
+    [
+     "Prawn roast curry",
+     17.9
+    ],
+    [
+     "Prawn chilli curry",
+     17.9
+    ],
+    [
+     "Flammen grill: mutton",
+     17.9
+    ],
+    [
+     "Flammen grill: mixed (chicken, lamb, king prawns)",
+     18.9
+    ]
+   ]
+  },
+  {
+   "name": "arema",
+   "kind": "german",
+   "type": "German-Mediterranean café-restaurant",
+   "district": "Moabit",
+   "address": "Birkenstraße 30, 10551 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 14.9,
+   "min": 10.5,
+   "max": 28.9,
+   "price": null,
+   "when": "Mon–Thu 10:00–01:00, Fri–Sun 9:00–01:00, kitchen until 23:00; main menu 12:00–23:00",
+   "url": "http://www.arema-restaurant.de/wp-content/uploads/Speisekarte.pdf",
+   "dishes": [
+    [
+     "Flammkuchen Alsace style",
+     10.5
+    ],
+    [
+     "Pasta alla Vesuviana",
+     11.9
+    ],
+    [
+     "Three-cheese Flammkuchen",
+     11.9
+    ],
+    [
+     "Rocket Flammkuchen",
+     11.9
+    ],
+    [
+     "Chickpeas two ways (chickpea balls, hummus, pickled beetroot)",
+     12.9
+    ],
+    [
+     "Garlic Flammkuchen with prawns",
+     12.9
+    ],
+    [
+     "Homemade spätzle (vegetarian)",
+     13.9
+    ],
+    [
+     "Homemade vegetable quiche with salad",
+     13.9
+    ],
+    [
+     "Penne with prawns",
+     13.9
+    ],
+    [
+     "Linguine cacio e pepe with chicken",
+     13.9
+    ],
+    [
+     "Mediterranean Flammkuchen with smoked salmon",
+     13.9
+    ],
+    [
+     "Porcini Maultaschen (Swabian pasta pockets) with salad (vegetarian)",
+     14.9
+    ],
+    [
+     "Two homemade Berlin meatballs with potato-cucumber salad",
+     14.9
+    ],
+    [
+     "Arema burger with fries",
+     14.9
+    ],
+    [
+     "Linguine with beef and green peppercorns",
+     14.9
+    ],
+    [
+     "Linguine Alfredo with salmon",
+     14.9
+    ],
+    [
+     "Two coarse fried sausages with sauerkraut and mashed potatoes",
+     16.9
+    ],
+    [
+     "Buttermilk fried chicken breast in pumpkin-seed crumb with fries",
+     16.9
+    ],
+    [
+     "Pork schnitzel Vienna style",
+     17.9
+    ],
+    [
+     "Königsberg veal meatballs in caper sauce with mashed potatoes",
+     18.9
+    ],
+    [
+     "Veal Wiener Schnitzel",
+     23.5
+    ],
+    [
+     "Grilled salmon fillet",
+     26.9
+    ],
+    [
+     "Roast beef with onions",
+     28.9
+    ]
+   ]
+  },
+  {
+   "name": "Vapiano (Europaplatz)",
+   "kind": "italian",
+   "type": "Italian pasta and pinsa (counter-service chain)",
+   "district": "Moabit",
+   "address": "Washingtonplatz 2, 10557 Berlin (at Hauptbahnhof)",
+   "lunch": false,
+   "community": false,
+   "median": 14.95,
+   "min": 8.95,
+   "max": 18.95,
+   "price": null,
+   "when": "Daily 08:00–22:30, kitchen 11:00–22:00",
+   "url": "https://www.vapiano.de/berlin-europaplatz/speisekarte",
+   "dishes": [
+    [
+     "Pasta pomodoro",
+     8.95
+    ],
+    [
+     "Pinsa margherita",
+     9.95
+    ],
+    [
+     "Pinsa with mushrooms",
+     9.95
+    ],
+    [
+     "Pasta with cheesy garlic sauce",
+     10.95
+    ],
+    [
+     "Pasta with red pesto and ricotta",
+     10.95
+    ],
+    [
+     "Pasta with basil pesto",
+     10.95
+    ],
+    [
+     "Pasta arrabbiata",
+     10.95
+    ],
+    [
+     "Pasta in creamy tomato sauce with mozzarella",
+     10.95
+    ],
+    [
+     "Pasta with truffle cream",
+     11.95
+    ],
+    [
+     "Pasta with grilled vegetables and ricotta",
+     13.5
+    ],
+    [
+     "Pinsa salami",
+     13.95
+    ],
+    [
+     "Pinsa ham and mushrooms",
+     13.95
+    ],
+    [
+     "Pinsa bruschetta",
+     13.95
+    ],
+    [
+     "Pinsa tuna",
+     13.95
+    ],
+    [
+     "Pinsa pesto and burrata",
+     13.95
+    ],
+    [
+     "Pasta carbonara",
+     14.95
+    ],
+    [
+     "Pasta in mushroom cream sauce",
+     14.95
+    ],
+    [
+     "Pasta Bolognese",
+     14.95
+    ],
+    [
+     "Pinsa speciale",
+     14.95
+    ],
+    [
+     "Pasta with truffle beef",
+     16.9
+    ],
+    [
+     "Pasta 'marry me' with burrata",
+     16.95
+    ],
+    [
+     "Pasta smoked-salmon carbonara",
+     16.95
+    ],
+    [
+     "Pasta chicken Alfredo",
+     16.95
+    ],
+    [
+     "Pasta with prawns and spinach",
+     16.95
+    ],
+    [
+     "Pasta with spicy chicken",
+     16.95
+    ],
+    [
+     "Pinsa BBQ chicken",
+     16.95
+    ],
+    [
+     "Pinsa diavolo",
+     16.95
+    ],
+    [
+     "Pinsa grilled vegetables",
+     16.95
+    ],
+    [
+     "Pinsa with prawns and rocket",
+     17.95
+    ],
+    [
+     "Pinsa burrata",
+     17.95
+    ],
+    [
+     "Pasta with beef and prawns in lobster sauce",
+     18.95
+    ]
+   ]
+  },
+  {
+   "name": "Kumari",
+   "kind": "indian",
+   "type": "Nepalese-Indian restaurant (curries, momos, tandoori)",
+   "district": "Wilmersdorf",
+   "address": "Ahrweilerstraße 31, 14197 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 15.0,
+   "min": 12.0,
+   "max": 18.9,
+   "price": null,
+   "when": "Tuesday to Sunday 12:00–23:00; closed Monday",
+   "url": "https://www.kumarinepal.com/sites/default/files/2026-01/menu.pdf",
+   "dishes": [
+    [
+     "Dal (mixed lentils) with rice",
+     12.0
+    ],
+    [
+     "Vegetable curry (tarkari) with rice",
+     12.0
+    ],
+    [
+     "Spinach with paneer (palak panir), with rice",
+     12.0
+    ],
+    [
+     "Malai kofta (vegetable and cheese balls in cashew sauce), with rice",
+     12.0
+    ],
+    [
+     "Paneer masala, with rice",
+     12.0
+    ],
+    [
+     "Chickpea masala, with rice",
+     12.0
+    ],
+    [
+     "Shahi paneer, with rice",
+     12.0
+    ],
+    [
+     "Aubergine and potato (alu bhanta), with rice",
+     12.0
+    ],
+    [
+     "Okra (bhindi), with rice",
+     12.0
+    ],
+    [
+     "Peas, paneer and mushrooms (matar panir cheu), with rice",
+     12.0
+    ],
+    [
+     "Chicken curry with rice",
+     13.0
+    ],
+    [
+     "Chicken with vegetables",
+     13.0
+    ],
+    [
+     "Chicken with spinach",
+     13.0
+    ],
+    [
+     "Chicken in coconut curry",
+     13.0
+    ],
+    [
+     "Chicken mango",
+     13.0
+    ],
+    [
+     "Chicken with mushrooms",
+     13.0
+    ],
+    [
+     "Vegetable biryani",
+     13.0
+    ],
+    [
+     "Momos (10 dumplings) with vegetables",
+     13.0
+    ],
+    [
+     "Chicken masala",
+     14.0
+    ],
+    [
+     "Chicken korma",
+     14.0
+    ],
+    [
+     "Butter chicken",
+     14.0
+    ],
+    [
+     "Chicken biryani",
+     14.0
+    ],
+    [
+     "Momos with lamb",
+     14.5
+    ],
+    [
+     "Lamb curry",
+     15.0
+    ],
+    [
+     "Lamb with vegetables",
+     15.0
+    ],
+    [
+     "Lamb with spinach",
+     15.0
+    ],
+    [
+     "Lamb in coconut curry",
+     15.0
+    ],
+    [
+     "Lamb biryani",
+     15.5
+    ],
+    [
+     "Momos with chicken",
+     15.5
+    ],
+    [
+     "Tandoori chicken leg",
+     15.9
+    ],
+    [
+     "Paneer tikka",
+     15.9
+    ],
+    [
+     "Pork Nariwal (spicy)",
+     15.9
+    ],
+    [
+     "Pork with cashews (mild)",
+     15.9
+    ],
+    [
+     "Lamb masala",
+     16.0
+    ],
+    [
+     "Lamb korma",
+     16.0
+    ],
+    [
+     "Chicken tikka from the grill",
+     16.9
+    ],
+    [
+     "Lamb Himalaya (spicy)",
+     17.9
+    ],
+    [
+     "Lamb tikka from the grill",
+     17.9
+    ],
+    [
+     "Mixed grill plate",
+     17.9
+    ],
+    [
+     "Himalaya plate (dal bhat)",
+     17.9
+    ],
+    [
+     "Fish (pangasius) Nepali style",
+     17.9
+    ],
+    [
+     "King prawns with ginger and garlic",
+     17.9
+    ],
+    [
+     "King prawns in butter sauce",
+     17.9
+    ],
+    [
+     "Pike-perch with vegetables",
+     17.9
+    ],
+    [
+     "Momo mix (12 pieces)",
+     18.0
+    ],
+    [
+     "Duck with vegetables",
+     18.9
+    ],
+    [
+     "Duck with tomato and mango",
+     18.9
+    ],
+    [
+     "Duck with honey",
+     18.9
+    ],
+    [
+     "Sherpa plate (dal bhat with lamb)",
+     18.9
+    ]
+   ]
+  },
+  {
+   "name": "NOUMì Sushi Lounge",
+   "kind": "vietnamese",
+   "type": "Vietnamese-Asian noodles & sushi",
+   "district": "Friedenau",
+   "address": "Bundesallee 75, 12161",
+   "lunch": false,
+   "community": false,
+   "median": 15.0,
+   "min": 13.0,
+   "max": 28.0,
+   "price": null,
+   "when": "Sun-Thu 12:00-22:00, Fri-Sat 12:00-24:00; weekly lunch menu Mon-Fri 12:00-17:00",
+   "url": "https://noumi-noodles.com/wp-content/uploads/2026/10/NOUMi-Sushi-Lounge-Menu-DEU-neu.pdf",
+   "dishes": [
+    [
+     "Red curry with pumpkin and sweet potato, rice or noodles, with chicken",
+     13.0
+    ],
+    [
+     "Wok vegetables in BBQ sauce, rice or noodles, with chicken",
+     13.0
+    ],
+    [
+     "Wok-fried rice noodles with chicken",
+     13.0
+    ],
+    [
+     "Lukewarm rice bowl with mango and edamame, with chicken",
+     14.0
+    ],
+    [
+     "Sushi set with salmon: 2 nigiri, 8 maki, 8 inside-out (veggie EUR 14, tuna or prawn EUR 15.50)",
+     14.0
+    ],
+    [
+     "Pho noodle soup with wok-tossed beef rump steak (tofu version EUR 14)",
+     15.0
+    ],
+    [
+     "Sushi-rice bowl with salmon sashimi and fried prawn (tuna EUR 16, mixed EUR 17)",
+     15.0
+    ],
+    [
+     "Duck noodle soup with five-spice broth and turmeric noodles",
+     17.0
+    ],
+    [
+     "Spicy chili-oil noodles with salmon (duck EUR 22)",
+     20.0
+    ],
+    [
+     "Grilled salmon and prawns with BBQ sauce and sticky-rice noodles",
+     22.0
+    ],
+    [
+     "Argentine beef fillet with truffle sauce and spinach noodles",
+     28.0
+    ]
+   ]
+  },
+  {
+   "name": "Trattoria Lauretta",
+   "kind": "italian",
+   "type": "Italian trattoria and pizzeria (Roman-style pizza, homemade pasta)",
+   "district": "Tempelhof",
+   "address": "Burgemeisterstraße 74, 12103 Berlin",
+   "lunch": false,
+   "community": false,
+   "median": 15.0,
+   "min": 10.5,
+   "max": 26.5,
+   "price": null,
+   "when": "Tuesday to Sunday from 17:00; closed Monday (evenings only).",
+   "url": "https://trattoria-lauretta.de/speisekarte/",
+   "dishes": [
+    [
+     "Pizza Margherita",
+     10.5
+    ],
+    [
+     "Pizza Sicilia (anchovies, capers, olives, garlic)",
+     12.5
+    ],
+    [
+     "Pizza Tonnata (tuna, onion)",
+     12.5
+    ],
+    [
+     "Pizza Capricciosa",
+     12.5
+    ],
+    [
+     "Pizza Vivace (salami, ham, peppers, mushrooms, olives)",
+     12.5
+    ],
+    [
+     "Calzone (ham, mushrooms, mozzarella)",
+     12.5
+    ],
+    [
+     "Pizza Ortolana (grilled vegetables)",
+     13.5
+    ],
+    [
+     "Pizza Pretara (Tyrolean speck, artichokes, mushrooms)",
+     13.5
+    ],
+    [
+     "Pizza Isola (speck, cherry tomatoes, parmesan)",
+     13.5
+    ],
+    [
+     "Pizza Tirolese (taleggio, speck, rocket)",
+     13.5
+    ],
+    [
+     "Spaghetti with tomato sauce",
+     13.5
+    ],
+    [
+     "Spaghetti aglio, olio e peperoncino",
+     13.5
+    ],
+    [
+     "Pizza Gustosa (spicy salami, mushrooms, dried tomatoes)",
+     14.5
+    ],
+    [
+     "Pizza Lauretta (spicy salami, rocket, pecorino)",
+     14.5
+    ],
+    [
+     "Pizza Emiliana (Parma ham, rocket, parmesan)",
+     14.5
+    ],
+    [
+     "Pizza Gorgonzola and spinach",
+     14.5
+    ],
+    [
+     "Pizza 4 Formaggi",
+     14.5
+    ],
+    [
+     "Pizza Italia (mascarpone, cherry tomatoes, Parma ham)",
+     14.5
+    ],
+    [
+     "Spaghetti carbonara",
+     14.5
+    ],
+    [
+     "Homemade casarecce with Sicilian ricotta pesto",
+     14.5
+    ],
+    [
+     "Pizza Salsiccia (homemade sausage, potatoes, spinach)",
+     15.5
+    ],
+    [
+     "Homemade tagliatelle with chicken, mushrooms and rocket",
+     15.5
+    ],
+    [
+     "Homemade bucatini with gorgonzola cream and spinach",
+     15.5
+    ],
+    [
+     "Pizza Salmone (fresh salmon, courgette, artichokes)",
+     16.5
+    ],
+    [
+     "Pizza Scampi (prawns, garlic)",
+     16.5
+    ],
+    [
+     "Homemade casarecce with homemade sausage",
+     16.5
+    ],
+    [
+     "Homemade bucatini alla Norma (aubergine, pecorino)",
+     16.5
+    ],
+    [
+     "Homemade tagliatelle with fresh salmon and courgette",
+     17.5
+    ],
+    [
+     "Linguine with prawns, cherry tomatoes and chilli",
+     17.5
+    ],
+    [
+     "Milanese: breaded pork-fillet schnitzel with potatoes and vegetables",
+     21.5
+    ],
+    [
+     "Pork-fillet medallion alla romana (Parma ham, sage, white wine)",
+     22.5
+    ],
+    [
+     "Pork-fillet medallion with dried figs and mustard sauce",
+     22.5
+    ],
+    [
+     "Pork-fillet medallion alla parmigiana",
+     22.5
+    ],
+    [
+     "Pork-fillet medallion with gorgonzola sauce",
+     22.5
+    ],
+    [
+     "Pork-fillet medallion with Calvados and apple",
+     22.5
+    ],
+    [
+     "Grilled salmon fillet with herbs",
+     22.5
+    ],
+    [
+     "Salmon fillet in pink-pepper sauce",
+     23.5
+    ],
+    [
+     "Pike-perch fillet with cherry tomatoes in white-wine sauce",
+     23.5
+    ],
+    [
+     "Grilled king prawns with garlic and chilli",
+     25.5
+    ],
+    [
+     "King prawns with capers and olives",
+     26.5
+    ]
+   ]
+  },
+  {
+   "name": "Weyers",
+   "kind": "german",
+   "type": "German restaurant with a weekly lunch menu",
+   "district": "Wilmersdorf",
+   "address": "Pariser Straße 16, 10719 Berlin",
+   "lunch": true,
+   "community": false,
+   "median": 15.0,
+   "min": 15.0,
+   "max": 16.0,
+   "price": null,
+   "when": "Lunch menu 12:00–16:00, Monday to Friday; restaurant open Monday–Friday 11:30–24:00, weekends 11:00–24:00",
+   "url": "https://weyers-restaurant.de/wochen-saison/"
+  },
+  {
+   "name": "Kadterschmiede Küfa",
+   "kind": "community",
+   "type": "Kitchen for all (Küfa) in a squat bar (Rigaer 94), vegan",
+   "district": "Friedrichshain",
+   "address": "Rigaer Str. 94",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Thu 20:00 weekly; Wed 20:00 except the 1st Wednesday of the month, which is the alcohol-free 'Sober Küfa' at 19:00",
+   "url": "https://radar.squat.net/en/event/berlin/kadterschmiede/2026-11-05/kufa-kitchen-all"
+  },
+  {
+   "name": "Kiezküche im Kiezhaus Agnes Reinhold",
+   "kind": "community",
+   "type": "Neighbourhood kitchen for all (Küfa), mostly vegan",
+   "district": "Wedding",
+   "address": "Afrikanische Straße 74, 13351",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Every Tuesday 18:00-20:00",
+   "url": "https://www.kiezhaus.org/kk-oktober-2026/"
+  },
+  {
+   "name": "Küfa im JUP (Unabhängiges Jugendzentrum Pankow)",
+   "kind": "community",
+   "type": "Kitchen for all (Küfa) in an independent youth centre, mostly vegan",
+   "district": "Pankow",
+   "address": "Florastr. 84, 13187",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Wed 18:00 weekly; on the 1st Wednesday of the month at 19:00, cooked by the Kiezteam Pankow (housing campaign group)",
+   "url": "https://radar.squat.net/en/node/562678"
+  },
+  {
+   "name": "Queere Küfa im Wedding (PA58)",
+   "kind": "community",
+   "type": "Queer kitchen for all (Küfa), vegan",
+   "district": "Gesundbrunnen",
+   "address": "Prinzenallee 58, 13359",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "1st Friday of the month from 19:30 (no date in January)",
+   "url": "https://radar.squat.net/en/node/566290"
+  },
+  {
+   "name": "Soli-Küfa in der B-Lage",
+   "kind": "community",
+   "type": "Kitchen for all (Küfa) in a left-wing bar, vegan",
+   "district": "Neukölln",
+   "address": "Mareschstr. 1, 12055",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Tue and Wed 19:00",
+   "url": "https://radar.squat.net/en/node/581945"
+  },
+  {
+   "name": "Solicafé Klatsche im RegenbogenCafé",
+   "kind": "community",
+   "type": "Solidarity café with a kitchen for all (Küfa), vegan",
+   "district": "Kreuzberg",
+   "address": "Lausitzer Str. 22a, 10999",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Thursdays, café 15:00-22:00, kitchen for all usually from 19:00",
+   "url": "https://radar.squat.net/en/node/583546"
+  },
+  {
+   "name": "Vegane Küfa im KuBiZ",
+   "kind": "community",
+   "type": "Kitchen for all (Küfa) in a culture and education centre, vegan",
+   "district": "Weißensee",
+   "address": "Bernkasteler Str. 78, 13088",
+   "lunch": false,
+   "community": true,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "price": "Donation",
+   "when": "Wednesdays from about 20:15, before the free film",
+   "url": "https://radar.squat.net/en/node/558644"
+  },
+  {
+   "name": "Mittagessen für Alle – Mehrgenerationenhaus Wassertor",
+   "kind": "community",
+   "type": "Neighbourhood-centre lunch (Nachbarschaftscafé)",
+   "district": "Kreuzberg",
+   "address": "Wassertorstraße 48, 10969",
+   "lunch": false,
+   "community": true,
+   "median": 2.0,
+   "min": 2.0,
+   "max": 2.0,
+   "price": "€2.00",
+   "when": "Tue and Thu 13:00-14:30 (not on public holidays)",
+   "url": "https://mgh-wassertor.de/events/mittagessen-fuer-alle/"
+  },
+  {
+   "name": "Mittagstisch Kiezspinne (Nachbarschaftshaus Orangerie)",
+   "kind": "community",
+   "type": "Neighbourhood-centre lunch, home-made German food",
+   "district": "Lichtenberg",
+   "address": "Schulze-Boysen-Straße 38, 10365",
+   "lunch": false,
+   "community": true,
+   "median": 6.0,
+   "min": 6.0,
+   "max": 6.0,
+   "price": "€6.00",
+   "when": "Lunch Mon–Fri from 12:00",
+   "url": "https://www.kiezspinne-fas.org/service/gastronomie/speiseplan/"
+  }
+ ]
+}

@@ -110,6 +110,11 @@
 
   /* always free */
 
+  /* cheap food: the price where the time is on an event */
+  .row.food{grid-template-columns:62px 1fr}
+  .row.food .t{font-size:14px}
+  .row .lo{color:var(--warn);font-weight:700}
+
   /* her own list, shown inside the normal tabs */
   .star{font-size:12.5px;font-weight:700;color:var(--warn);white-space:nowrap}
   .mrow.my{align-items:baseline}
@@ -159,6 +164,7 @@
       <button class="tab" role="tab" data-tab="week"    aria-selected="false">This week <span class="n" id="nWeek"></span></button>
       <button class="tab" role="tab" data-tab="regular" aria-selected="false">Every week <span class="n" id="nReg"></span></button>
       <button class="tab" role="tab" data-tab="free"    aria-selected="false">Always free <span class="n" id="nFree"></span></button>
+      <button class="tab" role="tab" data-tab="food"    aria-selected="false">Cheap food <span class="n" id="nFood"></span></button>
       <button class="tab" role="tab" data-tab="manual"  aria-selected="false">More sites <span class="n" id="nManual"></span></button>
      </div>
       <input class="search" id="search" type="search" placeholder="Search…" aria-label="Search">
@@ -519,6 +525,60 @@ function viewFree(){
     h+=`<section class="kb" style="--c:${c}"><div class="kh"><span class="sq"></span>${esc(label)}<span class="n">${ps.length}</span></div>${ps.map(placeRow).join("")}</section>`;}
   return h+`</div>`;
 }
+/* Cheap food: places to eat where half the main dishes cost €15 or less,
+   from each place's own 2026 menu (docs/food.json). One column per cuisine,
+   cheapest first; the price on the left is the middle price of the mains. */
+const FOOD_KINDS=[
+  ["german","German & Austrian","#7E5330"],["vietnamese","Vietnamese","#C93A17"],
+  ["italian","Italian & pizza","#16683D"],["indian","Indian & South Asian","#B65508"],
+  ["japanese","Japanese & Korean","#B8357F"],["chinese","Chinese","#C42D52"],
+  ["thai","Thai & Lao","#00756F"],["mideast","Middle Eastern, Turkish & Greek","#224F86"],
+  ["street","Burgers, burritos & street food","#5B3A8E"],["soup","Soup bars","#3A73A0"],
+  ["cafe","Cafés","#7A5A9C"],["other","Other cuisines","#5E5E63"],
+  ["community","Community kitchens","#000000"]];
+const FKIND=Object.fromEntries(FOOD_KINDS.map(([id,label,c])=>[id,{label,c}]));
+const foodState={kinds:new Set(),when:""};      // when: "" | "allday" | "lunch"
+let FOOD={checked:null,places:[]};
+const eur=v=>"€"+(Math.round(v*100)%100?v.toFixed(2):String(Math.round(v)));
+function foodChips(){
+  const box=document.getElementById("cats");box.innerHTML="";
+  const mk=(label,c,on,click)=>{const b=document.createElement("button");b.className="chip";
+    b.style.setProperty("--c",c);b.setAttribute("aria-pressed",on?"true":"false");
+    b.innerHTML=`<span class="sq"></span>${esc(label)}`;b.onclick=click;box.appendChild(b);};
+  mk("All day","#0B6B3A",foodState.when==="allday",()=>{foodState.when=foodState.when==="allday"?"":"allday";foodChips();render();});
+  mk("Lunch only","#8A5A00",foodState.when==="lunch",()=>{foodState.when=foodState.when==="lunch"?"":"lunch";foodChips();render();});
+  const present=new Set(FOOD.places.map(p=>p.kind));
+  for(const [id,label,c] of FOOD_KINDS){if(!present.has(id))continue;
+    mk(label,c,foodState.kinds.has(id),()=>{foodState.kinds.has(id)?foodState.kinds.delete(id):foodState.kinds.add(id);foodChips();render();});}
+}
+function foodRow(p){
+  const price=p.price||eur(p.median);
+  const range=p.community?"":(p.min!=null&&p.max!=null&&p.max>p.min?`mains ${eur(p.min)}–${eur(p.max)}`:`mains ${eur(p.median)}`);
+  const map=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name+", "+p.address+", Berlin")}`;
+  const meta=[range?`<b>${range}</b>`:"",
+    `<a href="${esc(map)}" target="_blank" rel="noopener" title="${esc(p.address)}">${esc(p.district)}</a>`,
+    p.lunch?`<span class="lo">Lunch only</span>`:"", p.type?esc(p.type):""].filter(Boolean).join(" · ");
+  const tip=p.dishes?p.dishes.map(([n,v])=>`${n}: ${eur(v)}`).join("\n"):(p.lunch?"Weekly lunch menu, the dishes change every week":"");
+  return `<div class="row food"><span class="t">${esc(price)}</span>
+    <div class="b"><div><a class="ti" href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(tip)}">${esc(p.name)}</a></div>
+    <div class="m">${meta}</div>${p.when?`<div class="d">${esc(p.when)}</div>`:""}</div></div>`;
+}
+function viewFood(){
+  const rows=FOOD.places.filter(p=>
+    (!foodState.kinds.size||foodState.kinds.has(p.kind))
+    &&(!foodState.when||(foodState.when==="lunch"?p.lunch:(!p.lunch&&!p.community)))
+    &&(!state.q||[p.name,p.type,p.district,p.address,FKIND[p.kind]&&FKIND[p.kind].label,
+        ...(p.dishes||[]).map(d=>d[0])].filter(Boolean).join(" ").toLowerCase().includes(state.q)));
+  const when=FOOD.checked?new Date(FOOD.checked+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"";
+  setCount(rows.length,`cheap ${rows.length===1?"place":"places"} to eat${when?`, prices checked ${when}`:""}`);
+  if(!rows.length)return empty("Nothing here","No places match. Turn off a filter or clear the search.");
+  const by=new Map();for(const p of rows){if(!by.has(p.kind))by.set(p.kind,[]);by.get(p.kind).push(p);}
+  let h=`<div class="board">`;
+  for(const [id,label,c] of FOOD_KINDS){const ps=by.get(id);if(!ps)continue;
+    ps.sort((a,b)=>(a.median||0)-(b.median||0)||a.name.localeCompare(b.name,"de"));
+    h+=`<section class="kb" style="--c:${c}"><div class="kh"><span class="sq"></span>${esc(label)}<span class="n">${ps.length}</span></div>${ps.map(foodRow).join("")}</section>`;}
+  return h+`</div>`;
+}
 /* her sources, as she grouped them, with what the site has from each — or what is missing */
 function mySourceRows(){
   const out=[];
@@ -567,10 +627,11 @@ function viewManual(){
 const empty=(h,b)=>`<div class="state"><b>${esc(h)}</b>${esc(b)}</div>`;
 function setCount(n,kind){document.getElementById("count").textContent=`${n} ${kind}`;}
 function render(){
-  const v={today:viewToday,week:viewWeek,regular:viewRegular,free:viewFree,manual:viewManual}[state.tab];
+  const v={today:viewToday,week:viewWeek,regular:viewRegular,free:viewFree,food:viewFood,manual:viewManual}[state.tab];
   const cats=document.getElementById("cats");
-  if(state.tab==="free"){if(cats.dataset.mode!=="free"){freeChips();cats.dataset.mode="free";}cats.style.display="flex";}
-  else{if(cats.dataset.mode==="free"){buildKindChips();cats.dataset.mode="";}cats.style.display=POOLS[state.tab]?"flex":"none";}
+  const mode=state.tab==="free"||state.tab==="food"?state.tab:"";
+  if(cats.dataset.mode!==mode){({free:freeChips,food:foodChips}[mode]||buildKindChips)();cats.dataset.mode=mode;}
+  cats.style.display=mode||POOLS[state.tab]?"flex":"none";
   document.getElementById("feed").innerHTML=v();
 }
 
@@ -683,6 +744,7 @@ function tabCounts(){
   let mineN=0;for(let d=0;d<7;d++)mineN+=listCardsFor(d,null).length;
   document.getElementById("nReg").textContent=poolSize("regular")+mineN;
   document.getElementById("nFree").textContent=DATA.always_free.length;
+  document.getElementById("nFood").textContent=FOOD.places.length||"";
   document.getElementById("nManual").textContent=DATA.manual_check.length+myItemCount();
 }
 
@@ -694,6 +756,8 @@ fetch("my_list.json?_="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{MY=j;_l
     if(d.generated_at){const ago=Math.round((Date.now()-new Date(d.generated_at))/36e5);
       document.getElementById("updated").textContent=", updated "+(ago<1?"just now":ago+"h ago");}
     buildKindChips();tabCounts();render();
+    fetch("food.json?_="+Date.now()).then(r=>r.ok?r.json():null).then(j=>{
+      if(j&&j.places){FOOD=j;tabCounts();if(state.tab==="food"){document.getElementById("cats").dataset.mode="x";render();}}}).catch(()=>{});
   })
   .catch(err=>{
     document.getElementById("feed").innerHTML=`<div class="state"><b>Couldn't load data</b>data.json didn't load (${esc(err.message)}).</div>`;
