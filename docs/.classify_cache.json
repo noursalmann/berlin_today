@@ -17460,5 +17460,45 @@
 "summary": "Evening tour of the exhibition at the former Stasi headquarters in Lichtenberg, on how the Stasi worked and how citizens stopped it in 1990.",
 "by": "claude-task",
 "ctx": true
+},
+"Deutsch Happens! @ Kodex Bierhaus 💬 @ ackerstr29": {
+"title": "Deutsch Happens! German Practice Evening at Kodex Bierhaus",
+"kind": "german",
+"audience": "everyone",
+"summary": "A casual, social evening to practise speaking German in a relaxed setting. All levels welcome, from beginners to advanced.",
+"by": "claude-task",
+"ctx": true
+},
+"Deutsch Happens! @ Kodex Bierhaus 💬 @ bierhausackerstr29": {
+"title": "Deutsch Happens! German Practice Evening at Kodex Bierhaus",
+"kind": "german",
+"audience": "everyone",
+"summary": "German language practice meetup at Kodex Bierhaus. Indoors and wheelchair accessible; food available.",
+"by": "claude-task",
+"ctx": true
+},
+"🎄 Berlin Coworking Xmas party at Alexanderplatz🎁": {
+"title": "Berlin Coworking Christmas Party at Alexanderplatz",
+"kind": "party",
+"audience": "everyone",
+"summary": "The annual Christmas party of a Berlin coworking community, held at Alexanderplatz.",
+"by": "claude-task",
+"ctx": true
+},
+"¿GLEICHGESCHALTET": {
+"title": "¿GLEICHGESCHALTET",
+"kind": "film",
+"audience": "everyone",
+"summary": "At an independent cinema, bar and bistro in Neukölln.",
+"by": "claude-task",
+"ctx": true
+},
+"AI Series: UCL - Robert McCarthy": {
+"title": "AI Series: Robert McCarthy (UCL)",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk in an AI series at TU Berlin by Robert McCarthy, a PhD student at University College London.",
+"by": "claude-task",
+"ctx": true
 }
 }
