@@ -13,6 +13,7 @@ that still lacks a proper label to `docs/needs_labels.json`. Each entry has:
   place in `venue` only (that place's name may go in the English title).
 - `venue`, `site_category`, `date`
 - `about` — the event's own description from its web page (may be empty)
+- `url` — the event's own page
 
 Your job: give each entry an English title, a kind, an audience, and a short
 summary, then merge and push.
@@ -23,8 +24,11 @@ summary, then merge and push.
 2. Read `docs/needs_labels.json`. If it is `[]`, stop — nothing to do.
 3. Read the rules in `sources/classify.py` (the `_PROMPT` text). Follow them
    exactly: allowed values for `kind` and `audience`, length limits, and above
-   all: **the summary uses only what the title and `about` say. Never invent.**
-   If there is nothing beyond the title, use `""` for summary.
+   all: **the summary uses only what the title, `about` and the event's own page
+   say. Never invent.** If there is nothing beyond the title, use `""` for summary.
+   When an entry has no `about` text, open its `url` and write the summary from
+   what that page says about this event. If the page lists many events (a
+   homepage or programme overview), leave the summary `""`.
 4. Label in chunks of about 40 entries so you stay careful. Base the summary on
    `about` when it exists: what the thing is, who runs it, what you see or do.
    If `about` says registration is required, end with "Registration required."
@@ -38,8 +42,9 @@ summary, then merge and push.
 
 ## Rules
 
-- Do not fetch event websites — the page text is already in `about`
-  (gratis-in-berlin.de refuses bursts of requests).
+- Open an event page only for entries with no `about` text, one page at a time.
+  Never open gratis-in-berlin.de, instagram.com, facebook.com or stressfaktor
+  pages (they refuse automatic visits) — leave those summaries `""`.
 - Do not change code, config, the site, or any other file.
 - If the push is rejected, `git pull --rebase origin main` and push again once.
 - If anything else fails, stop and leave the repo unchanged.

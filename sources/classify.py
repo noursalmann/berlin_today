@@ -387,7 +387,8 @@ def classify_events(events: list, cfg: dict) -> dict:
         if k and (hit is None or (about and not hit.get("ctx"))) and k not in pending:
             pending[k] = {"key": k, "venue": (e.venue or "")[:80],
                           "site_category": getattr(e, "site_category", None),
-                          "about": about[:700], "date": (e.start or "")[:10]}
+                          "about": about[:700], "date": (e.start or "")[:10],
+                          "url": e.url or ""}
     try:
         (_CACHE.parent / "needs_labels.json").write_text(
             json.dumps(sorted(pending.values(), key=lambda x: x["date"]),
