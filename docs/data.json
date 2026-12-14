@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T10:25:42.858487+00:00",
- "count": 667,
+ "generated_at": "2026-12-14T10:51:08.421392+00:00",
+ "count": 674,
  "counts": {
-  "events": 667,
-  "recurring": 235,
-  "oneoff": 432,
+  "events": 674,
+  "recurring": 237,
+  "oneoff": 437,
   "always_free": 231,
-  "manual_check": 249
+  "manual_check": 300
  },
  "sources": {
   "cal:Berlin regulars": 0,
@@ -54,11 +54,12 @@
   "cal:German English Language Exchange (Tuesdays)": 1,
   "cal:Stadtteilzentrum Friedrichsfelde": 0,
   "cal:Stadtteilzentrum Marie-Li (Marienfelde & Lichtenrade)": 0,
-  "cal:Stadtteilzentren Hohenschönhausen (Welsekiosk, Ostseeviertel)": 4,
+  "cal:Stadtteilzentren Hohenschönhausen (Welsekiosk, Ostseeviertel)": 5,
   "cal:Stadtteilzentrum Kladow": 1,
   "cal:Stadtteilzentrum Prenzlauer Berg": 0,
   "cal:Kiezladen WaMa (Kiezbund)": 0,
   "cal:Stadtteilzentrum Gatow (Nachbarschaftshaus an der Havel)": 0,
+  "cal:Villa Kuriosum": 0,
   "rss:Board-games guide (all nights)": 0,
   "rss:Berliner Stadtteilzentren": 0,
   "rss:VskA Berlin": 0,
@@ -4064,6 +4065,36 @@
    "id": "e360d76dc20abf5c6d5ba33d106370fe3edae854"
   },
   {
+   "title": "Sketch Union",
+   "start": "2026-12-15T17:45:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/604990",
+   "end": "2026-12-15T19:30:00+01:00",
+   "venue": "Spätverkauf L5 Lenaustr. 5 Berlin",
+   "area": null,
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "Hey, du suchst einen Raum, in dem du deine Zeichen- oder Malprojekte alleine oder mit anderen umsetzen kannst? Du wünschst dir einen regelmäßigen Termin, um deine kreative Seite auszuleben? Super – ich nämlich auch! Komm gerne zur angegebenen Zeit zum L5 Späti und lass uns gemeinsam malen. Das Ganze ist kostenlos, und Material musst du selbst mitbringen. Es handelt sich nicht um einen angeleiteten Workshop. Von artsy bis Graffiti ist alles willkommen. Zeit und Ort können sich für zukünftige Veranstaltungen noch ändern. Aktuell ist Platz für circa 8 Personen. Komm einfach vorbei! Hey, are you l",
+   "recurring": true,
+   "recurrence": "Every week — next on 15 Dec (3 more dates)",
+   "dates": [
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-29"
+   ],
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "f095c6cc01e29c1ac1277a23b74c3f6bdcdbefd2"
+  },
+  {
    "title": "German–English language exchange at Zum böhmischen Dorf",
    "start": "2026-12-15T18:00:00+00:00",
    "source": "cal:German English Language Exchange (Tuesdays)",
@@ -5479,6 +5510,32 @@
    "id": "a904b40eaf01952b84dacc823d13d92b62835d74"
   },
   {
+   "title": "Sing mit – Singen für alle",
+   "start": "2026-12-16T16:00:00+01:00",
+   "source": "cal:Stadtteilzentren Hohenschönhausen (Welsekiosk, Ostseeviertel)",
+   "url": "https://vav-lichtenberg.de/aktuelles/sing-mit-singen-fuer-alle-16/",
+   "end": "2026-12-16T16:00:00+01:00",
+   "venue": "Schmökerstube (Raum 1.17), Ribnitzer Str. 1b, Berlin, 13051",
+   "area": "Lichtenberg",
+   "category": "music",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "music",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "883d618301e6c9e10b43e840772bb7d6cd1d9e84"
+  },
+  {
    "title": "Offener Bastelnachmittag",
    "start": "2026-12-16T16:00:00+01:00",
    "source": "cal:Stadtteilzentrum Kladow",
@@ -6419,6 +6476,36 @@
    "summary": "English-language stand-up at The Wall Comedy Club, where experienced comics speak their mind and go for the funniest thing they can think of.",
    "classified_by": "claude-task",
    "id": "6ca87a19a9d11eee0f5a25122d9f6f194d1b3aaa"
+  },
+  {
+   "title": "VideoKino",
+   "start": "2026-12-16T20:45:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/604676",
+   "end": "2026-12-16T20:45:00+01:00",
+   "venue": "KuBiZ Bernkasteler Str. 78 Berlin",
+   "area": null,
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "FAHRSTUHL ZUM SCHAFOTT Krimi, Frankreich 1957, 90 min, R: Louis Malle Julien und Florence sind ein Liebespaar, doch Florence ist mit dem älteren Rüstungsunternehmer Simon verheiratet, in dessen Unternehmen Julien arbeitet. Zusammen denken sie sich einen Plan für den perfekten Mord aus: Julien erschießt Simon in seinem Büro, lässt es nach Selbstmord aussehen und hat auch noch ein unwiderlegbares Alibi. Doch er macht kleinen Fehler, und als er eine verräterische Spur beseitigen will, passiert etwas Unvorhergesehenes... Louis Malle entwickelt in seinem Erstlingswerk die raffinierte Kriminalhandlu",
+   "recurring": true,
+   "recurrence": "Every week — next on 16 Dec (3 more dates)",
+   "dates": [
+    "2026-12-16",
+    "2026-12-23",
+    "2026-12-30"
+   ],
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "a5193b1e9fe499be41b7ba78e517387eee513836"
   },
   {
    "title": "Wild Wednesday with Muff Case (70s Prog-Rock, Berlin)",
@@ -11383,6 +11470,32 @@
    "id": "a571cc9d3d224742b0bd0e69899d308884316534"
   },
   {
+   "title": "Wello Rauschs Karaoke Gala",
+   "start": "2026-12-19T21:00:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/604608",
+   "end": "2026-12-19T21:00:00+01:00",
+   "venue": "Baiz Schönhauser Allee 26 A Berlin",
+   "area": null,
+   "category": "music",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "Singen, performen, tanzen, trinken & leuchten im Glanze eurer Lieblingssongs! Sieben Jahrzehnte von Glück bis Frust stehen zur Auswahl aus allen Stilen! Von euch in Brand gesetzt auf der schicken Baiz Bühne mit perfektem Sound & herzlichem Ambiente! Keep empathy burning! Eintritt frei, Bier kalt und wer singt, der trinkt! Pfeffi für die Sänger.",
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "music",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "170cf3a03199a51c2e2f549f7ebf7c02837d61c9"
+  },
+  {
    "title": "4th Advent Laughter Yoga on Tempelhofer Feld",
    "start": "2026-12-20T00:00:00+01:00",
    "source": "gib:gratis-in-berlin",
@@ -12904,6 +13017,32 @@
    "id": "b2181daef85f3f0abcd0bef333b06d524f68714e"
   },
   {
+   "title": "LatinoKino",
+   "start": "2026-12-22T20:15:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/604669",
+   "end": "2026-12-22T20:15:00+01:00",
+   "venue": "KuBiZ Bernkasteler Str. 78 Berlin",
+   "area": null,
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "Offenes Filmtreffen (auf Spanisch) - Cita abierta de cine (en español) Wir organisieren ein völlig offenes Treffen für alle. Wir bringen ein paar Filmvorschläge auf Spanisch mit, meistens aus Lateinamerika, und entscheiden dann spontan, was wir schauen. Wie immer, schauen wir zusammen die Trailer an und entscheiden dann, was wir sehen wollen. Dieses Mal stehen zur Auswahl: Alle Filme laufen mit englischen Untertiteln – bringt also gern auch Freund*innen mit! 😊 Der Eintritt ist natürlich kostenlos. Leider gibt es bei uns nicht regelmäßig organisiertes Essen oder Getränke, deshalb könnt ihr euch",
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "f6a8f7729ee1f268d75e40c501dc64992f7cd718"
+  },
+  {
    "title": "Open Creative Meetup",
    "start": "2026-12-23T13:00:00+01:00",
    "source": "gib:gratis-in-berlin",
@@ -13804,6 +13943,32 @@
    "summary": "Come alone or with friends, bring your own games or discover new ones; each month a featured game is prepared to try out. No registration needed.",
    "classified_by": "claude-task",
    "id": "92523c09384fff45634d8c568804fcb0cce11b0a"
+  },
+  {
+   "title": "LatinoKino",
+   "start": "2026-12-29T20:15:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/604670",
+   "end": "2026-12-29T20:15:00+01:00",
+   "venue": "KuBiZ Bernkasteler Str. 78 Berlin",
+   "area": null,
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "Offenes Filmtreffen (auf Spanisch) - Cita abierta de cine (en español) Wir organisieren ein völlig offenes Treffen für alle. Wir bringen ein paar Filmvorschläge auf Spanisch mit, meistens aus Lateinamerika, und entscheiden dann spontan, was wir schauen. Wie immer, schauen wir zusammen die Trailer an und entscheiden dann, was wir sehen wollen. Dieses Mal stehen zur Auswahl: Alle Filme laufen mit englischen Untertiteln – bringt also gern auch Freund*innen mit! 😊 Der Eintritt ist natürlich kostenlos. Leider gibt es bei uns nicht regelmäßig organisiertes Essen oder Getränke, deshalb könnt ihr euch",
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "8169d666449a62efa88cd73e18fa8f3a6d574bd2"
   },
   {
    "title": "Women's Language Café on Work and Job Hunting",
@@ -17245,6 +17410,32 @@
    "summary": "Peel and chop rejected vegetables into a big soup for the next day's \"Wir haben es satt!\" protest, with music, dancing and talk at ZK/U.",
    "classified_by": "claude-task",
    "id": "661ef69e2493f7f187f6fc64d2d4d2cb11c55b2d"
+  },
+  {
+   "title": "Schnippeldisko",
+   "start": "2027-01-15T18:00:00+01:00",
+   "source": "web:Radar (self-organised spaces)",
+   "url": "https://radar.squat.net/en/node/606604",
+   "end": "2027-01-16T00:00:00+01:00",
+   "venue": "ZK/U - Zentrum für Kunst und Urbanistik Siemensstraße 27, 10551 Berlin Berlin",
+   "area": "Mitte",
+   "category": "misc",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": "Auch 2027 findet am Vorabend des \"Wir haben es satt!\"-Protests wieder die Schnippeldisko statt: ein Format von Slow Food Youth, dem “Wir haben es satt!”-Bündnis, INKOTA und der Romero Initiative (CIR). Es erwarten euch Workshops, Musik und spannende Inputs rund um Agrarwende, Ernährung und Landwirtschaft. In diesem Jahr steht die Veranstaltung unter dem Motto „Solidarisch Gemüse retten, Agrarökologie feiern“ und setzt ein Zeichen für eine gerechte Agrar- und Ernährungswende. Außerdem werden wieder hunderte Engagierte krummes Gemüse schälen und schnippeln, das wegen bestimmter Marktnormen ausso",
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": false,
+   "date_source": "ical",
+   "title_orig": null,
+   "kind": "misc",
+   "audience": "everyone",
+   "summary": null,
+   "classified_by": "rules",
+   "id": "361b610d8932fbde37c9009913fa7b010d459edb"
   },
   {
    "title": "Produce & Juice – Creative Workshop for Adults",
@@ -23243,6 +23434,363 @@
    "name": "Sonntags-Club",
    "url": "https://sonntags-club.de",
    "group": "Queer & LGBTQ+ community / culture centres (free events, counselling, café)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 412,
+   "name": "B-Lage",
+   "url": "https://b-lage.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 409,
+   "name": "Babylonia",
+   "url": "https://babylonia.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 410,
+   "name": "Bandito Rosso",
+   "url": "https://banditorosso.net/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 411,
+   "name": "Bibliothek der Freien",
+   "url": "https://bibliothekderfreien.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 413,
+   "name": "BLO-Ateliers",
+   "url": "https://blo-ateliers.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 414,
+   "name": "Bunte Kuh",
+   "url": "https://buntekuhverein.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 415,
+   "name": "Café Cralle",
+   "url": "https://cafecralle.wordpress.com/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 416,
+   "name": "Café Laika",
+   "url": "https://laika-neukoelln.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 417,
+   "name": "Café Morgenrot",
+   "url": "https://cafe-morgenrot.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 418,
+   "name": "Eiszeit-Kino",
+   "url": "https://eiszeit-kino.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 420,
+   "name": "f.a.q. Infoladen",
+   "url": "https://faq-infoladen.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 419,
+   "name": "Familiengarten Kotti",
+   "url": "https://kotti-berlin.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 421,
+   "name": "FAU-Lokal",
+   "url": "https://berlin.fau.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 422,
+   "name": "Filmrisz",
+   "url": "https://filmrisz.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 423,
+   "name": "Frauenzentrum Schokofabrik",
+   "url": "https://frauenzentrum-schokofabrik.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 424,
+   "name": "Groni50",
+   "url": "https://groni50.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 425,
+   "name": "Haus der Demokratie und Menschenrechte",
+   "url": "https://hausderdemokratie.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 426,
+   "name": "Hausprojekt Burge",
+   "url": "https://syndikat.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 427,
+   "name": "Jockel Biergarten",
+   "url": "https://jockel-biergarten.com/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 430,
+   "name": "K-Fetisch",
+   "url": "https://kfetisch.blogsport.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 408,
+   "name": "K9",
+   "url": "https://kinzig9.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 428,
+   "name": "Kalabal!k",
+   "url": "https://kalabalik.blackblogs.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 429,
+   "name": "Keimzelle",
+   "url": "https://keimzelle.blackblogs.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 431,
+   "name": "Kiezladen Sonnenallee 154",
+   "url": "https://kiezladen.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 432,
+   "name": "KuBiZ",
+   "url": "https://kubiz-wallenberg.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 433,
+   "name": "Kulturfabrik Moabit",
+   "url": "https://kulturfabrik-moabit.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 434,
+   "name": "Kurt-Lade-Klub",
+   "url": "https://kurtladeklub.jimdo.com/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 435,
+   "name": "Lauschangriff",
+   "url": "https://lauschangriff-berlin.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 436,
+   "name": "Linie 206",
+   "url": "https://linie206.blackblogs.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 437,
+   "name": "M29",
+   "url": "https://hausprojekt-m29.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 438,
+   "name": "Meuterei",
+   "url": "https://meuterei.tk/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 439,
+   "name": "Möbel Olfe",
+   "url": "https://moebel-olfe.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 440,
+   "name": "Neue Zukunft",
+   "url": "https://neue-zukunft.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 441,
+   "name": "ORi",
+   "url": "https://ori-berlin.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 442,
+   "name": "Potse",
+   "url": "https://potse.squat.net/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 443,
+   "name": "Projektraum H48",
+   "url": "https://projektraum.h48.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 444,
+   "name": "Rauch-Haus",
+   "url": "https://rauchhaus1971.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 445,
+   "name": "Rotes Café",
+   "url": "https://rotescafe.blogsport.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 446,
+   "name": "Supamolly",
+   "url": "https://supamolli.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 447,
+   "name": "Systemfehler (free shop)",
+   "url": "https://systemfehler-berlin.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 448,
+   "name": "Tommy-Weisbecker-Haus",
+   "url": "https://schicksaal.tommyhaus.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 449,
+   "name": "Traumreparatur Projektraum",
+   "url": "https://traumreparatur.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 450,
+   "name": "Tristeza",
+   "url": "https://tristezakollektiv.wordpress.com/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 451,
+   "name": "Trude Ruth & Goldammer",
+   "url": "https://ruthgoldammer.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 452,
+   "name": "Tuntenhaus",
+   "url": "https://ka86.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 453,
+   "name": "UJZ Karlshorst",
+   "url": "https://ujzkarlshorst.noblogs.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 454,
+   "name": "Vetomat",
+   "url": "https://vetomat.net/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 459,
+   "name": "Vierte Welt",
+   "url": "https://viertewelt.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 455,
+   "name": "Wagenburg Lohmühle",
+   "url": "https://lohmuehle-berlin.de/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 456,
+   "name": "WB13",
+   "url": "https://wb13.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+   "reason": "no calendar feed"
+  },
+  {
+   "id": 457,
+   "name": "Zwille",
+   "url": "https://zwille.org/",
+   "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
    "reason": "no calendar feed"
   },
   {
