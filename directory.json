@@ -4003,5 +4003,526 @@
   "yours": false,
   "status": "live",
   "free": null
+ },
+ {
+  "id": 408,
+  "name": "K9",
+  "url": "https://kinzig9.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 409,
+  "name": "Babylonia",
+  "url": "https://babylonia.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 410,
+  "name": "Bandito Rosso",
+  "url": "https://banditorosso.net/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 411,
+  "name": "Bibliothek der Freien",
+  "url": "https://bibliothekderfreien.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 412,
+  "name": "B-Lage",
+  "url": "https://b-lage.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 413,
+  "name": "BLO-Ateliers",
+  "url": "https://blo-ateliers.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 414,
+  "name": "Bunte Kuh",
+  "url": "https://buntekuhverein.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 415,
+  "name": "Café Cralle",
+  "url": "https://cafecralle.wordpress.com/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 416,
+  "name": "Café Laika",
+  "url": "https://laika-neukoelln.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 417,
+  "name": "Café Morgenrot",
+  "url": "https://cafe-morgenrot.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 418,
+  "name": "Eiszeit-Kino",
+  "url": "https://eiszeit-kino.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 419,
+  "name": "Familiengarten Kotti",
+  "url": "https://kotti-berlin.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 420,
+  "name": "f.a.q. Infoladen",
+  "url": "https://faq-infoladen.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 421,
+  "name": "FAU-Lokal",
+  "url": "https://berlin.fau.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 422,
+  "name": "Filmrisz",
+  "url": "https://filmrisz.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 423,
+  "name": "Frauenzentrum Schokofabrik",
+  "url": "https://frauenzentrum-schokofabrik.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 424,
+  "name": "Groni50",
+  "url": "https://groni50.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 425,
+  "name": "Haus der Demokratie und Menschenrechte",
+  "url": "https://hausderdemokratie.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 426,
+  "name": "Hausprojekt Burge",
+  "url": "https://syndikat.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 427,
+  "name": "Jockel Biergarten",
+  "url": "https://jockel-biergarten.com/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 428,
+  "name": "Kalabal!k",
+  "url": "https://kalabalik.blackblogs.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 429,
+  "name": "Keimzelle",
+  "url": "https://keimzelle.blackblogs.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 430,
+  "name": "K-Fetisch",
+  "url": "https://kfetisch.blogsport.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 431,
+  "name": "Kiezladen Sonnenallee 154",
+  "url": "https://kiezladen.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 432,
+  "name": "KuBiZ",
+  "url": "https://kubiz-wallenberg.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 433,
+  "name": "Kulturfabrik Moabit",
+  "url": "https://kulturfabrik-moabit.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 434,
+  "name": "Kurt-Lade-Klub",
+  "url": "https://kurtladeklub.jimdo.com/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 435,
+  "name": "Lauschangriff",
+  "url": "https://lauschangriff-berlin.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 436,
+  "name": "Linie 206",
+  "url": "https://linie206.blackblogs.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 437,
+  "name": "M29",
+  "url": "https://hausprojekt-m29.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 438,
+  "name": "Meuterei",
+  "url": "https://meuterei.tk/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 439,
+  "name": "Möbel Olfe",
+  "url": "https://moebel-olfe.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 440,
+  "name": "Neue Zukunft",
+  "url": "https://neue-zukunft.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 441,
+  "name": "ORi",
+  "url": "https://ori-berlin.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 442,
+  "name": "Potse",
+  "url": "https://potse.squat.net/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 443,
+  "name": "Projektraum H48",
+  "url": "https://projektraum.h48.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 444,
+  "name": "Rauch-Haus",
+  "url": "https://rauchhaus1971.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 445,
+  "name": "Rotes Café",
+  "url": "https://rotescafe.blogsport.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 446,
+  "name": "Supamolly",
+  "url": "https://supamolli.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 447,
+  "name": "Systemfehler (free shop)",
+  "url": "https://systemfehler-berlin.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 448,
+  "name": "Tommy-Weisbecker-Haus",
+  "url": "https://schicksaal.tommyhaus.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 449,
+  "name": "Traumreparatur Projektraum",
+  "url": "https://traumreparatur.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 450,
+  "name": "Tristeza",
+  "url": "https://tristezakollektiv.wordpress.com/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 451,
+  "name": "Trude Ruth & Goldammer",
+  "url": "https://ruthgoldammer.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 452,
+  "name": "Tuntenhaus",
+  "url": "https://ka86.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 453,
+  "name": "UJZ Karlshorst",
+  "url": "https://ujzkarlshorst.noblogs.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 454,
+  "name": "Vetomat",
+  "url": "https://vetomat.net/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 455,
+  "name": "Wagenburg Lohmühle",
+  "url": "https://lohmuehle-berlin.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 456,
+  "name": "WB13",
+  "url": "https://wb13.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 457,
+  "name": "Zwille",
+  "url": "https://zwille.org/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 458,
+  "name": "Villa Kuriosum",
+  "url": "https://www.villakuriosum.net/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://www.villakuriosum.net/?post_type=tribe_events&ical=1&eventDisplay=list"
+ },
+ {
+  "id": 459,
+  "name": "Vierte Welt",
+  "url": "https://viertewelt.de/",
+  "group": "Self-organised cafés, bars & social centres (Stressfaktor list)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
  }
 ]

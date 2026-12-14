@@ -104,6 +104,7 @@ describe_budget_per_run: 80 # pages per run; results cached in docs/.desc_cache.
 her_sites: true             # knoise film nights + Philharmonie lunch concerts (sources/her_sites.py)
 foundation_events: true     # Berlin events of the Ebert, Rosa Luxemburg and Böll foundations (sources/foundation_events.py)
 berlin_kalender: true       # library & VHS Sprachcafés from the Berlin state calendar (sources/berlin_kalender.py)
+radar: true                 # radar.squat.net: collective cafés, social centres, info shops (sources/radar.py)
 jem_centres: true           # 8 neighbourhood centres that publish sessions through one WordPress plugin (sources/jem_centres.py)
 llm_budget_per_run: 15      # 4 runs/day x 15 = 60; leaves room for the classifier below
 llm_model: openai/gpt-4o-mini
