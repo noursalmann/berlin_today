@@ -282,11 +282,22 @@ def resolve_prices(events: list, max_workers: int = 16) -> dict:
         # the authority; the calendar file's text guess ("orders over €10") is not.
         if "is_free" in res:
             e.is_free, e.price, e.price_value = res["is_free"], res.get("price"), res.get("price_value")
+    # A page that several different events link to (a cinema's homepage, a
+    # programme overview) talks about all of them at once: "free" on it says
+    # nothing about one film. Such pages never make an event free.
+    from urllib.parse import urlparse
+    titles_at: dict = {}
+    for e in events:
+        titles_at.setdefault(e.url, set()).add((e.title or "").strip().lower())
+
+    def listing_page(url):
+        return not urlparse(url).path.strip("/") or len(titles_at.get(url, ())) > 1
+
     for e in targets:
         res = cache.get(e.url)
         if res and res.get("venue") and not e.venue:
             e.venue = res["venue"]
-        if not res:
+        if not res or (res.get("is_free") is True and listing_page(e.url)):
             stats["unresolved"] += 1
             continue
         e.is_free = res["is_free"]

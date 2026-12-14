@@ -256,6 +256,8 @@ def _same_place(a: str, b: str) -> bool:
     if not (na and nb and na.group() == nb.group()):
         return False
     sa, sb = a[:na.start()], b[:nb.start()]
+    if min(len(sa), len(sb)) >= 6 and (sa.endswith(sb) or sb.endswith(sa)):
+        return True                     # "bierhausackerstr" = "ackerstr" + the venue's name
     if abs(len(sa) - len(sb)) > 1 or min(len(sa), len(sb)) < 6:
         return False
     from difflib import SequenceMatcher
@@ -304,6 +306,43 @@ def _merge_same_session(events: list[Event]) -> list[Event]:
         if not any(start(k) == start(e) and words(k) & words(e) for k in kept):
             kept.append(e)
     return rest + kept
+
+
+def _merge_same_link(events: list[Event]) -> list[Event]:
+    """One entry per event page and start time: the same Meetup event reaches us
+    from its group calendar and from a listing, with the time written in another
+    time zone and the address spelt differently. A link to a homepage is not
+    specific enough, so those are left alone."""
+    from urllib.parse import urlparse
+
+    def key(e):
+        u = urlparse(e.url or "")
+        path = u.path.strip("/")
+        if not path or not u.netloc:
+            return None
+        try:
+            t = datetime.fromisoformat(e.start.replace("Z", "+00:00")).astimezone(timezone.utc)
+        except (ValueError, AttributeError):
+            return None
+        return (u.netloc.lower().removeprefix("www."), path.lower(), u.query, t)
+
+    def words(e):
+        return set(re.findall(r"[a-zß\u00e0-\u00ff]{5,}", (e.title or "").lower())) - _GENERIC_WORDS
+
+    groups: dict = {}
+    out: list[Event] = []
+    for e in events:
+        k = key(e)
+        if k is None:
+            out.append(e)
+            continue
+        kept = groups.setdefault(k, [])
+        twin = next((i for i, x in enumerate(kept) if words(x) & words(e)), None)
+        if twin is None:
+            kept.append(e)                       # same page and time, but another event
+        elif _richness_of(e) > _richness_of(kept[twin]):
+            kept[twin] = e
+    return out + [e for kept in groups.values() for e in kept]
 
 
 def _richness_of(e: Event) -> int:
@@ -448,6 +487,7 @@ def main() -> int:
             e.area = berlin_district(e.venue or "", e.title or "")
     events = [e for e in events if not _paused(e)]
     before_same = len(events)
+    events = _merge_same_link(events)
     events = _merge_same_session(events)
     same_session = before_same - len(events)
     print(f"  merged {same_session} duplicate German-practice sessions")
