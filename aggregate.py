@@ -37,7 +37,7 @@ from sources.base import Event, dedupe, berlin_status, berlin_district
 from sources import (resident_advisor, ics_feeds, rss_feeds, html_scrapers,
                      directory_feed, price_probe, site_extract, verify,
                      gratis_in_berlin, classify, her_sites, describe,
-                     foundation_events, berlin_kalender)
+                     foundation_events, berlin_kalender, jem_centres)
 from sources.translate import translate_events
 
 ROOT = Path(__file__).parent
@@ -97,6 +97,8 @@ def collect(cfg: dict, ics_list: list[dict], rss_list: list[dict],
     # from the Berlin state calendar (no other source carries them).
     if cfg.get("berlin_kalender", True):
         events += _run("libraries & VHS German practice", lambda: berlin_kalender.fetch(horizon))
+    if cfg.get("jem_centres", True):
+        events += _run("neighbourhood centres (shared event plugin)", lambda: jem_centres.fetch(horizon))
 
     # Sites with no feed at all (the old "manual check" list): discover their
     # programme page and extract events from the HTML.

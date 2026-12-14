@@ -3486,5 +3486,522 @@
   "status": "live",
   "ical": "https://berlin-meetup.de/en/events.ics",
   "free": true
+ },
+ {
+  "id": 357,
+  "name": "Stadtteilzentrum Friedrichsfelde",
+  "url": "https://stadtteilzentrum-friedrichsfelde.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://stadtteilzentrum-friedrichsfelde.de/events/?ical=1"
+ },
+ {
+  "id": 358,
+  "name": "Stadtteilzentrum Marie-Li (Marienfelde & Lichtenrade)",
+  "url": "https://stz-marie-li.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://stz-marie-li.de/kalender/?ical=1"
+ },
+ {
+  "id": 359,
+  "name": "Stadtteilzentren Hohenschönhausen (Welsekiosk, Ostseeviertel)",
+  "url": "https://vav-lichtenberg.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://vav-lichtenberg.de/aktuelles/?ical=1"
+ },
+ {
+  "id": 360,
+  "name": "Stadtteilzentrum Kladow",
+  "url": "https://stadtteilzentrum-kladow.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://stadtteilzentrum-kladow.de/events/?ical=1"
+ },
+ {
+  "id": 361,
+  "name": "Stadtteilzentrum Prenzlauer Berg",
+  "url": "https://stz-prenzlauerberg.pfefferwerk.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://stz-prenzlauerberg.pfefferwerk.de/veranstaltungen/?ical=1"
+ },
+ {
+  "id": 362,
+  "name": "Kiezladen WaMa (Kiezbund)",
+  "url": "https://kiezbund.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://kiezbund.de/?post_type=tribe_events&ical=1&eventDisplay=list"
+ },
+ {
+  "id": 363,
+  "name": "Stadtteilzentrum Gatow (Nachbarschaftshaus an der Havel)",
+  "url": "https://nachbarschaftshaus-gatow.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null,
+  "ical": "https://nachbarschaftshaus-gatow.de/?post_type=tribe_events&ical=1&eventDisplay=list"
+ },
+ {
+  "id": 364,
+  "name": "Stadtteilzentrum Wassertor",
+  "url": "https://mgh-wassertor.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 365,
+  "name": "Bona Peiser (sociocultural project rooms)",
+  "url": "https://bona-peiser.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 366,
+  "name": "Kieztreff Steglitz",
+  "url": "https://www.stadtteilzentrum-steglitz.de/kieztreff/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 367,
+  "name": "Staakentreff Brunsbütteler Damm",
+  "url": "https://gwv-heerstrasse.de/orte/sbd/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 368,
+  "name": "Stadtteilzentrum Hellersdorfer Terrassen",
+  "url": "https://www.ev-mittendrin.de/stadtteilzentrum-hellersdorfer-terrassen/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 369,
+  "name": "Nachbarschaftsbüro Marzahn-Nord",
+  "url": "https://stadtteilzentren-mh.de/marzahn-nord/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 370,
+  "name": "Stadtteilzentrum Quäkerkiez",
+  "url": "https://albatros.social/angebote/standorte/stadtteilzentrum-quaekerkiez/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 371,
+  "name": "Stadtteilzentrum Falkenhagener Feld Ost",
+  "url": "https://casa-ev.de/sozial-kulturelle-arbeit/stadtteilarbeit-falkenhagener-feld/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 372,
+  "name": "Stadtteilzentrum im Ribbeck-Haus",
+  "url": "https://www.ribbeckhaus.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 373,
+  "name": "Stadtteilzentrum Kiezbegegnungen",
+  "url": "https://www.kiezbegegnung.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 374,
+  "name": "Stadtteiltreff Lettekiez",
+  "url": "https://www.lebenswelt.de/angebote/projekte/stadtteiltreff-lettekiez",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 375,
+  "name": "Stadtteilzentrum Charlottenburg-Nord",
+  "url": "https://stz-charlottenburg-nord.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 376,
+  "name": "Interkulturelles Stadtteilzentrum Divan",
+  "url": "https://nachbarschaftszentrum-divan.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 377,
+  "name": "Stadtteilzentrum Ulme35",
+  "url": "https://interkulturanstalten.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 378,
+  "name": "Haus der Nachbarschafft",
+  "url": "https://www.nachbarschafft-ev.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 379,
+  "name": "Kreuzberger Stadtteilzentrum",
+  "url": "https://nhu-ev.org/kreuzberger-stadtteilzentrum/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 380,
+  "name": "Nachbarschaftsgarten Kreuzberg",
+  "url": "https://www.nachbarschaftsgarten-kreuzberg.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 381,
+  "name": "Stadtteilzentrum Adalbertstraße",
+  "url": "https://www.awo-spree-wuhle.de/stadtteilzentrum-adalbertstrasse/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 382,
+  "name": "Stadtteilzentrum Hedwig",
+  "url": "https://sozdia.de/taetigkeitsbereiche/gemeinwesen/stadtteilzentrum-hedwig",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 383,
+  "name": "Nachbarschaftshaus Kiek in",
+  "url": "https://kiekin.org/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 384,
+  "name": "Stadtteilzentrum PestalozziTreff",
+  "url": "https://humanistisch.de/stz-pestalozzi",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 385,
+  "name": "KOMPASS – Haus im Stadtteil (Hellersdorf Süd)",
+  "url": "https://www.klub74.de/kompass.html",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 386,
+  "name": "Stadtteilzentrum NachbarschaftsEtage",
+  "url": "https://www.nachbarschaftsetage.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 387,
+  "name": "Zukunftshaus Wedding",
+  "url": "https://pgssoziales.de/stadtteilzentrum",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 388,
+  "name": "Kieztreff Leipziger Straße",
+  "url": "https://leipziger.berlin/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 389,
+  "name": "Stadtteilbüro Reuterkiez",
+  "url": "https://www.reuterkiez.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 390,
+  "name": "Waschhaus-Café (STZ Neukölln Süd)",
+  "url": "https://selbsthilfe-und-stadtteilzentrum-neukoelln.berlin/nachbarschaft/waschhaus-cafe/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 391,
+  "name": "Stadtteilzentrum Rudow",
+  "url": "https://www.diakoniewerk-simeon.de/informieren/stadtteilentwicklung/stadtteilzentrum-rudow",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 392,
+  "name": "Stadtteilzentrum Weißensee (Frei-Zeit-Haus)",
+  "url": "https://www.stz-weissensee.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 393,
+  "name": "NaiMo – Nachbarschaftstreff im Moselviertel",
+  "url": "https://www.frei-zeit-haus.de/projekte/nachbarschaftstreff-naimo.html",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 394,
+  "name": "KulturMarktHalle (Prenzlauer Berg Ost)",
+  "url": "https://www.kulturmarkthalle.berlin/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 395,
+  "name": "Stadtteilzentrum Haus am See",
+  "url": "https://www.stadtteilzentrum-haus-am-see.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 396,
+  "name": "Nachbarschaftsetage Märkisches Viertel",
+  "url": "https://www.albatrosggmbh.de/stadtteilarbeit-und-nachbarschaft/stadtteilzentren/maerkisches-viertel/beschreibung.html",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 397,
+  "name": "Stadtteilzentrum Rollberge",
+  "url": "https://stadtteilzentrum-rollberge.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 398,
+  "name": "Stadtteilzentrum Borsigwalde",
+  "url": "https://beratung.immanuel.de/wo-wir-sind/berlin-reinickendorf/stadtteilzentrum-borsigwalde/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 399,
+  "name": "Nachbarschaftshaus Wannseebahn",
+  "url": "https://wsba.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 400,
+  "name": "Nachbarschaftshaus Markus",
+  "url": "https://dwstz.de/nachbarschaftshaus-markus-stadtpark-viertel/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 401,
+  "name": "Stadtteilzentrum Rabenhaus",
+  "url": "https://www.rabenhaus.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 402,
+  "name": "ABC-Stadtkultur",
+  "url": "https://www.abc-fuer-immer.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 403,
+  "name": "Nachbarschaftshaus Villa offensiv",
+  "url": "https://offensiv91.de/stadtteilarbeit/villa-offensiv/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 404,
+  "name": "Stadtteilzentrum Campus Kiezspindel",
+  "url": "https://www.tjfbg.de/ausserschulische-angebote/campus-kiezspindel/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 405,
+  "name": "Stadtteilzentrum Alt-Treptow und Plänterwald",
+  "url": "https://kungerkiez.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 406,
+  "name": "Nachbarschafts- und Selbsthilfezentrum in der ufaFabrik",
+  "url": "https://nusz.de/stadtteilzentren/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
+ },
+ {
+  "id": 407,
+  "name": "Kiezoase",
+  "url": "https://kiezoase.de/",
+  "group": "Neighbourhood centres (city-funded)",
+  "note": "",
+  "yours": false,
+  "status": "live",
+  "free": null
  }
 ]
