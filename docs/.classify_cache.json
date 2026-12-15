@@ -17500,5 +17500,237 @@
 "summary": "Talk in an AI series at TU Berlin by Robert McCarthy, a PhD student at University College London.",
 "by": "claude-task",
 "ctx": true
+},
+"Eltern-Kind-Café": {
+"title": "Parent-Child Café",
+"kind": "meetup",
+"audience": "kids",
+"summary": "Morning meet-up for young parents with a shared breakfast and a play corner for little ones. Bring a small contribution to the breakfast.",
+"by": "claude-task",
+"ctx": true
+},
+"Kiezsport für Frauen": {
+"title": "Neighbourhood Sport for Women",
+"kind": "sport",
+"audience": "women",
+"summary": "Weekly session of relaxed movement with trainer Sirin to build light strength and stamina. No experience or fitness level needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Fröhlich nähen…stricken und häkeln!": {
+"title": "Happy Sewing, Knitting and Crochet",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Learn to sew or refresh your skills with expert guidance, over coffee, tea and cake. Sewing machines, fabric and materials are provided.",
+"by": "claude-task",
+"ctx": true
+},
+"Bewegung für Frauen": {
+"title": "Movement Class for Women",
+"kind": "sport",
+"audience": "women",
+"summary": "Exercise session led in Arabic and German by Tahaf, who was a professional trainer in Syria. All women are welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Kreatives Schreiben @ derdolomitenstr47": {
+"title": "Creative Writing for Young People",
+"kind": "workshop",
+"audience": "group",
+"summary": "For ages about 14 to 27: write together from prompts or your own ideas and talk about the texts. Reading aloud is optional. Sign up or just drop in.",
+"by": "claude-task",
+"ctx": true
+},
+"Meet New People: Social Night in Charlottenburg | Mitra": {
+"title": "Meet New People: Social Night in Charlottenburg",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Relaxed social evening at Hard Rock Cafe for meeting new people, whether you are new in Berlin or have been here a while.",
+"by": "claude-task",
+"ctx": true
+},
+"Sing mit – Singen für alle": {
+"title": "Sing Along – Singing for Everyone",
+"kind": "music",
+"audience": "everyone",
+"summary": "Sing together with Udo Glaser in a cosy Christmas mood, from folk songs to oldies and pop. No musical experience needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Offener Bastelnachmittag": {
+"title": "Open Craft Afternoon for Children",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Children aged 4 and over make crafts from different materials with expert guidance and take a finished piece home.",
+"by": "claude-task",
+"ctx": true
+},
+"Kreatives Schreiben @ ribnitzerstr1": {
+"title": "Creative Writing with Christiane Fruth",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "For people who enjoy reading and writing: put memories, rhymes, everyday or absurd ideas into words. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Inklusionstheater spielt „Aschenbrödel“": {
+"title": "Inclusive Theatre Performs “Aschenbrödel” (Cinderella)",
+"kind": "theatre",
+"audience": "kids",
+"summary": "The inclusive theatre group “Grenzenlos barrierefrei” retells the fairy tale with humour, for families with children aged 6 and over. Sign up by phone or email.",
+"by": "claude-task",
+"ctx": true
+},
+"Persischkurs": {
+"title": "Persian Course for Beginners",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Beginners' Persian language course taught by Florance Hamdard from Afghanistan, open to anyone interested.",
+"by": "claude-task",
+"ctx": true
+},
+"Yoga – Slow Vinyasa für Anfänger*innen – in Englisch": {
+"title": "Slow Vinyasa Yoga for Beginners – in English",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Slow, gentle vinyasa yoga with mindful breathing, suitable for beginners. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Workout für Frauen": {
+"title": "Workout for Women",
+"kind": "sport",
+"audience": "women",
+"summary": "Fitness class led in Arabic by Tahaf, who was a professional trainer in Syria. All women are welcome; bring sports shoes.",
+"by": "claude-task",
+"ctx": true
+},
+"Quatschen & Kuchen": {
+"title": "Chat & Cake",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Get talking with other people over a slice of cake and a warm drink.",
+"by": "claude-task",
+"ctx": true
+},
+"Çay und Simit – Morgenbrot": {
+"title": "Çay and Simit – Neighbourhood Breakfast",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Weekly neighbourhood breakfast at the Moabiter Kinderhof, hosted by Kiez Machen and MERحABA MOABÎT. You are welcome to bring something to share.",
+"by": "claude-task",
+"ctx": true
+},
+"Oud-Gruppe & Takht-Jam-Sessions": {
+"title": "Oud Group & Takht Jam Sessions",
+"kind": "music",
+"audience": "everyone",
+"summary": "Play and learn Arabic music together, whether you are experienced or trying your first notes. Contact and sign-up via Nabil Arbaain.",
+"by": "claude-task",
+"ctx": true
+},
+"Impro-Theater-Gruppe am 21.01.2027": {
+"title": "Improv Theatre Group",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Open improvisation group for over-18s: try out scenes and roles playfully with others. No acting experience needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtssingen": {
+"title": "Christmas Carol Singing",
+"kind": "music",
+"audience": "everyone",
+"summary": "Sing well-known Christmas songs with Udo Glaser on vocals and guitar, with biscuits and warm drinks. Songbooks provided, no registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Strickgruppe": {
+"title": "Knitting Group",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Knit together in the sewing room and help each other with projects. Bring your own wool and needles.",
+"by": "claude-task",
+"ctx": true
+},
+"Kunst-Workshop: „Zeichnen zwischen den Arten“ – Pflanzen": {
+"title": "Art Workshop: “Drawing Between Species” – Plants",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Draw plants, fruit and leaves as a way of observing them mindfully. Open to all ages and levels of drawing experience.",
+"by": "claude-task",
+"ctx": true
+},
+"Maschen & Musik": {
+"title": "Stitches & Music",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Crochet snowflakes and little trees over punch and biscuits, with live Christmas flute and guitar music. No registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"SOLARIGRAPHY WORKSHOP": {
+"title": "Solarigraphy Workshop",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Analogue get-together on solarigraphy, an experimental photographic practice: learn how it works and how to capture the sun's path.",
+"by": "claude-task",
+"ctx": true
+},
+"Taiji": {
+"title": "Tai Chi",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Taiji Quan course based on the principle that all movement in the body begins and ends in the lower belly.",
+"by": "claude-task",
+"ctx": true
+},
+"Qigong im Nachbarschaftshaus am Körnerpark": {
+"title": "Qigong at the Nachbarschaftshaus am Körnerpark",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Health exercises from traditional Chinese medicine that aim to relax the body, regulate breathing and calm the mind.",
+"by": "claude-task",
+"ctx": true
+},
+"Musik-Café": {
+"title": "Music Café: Christmas Songs",
+"kind": "music",
+"audience": "everyone",
+"summary": "Listen to international Christmas songs by well-known choirs and performers, including tenor Peter Schreier. Coffee and cake by donation. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"„Kochen im Kiez“ – Gemeinsam kochen, essen und quatschen!": {
+"title": "Cooking in the Kiez – Cook, Eat and Chat Together",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Monthly cooking evening: swap favourite recipes, cook a dish together and eat at one table. Beginners are welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Berliner Ukulele Stammtisch": {
+"title": "Berlin Ukulele Meet-up",
+"kind": "music",
+"audience": "everyone",
+"summary": "Twice-monthly get-together to play ukulele and sing, with old songs and new ones. Open to beginners and experienced players.",
+"by": "claude-task",
+"ctx": true
+},
+"ADFC Berlin e. V.": {
+"title": "ADFC Cycling Club: Pankow District Group Meeting",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Monthly meeting of the Pankow group of the cyclists' association ADFC, dealing with local cycling issues. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Letzte Hilfe Kurs – das kleine 1×1 der Sterbebegleitung": {
+"title": "Last Aid Course – The Basics of End-of-Life Care",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Hospice coordinators teach basic knowledge and simple ways to support a dying person in the family or neighbourhood. Registration required.",
+"by": "claude-task",
+"ctx": true
 }
 }
