@@ -17732,5 +17732,253 @@
 "summary": "Hospice coordinators teach basic knowledge and simple ways to support a dying person in the family or neighbourhood. Registration required.",
 "by": "claude-task",
 "ctx": true
+},
+"Standup Comedy @ Dufte Kantstraße // SKOA Comedy": {
+"title": "Stand-up Comedy at Dufte Kantstraße // SKOA Comedy",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Open-mic show where selected comedians from Berlin and across Germany test their jokes. Seats can be booked free; donations welcome at the end.",
+"by": "claude-task",
+"ctx": true
+},
+"Café RuDi": {
+"title": "Café RuDi: Neighbourhood Café",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Free neighbourhood café open to all, no sign-up. Fresh cake and creative activities on Mondays, vegetarian lunch on Thursdays.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprach-Café": {
+"title": "Language Café at RuDi",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise speaking German in small groups of 3–7 led by volunteers, and help choose the topics. Open to all, no registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Art Advents Weekend im Kunstraum Berlin": {
+"title": "Art Advent Weekend at Kunstraum Berlin",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "See and buy limited prints, small sculptures, oil paintings and reliefs by Ania Dziezewska and Volker Scheurer, and chat with the artists over drinks.",
+"by": "claude-task",
+"ctx": true
+},
+"Verkehrssichert in Kooperation mit der Polizei Berlin": {
+"title": "Road Safety Session with the Berlin Police",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Berlin police explain common causes of accidents, give everyday safety tips for cycling and e-bikes, and answer your questions.",
+"by": "claude-task",
+"ctx": true
+},
+"»Welttag der arabischen Sprache« – Lesung mit Musik": {
+"title": "World Arabic Language Day – Reading with Music",
+"kind": "talk",
+"audience": "everyone",
+"summary": "A reading with music marking World Arabic Language Day. This year's motto is about Arabic, cultural diversity and dialogue.",
+"by": "claude-task",
+"ctx": true
+},
+"Duftende Weihnachtsgrüße – Workshop mit Patricia Thoma": {
+"title": "Scented Christmas Greetings – Workshop with Patricia Thoma",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Make paints from cinnamon, turmeric and cocoa and stencil-print postcards and wrapping paper. Drop-in for adults and families with children from 3.",
+"by": "claude-task",
+"ctx": true
+},
+"Secret Stash - English Stand-up Comedy in Berlin (Neukölln)": {
+"title": "Secret Stash – English Stand-up Comedy in Neukölln",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Stand-up comedy show in English about private thoughts. Doors open at 19:30 and the show runs from 20:00 to 21:30.",
+"by": "claude-task",
+"ctx": true
+},
+"Tandem Aleman/Español": {
+"title": "German–Spanish Language Tandem",
+"kind": "german",
+"audience": "everyone",
+"summary": "Relaxed Sunday language exchange for practising Spanish and meeting people, with tapas and drinks. All levels and German or English speakers welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Bauch Beine Po": {
+"title": "Legs, Bums and Tums Fitness Class",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Weekly morning exercise group that trains different muscle groups to music with simple exercises. Suitable for all ages.",
+"by": "claude-task",
+"ctx": true
+},
+"N A C H T M A R K T U N D T A N Z PRE-XMAS NIGHT · GLOW / UV EXPERIENCE": {
+"title": "Night Market and Dance: Pre-Xmas Night, Glow / UV Experience",
+"kind": "party",
+"audience": "everyone",
+"summary": "Astral Junction's electronic music night with live acts and DJ sets under UV light, plus an art exhibition and clothing. Fluorescent outfits encouraged.",
+"by": "claude-task",
+"ctx": true
+},
+"Silvester im Frollein": {
+"title": "New Year's Eve at Frollein",
+"kind": "party",
+"audience": "everyone",
+"summary": "Frollein's biggest party of the year, with a live DJ line-up and drinks. Doors open at 20:00, DJs from 21:00.",
+"by": "claude-task",
+"ctx": true
+},
+"Woher kommst du? Tagebuch einer Geflüchteten aus Russland": {
+"title": "“Where Are You From?” Diary of a Refugee from Russia",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Book event with Natalja Kljutscharjowa's account of fleeing Russia with her children in 2023, life in a Bavarian asylum home and the refugees she met.",
+"by": "claude-task",
+"ctx": true
+},
+"After Work Spaziergang": {
+"title": "After-Work Walk",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Brisk group walk of 5–6 km, a good hour, with time to chat and meet people. Meet on Thursday at 18:00 at the Kneipp-Haus; just turn up.",
+"by": "claude-task",
+"ctx": true
+},
+"Filmmatinee in der Hansabibliothek: Wiener Blues – The Loneliest Man in Town": {
+"title": "Film Matinee at Hansabibliothek: The Loneliest Man in Town",
+"kind": "film",
+"audience": "everyone",
+"summary": "Film by Tizza Covi and Rainer Frimmel about Al Cook, a widowed Viennese blues musician who faces losing his flat to property developers.",
+"by": "claude-task",
+"ctx": true
+},
+"Keks Comedy": {
+"title": "Keks Comedy",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "A comedy event that is new at Frollein.",
+"by": "claude-task",
+"ctx": true
+},
+"Benefizkonzert des AdventHealth Orchestra, Ltg. Richard Hickam": {
+"title": "Benefit Concert by the AdventHealth Orchestra",
+"kind": "music",
+"audience": "everyone",
+"summary": "72 doctors, nurses, therapists and other staff from Orlando, Florida play works including Beethoven, Mozart and Stravinsky. Donations requested.",
+"by": "claude-task",
+"ctx": true
+},
+"Computer, Datenbanken und geheimdienstliche Überwachung - Von den Stasi-Datenbanken zur KI-gestützten Überwachung heute": {
+"title": "Computers, Databases and Secret Police Surveillance: Stasi to AI",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Discussion on how the Stasi used computers for surveillance, how West German agencies did, and what AI-based monitoring means for civil rights today.",
+"by": "claude-task",
+"ctx": true
+},
+"FARBENPRÄCHTIGE AUSSICHTEN": {
+"title": "Colourful Views – Exhibition Opening with Peter Workert",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Opening of an exhibition of intensely coloured, mostly realistic acrylic paintings by Peter Workert, including “Das Dorffest”.",
+"by": "claude-task",
+"ctx": true
+},
+"MIXTAPE &#8217;84 Vol.2": {
+"title": "MIXTAPE ’84 Vol. 2",
+"kind": "party",
+"audience": "everyone",
+"summary": "Sunday party at Privatclub Berlin, starting at 17:00.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesung \"Minimalismus - Weniger Stress. Mehr Du.\"": {
+"title": "Reading: “Minimalism – Less Stress. More You.”",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Author Lisa Klemp presents her book on letting go of excess, from possessions to habits, work, relationships and technology. Donation-based.",
+"by": "claude-task",
+"ctx": true
+},
+"Kreativ-Treff im RuDi": {
+"title": "Creative Meetup at RuDi",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Bring your own knitting, crochet or sewing project and work on it in company, with help if you get stuck. Sewing machines, scissors and thread provided.",
+"by": "claude-task",
+"ctx": true
+},
+"Lesezeichen mit Christoph Peters: “Entzug”": {
+"title": "Reading with Christoph Peters: “Entzug”",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Christoph Peters presents his novel about a writer and father whose drinking takes over until he decides to check into a clinic.",
+"by": "claude-task",
+"ctx": true
+},
+"Square Dance kennenlernen? Tanzen, sich mit Freude zu unterschiedlichen Musikstilen bewegen?": {
+"title": "Square Dance Open House",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Try square dance, an American folk dance for four couples following a caller, at a free taster evening by the Crazy Eights club. Singles and couples welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Wild Wednesday w. \"Lowmind\" (Alternative-Rock/Bln)": {
+"title": "Wild Wednesday with Lowmind",
+"kind": "music",
+"audience": "everyone",
+"summary": "Concert by Berlin alternative rock band Lowmind. Ages 18 and over.",
+"by": "claude-task",
+"ctx": true
+},
+"“Nathan der Weise” - Erzählperformance von Meike Rötzer": {
+"title": "“Nathan the Wise” – Storytelling Performance by Meike Rötzer",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Actress Meike Rötzer performs Lessing's Enlightenment classic about religious tolerance, in which Nathan tells Saladin the parable of the ring.",
+"by": "claude-task",
+"ctx": true
+},
+"Delphine Horvilleur \"Mit den Toten leben\"": {
+"title": "Delphine Horvilleur: “Mit den Toten leben” (Living with the Dead)",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Event on the French rabbi's personal essay about death, mourning and the need for ritual, whatever your faith. Donations welcome. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Open Lab Abend: Futures Thinking - Zukünfte gestalten lernen": {
+"title": "Open Lab Evening: Futures Thinking – Learning to Shape Futures",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Learn Futures Thinking, a mix of futures research and design thinking, by turning trends into desirable scenarios. Focus: humans and machines.",
+"by": "claude-task",
+"ctx": true
+},
+"Musikalisches Schwarzlichttheater": {
+"title": "Musical Black Light Theatre",
+"kind": "theatre",
+"audience": "kids",
+"summary": "Kita children and Kurdish musician Berfin Aktay stage a German-Kurdish picture book about a brave frog in black light, then a music session for kids.",
+"by": "claude-task",
+"ctx": true
+},
+"Erlebnisparcours \"Stadtteil der Sinne\" am letzten Freitag im Monat von 14:00 - 15:00": {
+"title": "“District of the Senses” Experience Course",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Find your way with a long cane through a course simulating Berlin's paths, surfaces and sounds, to experience getting around without sight. 60 minutes.",
+"by": "claude-task",
+"ctx": true
+},
+"Mitmach-Aktion: Puzzeln verbindet – Gemeinsam Teil für Teil zum Ziel": {
+"title": "Join In: Puzzling Together, Piece by Piece",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Drop in during opening hours and help complete shared jigsaw puzzles of varying difficulty in the games area, for International Puzzle Day.",
+"by": "claude-task",
+"ctx": true
 }
 }
