@@ -17980,5 +17980,197 @@
 "summary": "Drop in during opening hours and help complete shared jigsaw puzzles of varying difficulty in the games area, for International Puzzle Day.",
 "by": "claude-task",
 "ctx": true
+},
+"Kostenlose rechtliche Erstberatung / Free legal counselling": {
+"title": "Free initial legal counselling",
+"kind": "support",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Pub Quiz (Optional matching for singles)": {
+"title": "Pub Quiz (optional matching for singles)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Pub quiz by Social Circle with optional matching for singles. Ticket needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtslesung - schönen Geschichten lauschen": {
+"title": "Christmas reading: listen to lovely stories",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Angelika Wernick reads stories by authors from Paul Auster to Carsten Zehm in the Kiezoase café. No registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"KinderKino": {
+"title": "KinderKino (children's cinema)",
+"kind": "film",
+"audience": "kids",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Wintermarkt in der Prinzenallee 58": {
+"title": "Winter market at Prinzenallee 58",
+"kind": "market",
+"audience": "everyone",
+"summary": "Art and handmade goods such as screen prints, pottery, indie comics and jewellery at a Wedding housing cooperative, with mulled wine and hot food.",
+"by": "claude-task",
+"ctx": true
+},
+"Wello Rauschs Karaoke Gala": {
+"title": "Wello Rausch's Karaoke Gala",
+"kind": "party",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Sketch Union": {
+"title": "Sketch Union",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"LatinoKino": {
+"title": "LatinoKino (Latino cinema)",
+"kind": "film",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Unser Leihpunkt macht Winterpause": {
+"title": "Our lending point is on winter break",
+"kind": "notice",
+"audience": "everyone",
+"summary": "The lending point is closed from 23 December and all of January because of building work in the cellar. Borrowing resumes on 1 February 2027.",
+"by": "claude-task",
+"ctx": true
+},
+"Nachtmarkt & Tanz - Pre-Xmas Night · Glow / UV Experience": {
+"title": "Night Market & Dance: Pre-Xmas Night, Glow / UV Experience",
+"kind": "party",
+"audience": "everyone",
+"summary": "Astral Junction hosts live acts and DJ sets under UV light, with an art exhibition and a clothing collection. Fluorescent outfits encouraged.",
+"by": "claude-task",
+"ctx": true
+},
+"VideoKino": {
+"title": "VideoKino (video cinema)",
+"kind": "film",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"LOVE - Eine Weihnachtskantate am 1. Weiihnachtsfeiertag 2026": {
+"title": "LOVE: a Christmas cantata on Christmas Day",
+"kind": "music",
+"audience": "everyone",
+"summary": "Christmas church service with the B♮ Praise Band: German and American Christmas music, gospel songs, a sermon and prayers, then mulled wine and punch.",
+"by": "claude-task",
+"ctx": true
+},
+"Silvester Party 2026 am Brandenburger Tor mit Feuerwerk, Dr. Motte, ...": {
+"title": "New Year's Eve party at the Brandenburg Gate with Dr. Motte",
+"kind": "party",
+"audience": "everyone",
+"summary": "\"Yeah 2027\" party with DJs, Dr. Motte, Gloria Viagra and midnight fireworks. Free, but a personalised ticket is required (max. 2; more from 21 December).",
+"by": "claude-task",
+"ctx": true
+},
+"Silvester Feuerwerk: Brücken mit Blick & mehr Aussichtspunkte": {
+"title": "New Year's Eve fireworks: bridges and other viewpoints",
+"kind": "notice",
+"audience": "everyone",
+"summary": "A list of Berlin bridges by district with good views of the fireworks, such as Weidendammer Brücke and Monumentenbrücke. Not an organised event.",
+"by": "claude-task",
+"ctx": true
+},
+"Silvesterlauf oder Pfannkuchenlauf": {
+"title": "New Year's Eve Run (Pfannkuchenlauf)",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Run with climbs up Teufelsberg and Drachenfliegerberg, a doughnut at the finish and costume prizes. Runners pay a fee; watching is free.",
+"by": "claude-task",
+"ctx": true
+},
+"Fritz Charity Flohmarkt – Stöbern für den juten Zweck": {
+"title": "Fritz Charity Flea Market",
+"kind": "market",
+"audience": "everyone",
+"summary": "Browse vintage pieces and bric-a-brac at the Colosseum. Stall fees and donations go to charities in Berlin and Brandenburg. Stallholders must register.",
+"by": "claude-task",
+"ctx": true
+},
+"Farbenprächtige Aussichten": {
+"title": "Colourful Prospects: paintings by Peter Workert (opening)",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Exhibition opening with Peter Workert's intensely coloured, mostly figurative and realistic acrylic paintings.",
+"by": "claude-task",
+"ctx": true
+},
+"Schnippeldisko": {
+"title": "Schnippeldisko (chopping disco)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Podiumsdiskussion: Resilienz und Ohnmacht - Erinnerungskultur unter Druck": {
+"title": "Panel: Resilience and Powerlessness – Remembrance Under Pressure",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Guests discuss how remembrance culture can stay resilient against far-right attacks and attempts to play down Nazi crimes.",
+"by": "claude-task",
+"ctx": true
+},
+"Boom Boom Room - Queere Lesung und Konzert in der Lettrétage": {
+"title": "Boom Boom Room: queer reading and concert at Lettrétage",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Musik-Salon Luise: Piano Novels - ein Klavierabend mit Alex Norden": {
+"title": "Musik-Salon Luise: Piano Novels, a piano evening with Alex Norden",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"35. Spendenfinale des WOŚP in Berlin": {
+"title": "35th WOŚP fundraising finale in Berlin",
+"kind": "festival",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Einblick ins Geheime Führung zum Stasi-Unterlagen-Archiv am historischen Ort": {
+"title": "A Look into the Secret: guided tour of the Stasi Records Archive",
+"kind": "tour",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Beethoven – From One to Four · Nur Ensemble": {
+"title": "Beethoven – From One to Four · Nur Ensemble",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
 }
 }
