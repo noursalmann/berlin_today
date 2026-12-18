@@ -18142,32 +18142,168 @@
 "ctx": true
 },
 "Musik-Salon Luise: Piano Novels - ein Klavierabend mit Alex Norden": {
-"title": "Musik-Salon Luise: Piano Novels, a piano evening with Alex Norden",
+"title": "Musik-Salon Luise: Piano Novels – Piano Evening with Alex Norden",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Piano evening of music by Berlin pianist and composer Alex Norden at the Bibliothek am Luisenbad. No registration needed.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "35. Spendenfinale des WOŚP in Berlin": {
-"title": "35th WOŚP fundraising finale in Berlin",
+"title": "35th WOŚP Charity Finale in Berlin",
 "kind": "festival",
 "audience": "everyone",
-"summary": "",
+"summary": "Berlin finale of WOŚP, the big Polish charity raising money for medical equipment, with a programme of live music on two stages.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Einblick ins Geheime Führung zum Stasi-Unterlagen-Archiv am historischen Ort": {
-"title": "A Look into the Secret: guided tour of the Stasi Records Archive",
+"title": "A Look into the Secret: Tour of the Stasi Records Archive",
 "kind": "tour",
 "audience": "everyone",
-"summary": "",
+"summary": "Guided tour of the Stasi Records Archive at the former Stasi headquarters in Lichtenberg, which holds 111 km of files.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Beethoven – From One to Four · Nur Ensemble": {
 "title": "Beethoven – From One to Four · Nur Ensemble",
 "kind": "music",
+"audience": "everyone",
+"summary": "Nur Ensemble plays Beethoven as solo, duo, trio and quartet, plus a Beethoven-inspired solo piece by violinist Soyoung Shin. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Vier Potsdamer Museen frei an vier Freitagen": {
+"title": "Four Potsdam Museums Free on Four Fridays",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Reflected Radio: Live-Techno & Visual Art bei P61 Gallery": {
+"title": "Reflected Radio: Live Techno & Visual Art at P61 Gallery",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Christmas Market Meetup at Charlottenburg Palace 🏰 Social Butterfly Club 🦋": {
+"title": "Christmas Market Meetup at Charlottenburg Palace – Social Butterfly Club",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Social Butterfly Club group visit to the Christmas market in front of Charlottenburg Palace: wander the festive stalls and enjoy seasonal treats together.",
+"by": "claude-task",
+"ctx": true
+},
+"Auch Weihnachten, Silvester, Neujahr besondere Weihnachtsmärkte und Weihnachtsebleuchtungen": {
+"title": "Special Christmas Markets and Lights over Christmas and New Year",
+"kind": "market",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Weihnachtskonzerte im Carillon Tiergarten, 1 von Europas größtes Glockenspielen": {
+"title": "Christmas Concerts at the Carillon in Tiergarten",
+"kind": "music",
+"audience": "everyone",
+"summary": "Christmas carillon concerts on one of Europe's largest tower carillons: Advent chorales and Christmas music from Bohemia, Germany, England, Austria and the USA.",
+"by": "claude-task",
+"ctx": true
+},
+"Neujahrslauf vom Brandenburger Tor zum Dom und zurück": {
+"title": "New Year's Run from Brandenburg Gate to the Cathedral and Back",
+"kind": "sport",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Handpan Musik : Eine inspirierende musikalische Reise nach innen": {
+"title": "Handpan Music: An Inspiring Musical Journey Inward",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Tischtennis-Treff": {
+"title": "Table Tennis Meetup",
+"kind": "sport",
+"audience": "everyone",
+"summary": "Open table tennis sessions for everyone, a way to stay active and switch off from everyday life. No registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Kreatives Schreiben": {
+"title": "Creative Writing for Young People",
+"kind": "workshop",
+"audience": "group",
+"summary": "Writing group for young people aged about 14–27: fantasy, fanfiction, crime or diary, with writing prompts and optional reading aloud. Drop in or register by email.",
+"by": "claude-task",
+"ctx": true
+},
+"2. Frauen*Perspektiven-Talk: Von der Wissenschaft ins Tech Management": {
+"title": "2nd Women's Perspectives Talk: From Science to Tech Management",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Physicist and engineering director Dr. Olena Bachynska talks about her path from science to a leadership role in tech. In cooperation with AfeBB e.V.",
+"by": "claude-task",
+"ctx": true
+},
+"Erinnerung und Fotografie – OSTGEBIETE / ZIEMIE ZACHODNIE. Eine deutsch-polnische Spurensuche": {
+"title": "Memory and Photography – OSTGEBIETE / ZIEMIE ZACHODNIE: A German-Polish Search",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Female Perspectives – not here to please you (Mo-Sa 12-20 Uhr)": {
+"title": "Female Perspectives – not here to please you",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Group show at Neurotitan by eight Berlin women artists, all mothers, in dance, sound, print, painting, textile and performance, about roles and expectations.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin - Moabit": {
+"title": "Clothes Swap at Stadtschloss Moabit",
+"kind": "market",
+"audience": "everyone",
+"summary": "Neighbourhood clothes swap: bring clean, well-kept clothes you no longer wear and pick out something else in exchange.",
+"by": "claude-task",
+"ctx": true
+},
+"Geteiltes Haus": {
+"title": "Geteiltes Haus (Divided House)",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"AUGEN AUF-KINOTAG / Berlin-Premiere: \"Das Mädchen Mit der Leica\" im Delphi Filmpalast": {
+"title": "AUGEN AUF Cinema Day: Berlin Premiere of \"Das Mädchen Mit der Leica\"",
+"kind": "film",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Handpan Meditation in Genezarethkirche": {
+"title": "Handpan Meditation at Genezarethkirche",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Günter Grass – Erinnern im Krebsgang": {
+"title": "Günter Grass – Remembering Crabwise",
+"kind": "talk",
 "audience": "everyone",
 "summary": "",
 "by": "claude-task",
