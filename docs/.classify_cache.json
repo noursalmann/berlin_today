@@ -18308,5 +18308,37 @@
 "summary": "",
 "by": "claude-task",
 "ctx": false
+},
+"Gruppengründung für Familien-Klettergruppe": {
+"title": "New Family Climbing Group: Info Meeting",
+"kind": "support",
+"audience": "kids",
+"summary": "DAV Berlin is starting a climbing group for families with children born 2023 to 2025/26; info meeting at the section's club centre.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsgruß vom Vorstand": {
+"title": "Christmas Greeting from the Board",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Christmas and New Year greetings from the DAV Berlin board.",
+"by": "claude-task",
+"ctx": true
+},
+"Jubilarfeier 2026: Nachlese": {
+"title": "Jubilee Celebration 2026: Review",
+"kind": "notice",
+"audience": "group",
+"summary": "DAV Berlin looks back on its 4 December 2026 celebration, to which 184 members marking anniversaries were invited.",
+"by": "claude-task",
+"ctx": true
+},
+"Dumpling Dienstag": {
+"title": "Dumpling Tuesday",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Cook and eat vegetarian dumplings from around the world together at RuDi, a new kind each time. Free, no registration; join by 6pm.",
+"by": "claude-task",
+"ctx": true
 }
 }
