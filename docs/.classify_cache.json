@@ -18198,12 +18198,12 @@
 "ctx": true
 },
 "Auch Weihnachten, Silvester, Neujahr besondere Weihnachtsmärkte und Weihnachtsebleuchtungen": {
-"title": "Special Christmas Markets and Lights over Christmas and New Year",
-"kind": "market",
+"title": "Christmas Markets and Lights Open over Christmas and New Year",
+"kind": "notice",
 "audience": "everyone",
-"summary": "",
+"summary": "Pointer to a list of Berlin Christmas markets and Christmas lights still open on and after Christmas, some also on New Year's Eve.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Weihnachtskonzerte im Carillon Tiergarten, 1 von Europas größtes Glockenspielen": {
 "title": "Christmas Concerts at the Carillon in Tiergarten",
@@ -18214,20 +18214,20 @@
 "ctx": true
 },
 "Neujahrslauf vom Brandenburger Tor zum Dom und zurück": {
-"title": "New Year's Run from Brandenburg Gate to the Cathedral and Back",
+"title": "New Year's Run from the Brandenburg Gate to the Berliner Dom",
 "kind": "sport",
 "audience": "everyone",
-"summary": "",
+"summary": "Open 4 km fun run from the Brandenburg Gate along Unter den Linden around the Dom and back, for all ages. No registration; donations go to UNICEF.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Handpan Musik : Eine inspirierende musikalische Reise nach innen": {
-"title": "Handpan Music: An Inspiring Musical Journey Inward",
+"title": "Handpan Music: An Inspiring Musical Journey Within",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Meditative live handpan concert by 'Stimmungsentdecker' in the pop-up hall behind the main building – relax, close your eyes and listen.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Tischtennis-Treff": {
 "title": "Table Tennis Meetup",
@@ -18254,12 +18254,12 @@
 "ctx": true
 },
 "Erinnerung und Fotografie – OSTGEBIETE / ZIEMIE ZACHODNIE. Eine deutsch-polnische Spurensuche": {
-"title": "Memory and Photography – OSTGEBIETE / ZIEMIE ZACHODNIE: A German-Polish Search",
-"kind": "exhibition",
+"title": "Memory and Photography – OSTGEBIETE / ZIEMIE ZACHODNIE",
+"kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Closing talk of the exhibition: Linn Schröder, Karolina Gembara, Heinrich Völkel and Lia Dostlieva on photographing family histories of flight and expulsion.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Female Perspectives – not here to please you (Mo-Sa 12-20 Uhr)": {
 "title": "Female Perspectives – not here to please you",
@@ -18278,12 +18278,12 @@
 "ctx": true
 },
 "Geteiltes Haus": {
-"title": "Geteiltes Haus (Divided House)",
-"kind": "exhibition",
+"title": "Divided House – Alice Horáčková",
+"kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Czech author Alice Horáčková presents her novel about a Czech and a German woman growing up in Benecko in the Giant Mountains in the early 20th century.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "AUGEN AUF-KINOTAG / Berlin-Premiere: \"Das Mädchen Mit der Leica\" im Delphi Filmpalast": {
 "title": "AUGEN AUF Cinema Day: Berlin Premiere of \"Das Mädchen Mit der Leica\"",
@@ -18294,20 +18294,20 @@
 "ctx": false
 },
 "Handpan Meditation in Genezarethkirche": {
-"title": "Handpan Meditation at Genezarethkirche",
+"title": "Handpan Meditation in Genezarethkirche",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Meditative session with live handpan music in the Genezareth church: close your eyes, relax and let the warm, rhythmic sounds take you on an inner journey.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Günter Grass – Erinnern im Krebsgang": {
-"title": "Günter Grass – Remembering Crabwise",
-"kind": "talk",
+"title": "Günter Grass – Erinnern im Krebsgang: Exhibition Opening",
+"kind": "exhibition",
 "audience": "everyone",
-"summary": "",
+"summary": "Opening of an exhibition for Günter Grass's 100th birthday with manuscripts, graphics, interviews, films and audio stations on his work and on memory.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Gruppengründung für Familien-Klettergruppe": {
 "title": "New Family Climbing Group: Info Meeting",
@@ -18338,6 +18338,166 @@
 "kind": "workshop",
 "audience": "everyone",
 "summary": "Cook and eat vegetarian dumplings from around the world together at RuDi, a new kind each time. Free, no registration; join by 6pm.",
+"by": "claude-task",
+"ctx": true
+},
+"Mandala schreiben - eine meditative Reise": {
+"title": "Mandala Writing: A Meditative Journey",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Workshop at the Zentral- und Landesbibliothek: write your own mandala in circles using various scripts and techniques, and take it home. No registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsmarkt auf dem Breitscheidplatz an Gedächtniskirche (täglich)": {
+"title": "Christmas Market at Breitscheidplatz by the Gedächtniskirche",
+"kind": "market",
+"audience": "everyone",
+"summary": "One of Berlin's biggest Christmas markets, with stalls, crafts, gifts, Christmas music, mulled wine and seasonal food, open daily until early January.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsmarkt am Kadewe Wittenbergplatz (täglich)": {
+"title": "Christmas Market at KaDeWe Wittenbergplatz",
+"kind": "market",
+"audience": "everyone",
+"summary": "Upscale Christmas market by KaDeWe, open daily including Christmas Eve. Entry and browsing are free; food is served on porcelain.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsbeleuchtung Unter den Linden": {
+"title": "Christmas Lights on Unter den Linden",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Trees along Unter den Linden between Wilhelmstraße and Bebelplatz are lit with 60 km of LED strings in changing green, blue and orange from dusk.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsbeleuchtung um Kudamm mit spektakulären Licht-Motiven": {
+"title": "Christmas Lights around Kurfürstendamm",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Illuminated trees and light figures – stars, giant Santas, nutcrackers and big 'Berlin' letters – around Kurfürstendamm, Tauentzienstraße and side streets.",
+"by": "claude-task",
+"ctx": true
+},
+"Sandmann Bar Sunday Concerts Special": {
+"title": "Sandmann Bar Sunday Concerts Special",
+"kind": "music",
+"audience": "everyone",
+"summary": "Free concerts every Sunday at Sandmann Bar with a different band each week.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsfeier": {
+"title": "Christmas Party at Connections Library",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Berlin German Language Connection Christmas party: a game, a gift swap (bring a gift up to €5) and a shared meal. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Pre-Christmas Drinks & Social Night: Drinks & New Friends in Berlin | Mitra": {
+"title": "Pre-Christmas Drinks & Social Night at Hard Rock Cafe",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Social evening at Hard Rock Cafe on Kurfürstendamm for a drink and meeting new people before the holidays.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé im Wedding auf Sprachniveau B2 / C1 - findet auch am 22.12. statt !": {
+"title": "Language Café in Wedding, Level B2/C1",
+"kind": "german",
+"audience": "group",
+"summary": "Small German conversation café at Club Dialog near Wedding station, at B2 level or above, mainly for people from Ukraine and Russia.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsliedersingen + Gottesdienst im Hauptbahnhof": {
+"title": "Christmas Carol Singing and Service at Berlin Hauptbahnhof",
+"kind": "music",
+"audience": "everyone",
+"summary": "Christmas Eve church service with carol singing at the south entrance of Berlin Hauptbahnhof. Seating is limited; dress warmly.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtliches Turmblasen (u.a. mit kleinem Straßenfest)": {
+"title": "Christmas Eve Brass Playing from Church Towers",
+"kind": "music",
+"audience": "everyone",
+"summary": "Brass ensembles play on Christmas Eve in several districts, e.g. Eichenallee in Neuwestend with a small residents' street party, and Lichterfelde-West.",
+"by": "claude-task",
+"ctx": true
+},
+"Trotzdem Weihnachten": {
+"title": "Christmas Anyway",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Open Christmas gathering for anyone not in the mood to celebrate this year, with room for joy and sadness, music and a creative station.",
+"by": "claude-task",
+"ctx": true
+},
+"Sandmann Bar Weihnachts Special Live on Stage Tonii & Friends (Soul,RnB,Covers)": {
+"title": "Sandmann Bar Christmas Special: Tonii & Friends Live",
+"kind": "music",
+"audience": "everyone",
+"summary": "Free Christmas concert at Sandmann Bar with Tonii & Friends playing soul, R&B and covers.",
+"by": "claude-task",
+"ctx": true
+},
+"Silvesterkonzerte und Neujahrskonzerte": {
+"title": "New Year's Eve and New Year Concerts",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Pointer to kulturinkirchen.info, which lists church concerts over New Year in many genres, some of them free.",
+"by": "claude-task",
+"ctx": true
+},
+"Neujahr: Events, Veranstaltungen, Tips": {
+"title": "New Year's Day: Events and Tips",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Pointer to a list of free New Year's Day activities in Berlin, such as the New Year's run, concerts and Christmas markets still open.",
+"by": "claude-task",
+"ctx": true
+},
+"Das Gemeinschaftshaus bietet eine Offene Bühne (mehrere Mittwoch-Termine)": {
+"title": "Open Stage at the Gemeinschaftshaus",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Open stage where anyone, amateur or pro, can sing, dance, do magic or show another talent in the Kleiner Saal. All ages welcome. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Krieg im Weltraum": {
+"title": "War in Space",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk on satellites as targets of the great powers and what happens to navigation, communication and power supply if they are knocked out.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchvorstellung und Diskussion: Das Versagen": {
+"title": "Book Presentation and Discussion: Das Versagen",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Journalists Katja Gloger and Georg Mascolo discuss their investigative book on Germany's Russia policy, based on confidential government documents.",
+"by": "claude-task",
+"ctx": true
+},
+"Augen Auf-Kinotag / Berlin-Premiere: \"Das Mädchen Mit der Leica\" (Verlosung)": {
+"title": "Augen Auf Film Day: Berlin Premiere of \"Das Mädchen mit der Leica\"",
+"kind": "film",
+"audience": "everyone",
+"summary": "For the day of remembrance of Nazi victims, Berlin premiere of the film about Jewish photographer Gerda Taro and Robert Capa in Paris, 1937. Raffle.",
+"by": "claude-task",
+"ctx": true
+},
+"Die Honigfalle": {
+"title": "The Honey Trap",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk on sex and love as espionage techniques, from Mata Hari and the Stasi to today's warnings by German security agencies.",
 "by": "claude-task",
 "ctx": true
 }
