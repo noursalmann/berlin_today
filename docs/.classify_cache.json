@@ -18500,5 +18500,29 @@
 "summary": "Talk on sex and love as espionage techniques, from Mata Hari and the Stasi to today's warnings by German security agencies.",
 "by": "claude-task",
 "ctx": true
+},
+"'Beste' Comedy Stand-Up 19 Uhr in der 'Beste' Bar im Wedding direkt am Leopoldplatz": {
+"title": "'Beste' Stand-Up Comedy at Beste Bar in Wedding, Leopoldplatz",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Weekly comedy open mic with Berlin comedians, newcomers and pros trying new material, hosted by Christoph Krachten. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafe im Familienzentrum OWG (Berlin)": {
+"title": "Language Café at Familienzentrum OWG",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise German (levels A1 to B2) in a relaxed group over a cup of tea. Not held during school holidays.",
+"by": "claude-task",
+"ctx": true
+},
+"wild Wednesdy w. \"Replicat\" (Metal-Rock/Bln)": {
+"title": "Wild Wednesday with Replicat (Metal-Rock, Berlin)",
+"kind": "music",
+"audience": "everyone",
+"summary": "Metal-rock by the Berlin band Replicat. Ages 18 and over.",
+"by": "claude-task",
+"ctx": true
 }
 }
