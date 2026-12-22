@@ -18524,5 +18524,69 @@
 "summary": "Metal-rock by the Berlin band Replicat. Ages 18 and over.",
 "by": "claude-task",
 "ctx": true
+},
+"Coworking at Gesundbrunnen": {
+"title": "Coworking at Gesundbrunnen",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Freelancers and remote workers meet to cowork together at Moxy Berlin Humboldthain Park.",
+"by": "claude-task",
+"ctx": true
+},
+"City Walk Berlin | 20.12. & 3.1 | & optional Blind Walk experience": {
+"title": "Berlin City Walk with Optional Blind Walk Experience",
+"kind": "tour",
+"audience": "everyone",
+"summary": "A Berlin city walk by urbanjoy with an optional blind walk experience. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Offener Leseclub für Vorschulkinder": {
+"title": "Open Reading Club for Preschool Children",
+"kind": "meetup",
+"audience": "kids",
+"summary": "Reading club open to all daycare children of preschool age, held in room 55 of the Otto-Wels-Grundschule.",
+"by": "claude-task",
+"ctx": true
+},
+"kostenfreie Workshops zum Thema SELFCARE im Wedding": {
+"title": "Free Self-Care Workshops for Families in Wedding",
+"kind": "workshop",
+"audience": "group",
+"summary": "Workshops for low-income families at the Familienzentrum am Nauener Platz, e.g. on nonviolent communication, with childcare and a sharing round.",
+"by": "claude-task",
+"ctx": true
+},
+"Wie gelingt das Wir? Über die Mutprobe, einem anderen Menschen zu begegnen : Theaterszenen und Gespräch": {
+"title": "How Does 'We' Work? Daring to Meet Others: Theatre Scenes and Talk",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Theatre scenes and a discussion about loneliness and the courage to meet other people. Registration requested.",
+"by": "claude-task",
+"ctx": true
+},
+"Kinonachmittag in der Hansabibliothek: B-Movie: Lust & Sound in West-Berlin 1979-1989 (mit Gespräch)": {
+"title": "B-Movie: Lust & Sound in West-Berlin 1979-1989 at Hansabibliothek",
+"kind": "film",
+"audience": "everyone",
+"summary": "Documentary about music, art and chaos in 1980s West Berlin, followed by a film talk with Mark Reeder.",
+"by": "claude-task",
+"ctx": true
+},
+"Werkstadt. Lesung mit Felix Geiser": {
+"title": "Werkstadt: Reading with Felix Geiser",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Kleidertausch für Erwachsene": {
+"title": "Clothes Swap for Adults",
+"kind": "market",
+"audience": "everyone",
+"summary": "Clothes swap at RuDi Nachbarschaftszentrum: bring anything you would pass on to friends or family.",
+"by": "claude-task",
+"ctx": true
 }
 }
