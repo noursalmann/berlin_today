@@ -18574,18 +18574,106 @@
 "ctx": true
 },
 "Werkstadt. Lesung mit Felix Geiser": {
-"title": "Werkstadt: Reading with Felix Geiser",
+"title": "Werkstadt: reading with Felix Geiser",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Felix Geiser reads from his debut novel ›Werkstadt‹, about the abandoned VW plant in Wolfsburg being occupied and reshaped by artists, ravers and others.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Kleidertausch für Erwachsene": {
 "title": "Clothes Swap for Adults",
 "kind": "market",
 "audience": "everyone",
 "summary": "Clothes swap at RuDi Nachbarschaftszentrum: bring anything you would pass on to friends or family.",
+"by": "claude-task",
+"ctx": true
+},
+"Weihnachtsschließzeit Geschäftsstelle": {
+"title": "DAV Berlin office Christmas closure",
+"kind": "notice",
+"audience": "everyone",
+"summary": "The DAV Berlin office is closed from 24 December 2026 and reopens on 4 January 2027.",
+"by": "claude-task",
+"ctx": true
+},
+"Schließzeiten Kletterzentrum": {
+"title": "DAV Berlin climbing centre holiday closures",
+"kind": "notice",
+"audience": "everyone",
+"summary": "The DAV Berlin climbing centre is closed on 24 and 25 December and on 31 December and 1 January.",
+"by": "claude-task",
+"ctx": true
+},
+"Ideen & Hilfe \"Gemeinsam statt einsam\": Real-Events, online & telefonisch": {
+"title": "Ideas & help \"Together instead of alone\": in person, online & by phone",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Tips for not spending the holidays alone: carol singing, concerts, volunteering such as cold-weather aid, or meeting people via nebenan.de.",
+"by": "claude-task",
+"ctx": true
+},
+"Between the Years:🍸Cocktails & Reflections | Social Butterfly Club 🦋": {
+"title": "Between the Years: Cocktails & Reflections | Social Butterfly Club",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "An evening of cocktails, personal conversations and a little reflection on the year 2026, at Voulez Vous Bar.",
+"by": "claude-task",
+"ctx": true
+},
+"Silvesterfeier für Kids: Noon Party am Potsdamer Platz": {
+"title": "Kids' New Year's Eve Noon Party at Potsdamer Platz",
+"kind": "party",
+"audience": "kids",
+"summary": "Kids' party at The Playce with a live show by „Die Gäng“, kids' disco, walking acts, craft workshops, glitter make-up and a balloon drop at noon.",
+"by": "claude-task",
+"ctx": true
+},
+"City Walk Berlin | 3.1 | & optional Blind Walk experience": {
+"title": "City Walk Berlin & optional Blind Walk experience",
+"kind": "tour",
+"audience": "everyone",
+"summary": "A Berlin city walk by urbanjoy with an optional blind walk experience. You may only join after messaging the organisers first. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé im Kiezladen WaMa (Berlin)": {
+"title": "Language café at Kiezladen WaMa",
+"kind": "german",
+"audience": "everyone",
+"summary": "Weekly German conversation practice on different topics, sometimes with speaking games, with tea and coffee. No sign-up needed.",
+"by": "claude-task",
+"ctx": true
+},
+"Dark Comedy & Drinks": {
+"title": "Dark Comedy & Drinks",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "A comedy show with drinks. A ticket is needed, booked through social-circle.ch.",
+"by": "claude-task",
+"ctx": true
+},
+"Ausstellung im Frauentreffpunkt Ratswaage": {
+"title": "Exhibition at Frauentreffpunkt Ratswaage",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Oil paintings by Yan Luo, \"Licht, Farbe, Natur, Atmosphäre\", at the Ratswaage Lankwitz women's meeting place, with the artist present. Not step-free.",
+"by": "claude-task",
+"ctx": true
+},
+"Öffentliche Führung \"Inhaftiert am Alexanderplatz\"": {
+"title": "Public tour \"Imprisoned at Alexanderplatz\"",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Tour about the Keibelstraße remand prison at Alexanderplatz, run under the GDR Interior Ministry from 1951 to 1990. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"✨ Buchpremiere mit der Autorin Lea Mohr ✨": {
+"title": "Book premiere with author Lea Mohr",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Berlin author and journalist Lea Mohr presents her book about her own experience of being bullied and its long-term effects. No sign-up needed.",
 "by": "claude-task",
 "ctx": true
 }
