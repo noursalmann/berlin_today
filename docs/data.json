@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T05:00:25.144158+00:00",
- "count": 653,
+ "generated_at": "2026-12-23T06:51:03.161440+00:00",
+ "count": 650,
  "counts": {
-  "events": 653,
+  "events": 650,
   "recurring": 240,
-  "oneoff": 413,
+  "oneoff": 410,
   "always_free": 231,
   "manual_check": 299
  },
@@ -124,7 +124,7 @@
   "rss:Fête de la Musique Berlin": 0,
   "rss:Karneval der Kulturen": 0,
   "rss:Berlin Art Week": 0,
-  "rss:DAV Sektion Berlin (free hikes & talks)": 2,
+  "rss:DAV Sektion Berlin (free hikes & talks)": 0,
   "rss:Esther Schipper": 0,
   "rss:neugerriemschneider": 0,
   "rss:Contemporary Fine Arts": 0,
@@ -2436,58 +2436,6 @@
    "summary": "Single men aged 60+ meet at the Otawi-Treff to talk about all kinds of topics over coffee and cake.",
    "classified_by": "claude-task",
    "id": "217b45a0641091b519dfea1511215485da4b9fe6"
-  },
-  {
-   "title": "Weihnachtsschließzeit Geschäftsstelle",
-   "start": "2026-12-24T04:01:00+00:00",
-   "source": "rss:DAV Sektion Berlin (free hikes & talks)",
-   "url": "https://dav-berlin.de/allgemein/weihnachtsschliesszeit-geschaeftsstelle/",
-   "end": null,
-   "venue": null,
-   "area": null,
-   "category": "exhibition",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": false,
-   "date_source": "page",
-   "title_orig": null,
-   "kind": "exhibition",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "0a1fca7d04f6803fd29e1dce7c2b6c975fbe80df"
-  },
-  {
-   "title": "Schließzeiten Kletterzentrum",
-   "start": "2026-12-24T04:01:00+00:00",
-   "source": "rss:DAV Sektion Berlin (free hikes & talks)",
-   "url": "https://dav-berlin.de/kletterzentrum/schliesszeiten-kletterzentrum/",
-   "end": null,
-   "venue": null,
-   "area": null,
-   "category": "exhibition",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": false,
-   "date_source": "page",
-   "title_orig": null,
-   "kind": "exhibition",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "3b19d243ecaabfa5c27e09faeab604c4929eb8c2"
   },
   {
    "title": "For Early Risers: Circuit Training in Pankow",
@@ -10052,7 +10000,7 @@
    "id": "25c0d76c69fd3dc84f6eaaf39771852b9b089c19"
   },
   {
-   "title": "Between the Years:🍸Cocktails & Reflections | Social Butterfly Club 🦋",
+   "title": "Between the Years: Cocktails & Reflections | Social Butterfly Club",
    "start": "2026-12-29T18:00:00.000Z",
    "source": "web:Meetup Berlin",
    "url": "https://www.meetup.com/social-butterfly-radar/events/317655647/",
@@ -10068,13 +10016,13 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "jsonld",
-   "title_orig": null,
+   "title_orig": "Between the Years:🍸Cocktails & Reflections | Social Butterfly Club 🦋",
    "kind": "meetup",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
+   "summary": "An evening of cocktails, personal conversations and a little reflection on the year 2026, at Voulez Vous Bar.",
+   "classified_by": "claude-task",
    "id": "afe35fe94a77b6c942a0f26a005baae054d25f13"
   },
   {
@@ -11042,7 +10990,7 @@
    "id": "495e50f1a38df31d718ae5aab54f2a1d7a3bcea0"
   },
   {
-   "title": "City Walk Berlin | 3.1  | & optional Blind Walk experience",
+   "title": "City Walk Berlin & optional Blind Walk experience",
    "start": "2027-01-03T09:00:00.000Z",
    "source": "web:Meetup Berlin",
    "url": "https://www.meetup.com/berlin-city-walks/events/311762001/",
@@ -11058,14 +11006,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "jsonld",
-   "title_orig": null,
+   "title_orig": "City Walk Berlin | 3.1  | & optional Blind Walk experience",
    "kind": "tour",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "931fee7a9634224ce112b587743f3aeefc23b662"
+   "summary": "A Berlin city walk by urbanjoy with an optional blind walk experience. You may only join after messaging the organisers first. Registration required.",
+   "classified_by": "claude-task",
+   "id": "9996e9f016b598138f8c440e1da0d97c9592680a"
   },
   {
    "title": "Berlinische Galerie – Free Entry to All Exhibitions",
@@ -11951,7 +11899,7 @@
    "id": "84e4c6393ce688357b2b332bb8ee1f82bd010dd4"
   },
   {
-   "title": "Sprachcafé im Kiezladen WaMa (Berlin)",
+   "title": "Language café at Kiezladen WaMa",
    "start": "2027-01-06T14:30:00+00:00",
    "source": "cal:Sprachcafé directory (Berlin)",
    "url": "https://sprachtreffen.de/event/sprachcafe-im-kiezladen-wama-berlin",
@@ -11967,14 +11915,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé im Kiezladen WaMa (Berlin)",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "8c8cac457af81bf8d7f254e37e122ba98373cf0c"
+   "summary": "Weekly German conversation practice on different topics, sometimes with speaking games, with tea and coffee. No sign-up needed.",
+   "classified_by": "claude-task",
+   "id": "ab443fd654b917831eb2ab239804fab2b1199721"
   },
   {
    "title": "Sing Along – Singing for Everyone",
@@ -12763,32 +12711,6 @@
    "id": "3615a66951c00ecb742695049400ae98059d3f1e"
   },
   {
-   "title": "Dark Comedy & Drinks",
-   "start": "2027-01-08T18:00:00.000Z",
-   "source": "web:Meetup Berlin",
-   "url": "https://www.meetup.com/social-circle-berlin/events/317837668/",
-   "end": null,
-   "venue": "Mom’s Limousine Service Georgenstraße 184, 10117 Berlin, Germany, Berlin, BE Berlin",
-   "area": "Mitte",
-   "category": "theatre",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": false,
-   "date_source": "jsonld",
-   "title_orig": null,
-   "kind": "theatre",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "00b16dbffe9f83409d26213f87bce5464cc95a49"
-  },
-  {
    "title": "Nur Ein Open Mic: Comedy Open Mic Night",
    "start": "2027-01-08T20:00:00+01:00",
    "source": "gib:gratis-in-berlin",
@@ -13153,7 +13075,7 @@
    "id": "9f94b5d37299f450e84677b72446edc75fb73b16"
   },
   {
-   "title": "Ausstellung im Frauentreffpunkt Ratswaage",
+   "title": "Exhibition at Frauentreffpunkt Ratswaage",
    "start": "2027-01-10T14:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082538-ausstellung-im-frauentreffpunkt-ratswaage",
@@ -13173,14 +13095,14 @@
     "2027-01-17",
     "2027-01-24"
    ],
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Ausstellung im Frauentreffpunkt Ratswaage",
    "kind": "exhibition",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "47980953fc753316dc3766bdcde359fc21f3bd25"
+   "summary": "Oil paintings by Yan Luo, \"Licht, Farbe, Natur, Atmosphäre\", at the Ratswaage Lankwitz women's meeting place, with the artist present. Not step-free.",
+   "classified_by": "claude-task",
+   "id": "e4b76411af8e3eda3b17e3dd8860f5d04d304e28"
   },
   {
    "title": "Repair café",
@@ -15095,7 +15017,7 @@
    "id": "30afbf1f852d46e7598b997da2b70190c89d6c87"
   },
   {
-   "title": "Öffentliche Führung \"Inhaftiert am Alexanderplatz\"",
+   "title": "Public tour \"Imprisoned at Alexanderplatz\"",
    "start": "2027-01-17T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082543-oeffentliche-fuehrung-inhaftiert-am-alexanderplatz",
@@ -15111,14 +15033,14 @@
    "recurring": false,
    "recurrence": "Every 3rd Sunday of the month",
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "Öffentliche Führung \"Inhaftiert am Alexanderplatz\"",
    "kind": "tour",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "c0414c25ab28c052fc99cca4d77f181ccb5e4dc8"
+   "summary": "Tour about the Keibelstraße remand prison at Alexanderplatz, run under the GDR Interior Ministry from 1951 to 1990. Registration required.",
+   "classified_by": "claude-task",
+   "id": "da538f0634a9b99eac3919246dc64ff1010cdbcc"
   },
   {
    "title": "MIXTAPE ’84 Vol. 2",
@@ -17634,7 +17556,7 @@
    "id": "0510cf399efc7ba5116bcf242c4672d368722c25"
   },
   {
-   "title": "✨ Buchpremiere mit der Autorin Lea Mohr ✨",
+   "title": "Book premiere with author Lea Mohr",
    "start": "2027-01-29T18:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082542-buchpremiere-mit-der-autorin-lea-mohr",
@@ -17650,14 +17572,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
+   "title_orig": "✨ Buchpremiere mit der Autorin Lea Mohr ✨",
    "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "508839709b7471e736b134ae9107b938ca65a0bb"
+   "summary": "Berlin author and journalist Lea Mohr presents her book about her own experience of being bullied and its long-term effects. No sign-up needed.",
+   "classified_by": "claude-task",
+   "id": "c60e6eafe76595f9192a5d861dff4bee34b065ef"
   },
   {
    "title": "NYMPHAE_M RAUSCH ECK",
@@ -18622,7 +18544,7 @@
    "id": "a95dca2fb663e3af3c88bbc1d39c0e015f5c27ff"
   },
   {
-   "title": "Werkstadt: Reading with Felix Geiser",
+   "title": "Werkstadt: reading with Felix Geiser",
    "start": "2027-02-04T19:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2081934-werkstadt-lesung-mit-felix-geiser",
@@ -18643,7 +18565,7 @@
    "title_orig": "Werkstadt. Lesung mit Felix Geiser",
    "kind": "talk",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Felix Geiser reads from his debut novel ›Werkstadt‹, about the abandoned VW plant in Wolfsburg being occupied and reshaped by artists, ravers and others.",
    "classified_by": "claude-task",
    "id": "427f1e7459a604ffc1b6e75bf01fcf69b28c066b"
   },
