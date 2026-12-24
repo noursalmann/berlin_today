@@ -18676,5 +18676,61 @@
 "summary": "Berlin author and journalist Lea Mohr presents her book about her own experience of being bullied and its long-term effects. No sign-up needed.",
 "by": "claude-task",
 "ctx": true
+},
+"Sufi-Abend in Berlin-Wedding: gemeinsames Dhikr und Konversation (Sohbet), mit Tee und Suppe": {
+"title": "Sufi evening in Wedding: shared dhikr and conversation (sohbet)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Mitsingen / Jamsession in Spandau für alle": {
+"title": "Sing-along and jam session in Spandau for everyone",
+"kind": "music",
+"audience": "everyone",
+"summary": "Sunday sing-along at the 'Bei Wilhelm' space in Wilhelmstadt: anyone can sing or accompany on their own instrument, taking turns choosing songs from a songbook.",
+"by": "claude-task",
+"ctx": true
+},
+"Sweetspot Comedy – Stand-up Open Mic auf Deutsch in Schöneberg": {
+"title": "Sweetspot Comedy: German-language stand-up open mic in Schöneberg",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Weekly German stand-up open mic at Karakas Bar with new comedians and crowdwork, hosted by Kawus Kalantar & Sinan Kutscher. Free reservation recommended.",
+"by": "claude-task",
+"ctx": true
+},
+"Jahreseröffnungskonzert: The Great Berlin-Winter-Antidepressant": {
+"title": "New Year concert: The Great Berlin-Winter-Antidepressant",
+"kind": "music",
+"audience": "everyone",
+"summary": "Joe Hertenstein (drums) with Tobias Delius (sax) and Meinrad Kneer (bass) at Little Stage Club. Donation-based; first euro covers club membership.",
+"by": "claude-task",
+"ctx": true
+},
+"Öffentliche Begleitungen durch die Dauerausstellung „Alltag in der DDR & mehr“": {
+"title": "Public tours of the permanent exhibition „Alltag in der DDR & mehr“",
+"kind": "tour",
+"audience": "everyone",
+"summary": "Guided tour of the renewed exhibition on everyday life in the GDR in the 1970s–80s and the years after 1989/90. Sign up at the exhibition's info desk beforehand.",
+"by": "claude-task",
+"ctx": true
+},
+"Werwölfe von Düsterwald in Moabit spielen": {
+"title": "Play The Werewolves of Millers Hollow in Moabit",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Many rounds of the Werewolf party game in a church youth room in Tiergarten. Beginners welcome; queer- and family-friendly, non-religious group. Donations asked.",
+"by": "claude-task",
+"ctx": true
+},
+"Hobbytreff 40+ | ~ Gemeinsam kreativ in Neukölln ~": {
+"title": "Hobby meetup 40+: getting creative together in Neukölln",
+"kind": "meetup",
+"audience": "group",
+"summary": "Bring your own knitting, crochet, drawing, writing or craft project and work in company. Run by artist Stadtherz with LoveBurger; for ages 40+, order a drink.",
+"by": "claude-task",
+"ctx": true
 }
 }
