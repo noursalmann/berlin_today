@@ -18678,12 +18678,12 @@
 "ctx": true
 },
 "Sufi-Abend in Berlin-Wedding: gemeinsames Dhikr und Konversation (Sohbet), mit Tee und Suppe": {
-"title": "Sufi evening in Wedding: shared dhikr and conversation (sohbet)",
+"title": "Sufi Evening in Wedding: Dhikr and Sohbet with Tea and Soup",
 "kind": "meetup",
 "audience": "everyone",
-"summary": "",
+"summary": "A Naqshbandi Sufi dergah holds shared dhikr, then a spiritual talk (sohbet), with tea and soup. Open to all; times can change, ask ahead.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Mitsingen / Jamsession in Spandau für alle": {
 "title": "Sing-along and jam session in Spandau for everyone",
@@ -18730,6 +18730,78 @@
 "kind": "meetup",
 "audience": "group",
 "summary": "Bring your own knitting, crochet, drawing, writing or craft project and work in company. Run by artist Stadtherz with LoveBurger; for ages 40+, order a drink.",
+"by": "claude-task",
+"ctx": true
+},
+"2026 year end meetup - Open mic, Karaoke and Xmas merry": {
+"title": "Year-End Meetup: Open Mic, Karaoke and Christmas Cheer",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "A festive get-together to send off 2026 with food, laughs, games and company, plus open mic and karaoke.",
+"by": "claude-task",
+"ctx": true
+},
+"The Walls Are Ours – Wände bemalen in der Galerie (2.–9. Jan, tgl. 18–21 Uhr)": {
+"title": "The Walls Are Ours – Painting the Walls in the Gallery",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Lesebühne Vision & Wahn @ Periplaneta": {
+"title": "Vision & Wahn Reading Stage at Periplaneta",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"City Walk Berlin | 10.1 | & optional Blind Walk experience": {
+"title": "Berlin City Walk with Optional Blind Walk Experience",
+"kind": "tour",
+"audience": "everyone",
+"summary": "A city walk through Berlin by urbanjoy, with an optional blind walk experience. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Reimzwang - Lyrik lesebühne @ Periplaneta": {
+"title": "Reimzwang Poetry Reading Stage at Periplaneta",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Bob Marley's 82nd Birthday Celebration at Sandmann Bar! Reggae and more": {
+"title": "Bob Marley's 82nd Birthday Celebration at Sandmann Bar",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Bob Marley's Birthday Celebration at Sandmann! Live Reggae Concert": {
+"title": "Bob Marley's Birthday Celebration at Sandmann: Live Reggae",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Alice Creischer": {
+"title": "Alice Creischer: Arbeit, Arbeit, nichts als Arbeit",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Exhibition by Alice Creischer opening Galerie Wedding's SoS (Soft Solidarity) programme, with performances and costumes by guest artists.",
+"by": "claude-task",
+"ctx": true
+},
+"Unter Makern in Frankreich": {
+"title": "Among Makers in France",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Blog report on a maker exchange between ZAM Erlangen and EduLab Rennes 2, funded by the Franco-German Youth Office (DFJW).",
 "by": "claude-task",
 "ctx": true
 }
