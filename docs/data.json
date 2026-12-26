@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T04:47:22.189478+00:00",
- "count": 668,
+ "generated_at": "2026-12-26T06:50:35.741874+00:00",
+ "count": 667,
  "counts": {
-  "events": 668,
+  "events": 667,
   "recurring": 238,
-  "oneoff": 430,
+  "oneoff": 429,
   "always_free": 231,
   "manual_check": 299
  },
@@ -1403,6 +1403,32 @@
    "summary": "Tour of a former Nazi forced labour camp: who the 13 million forced labourers were, how they were treated, plus the restored Barrack 13. No registration.",
    "classified_by": "claude-task",
    "id": "978d9262e2f2fe6cacc396f0a3da421ad8b27c8c"
+  },
+  {
+   "title": "Real Long-Term Friendship Meetup",
+   "start": "2026-12-26T17:00:00.000Z",
+   "source": "web:Meetup Berlin",
+   "url": "https://www.meetup.com/real-long-term-friendship/events/313775594/",
+   "end": null,
+   "venue": "Antwerpener Str 5 Antwerpener Str 5, Berlin Berlin",
+   "area": null,
+   "category": "meetup",
+   "is_free": true,
+   "price": null,
+   "price_value": null,
+   "image": null,
+   "description": null,
+   "recurring": false,
+   "recurrence": null,
+   "dates": null,
+   "translated": true,
+   "date_source": "jsonld",
+   "title_orig": "Real Long Term Friendship",
+   "kind": "meetup",
+   "audience": "everyone",
+   "summary": "Meetup for people looking for real long-term friendships, especially those who have felt the anonymous culture of Berlin or other big cities.",
+   "classified_by": "claude-task",
+   "id": "ca142905877a7c1a1c11337c6f511ed4fb6b9bf2"
   },
   {
    "title": "Evening Music at the Kaiser-Wilhelm-Gedächtnis-Kirche",
@@ -10394,7 +10420,7 @@
    "id": "868099d989c5d1d845c849f502442083bd45423f"
   },
   {
-   "title": "The Walls Are Ours – Painting the Walls in the Gallery",
+   "title": "The Walls Are Ours – Paint the Walls at Frida – Bobby – Galerie",
    "start": "2027-01-02T18:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082555-the-walls-are-ours-waende-bemalen-in-der-galerie-2-9-jan-tgl-18-21-uhr",
@@ -10415,9 +10441,9 @@
    "title_orig": "The Walls Are Ours – Wände bemalen in der Galerie (2.–9. Jan, tgl. 18–21 Uhr)",
    "kind": "workshop",
    "audience": "everyone",
-   "summary": "",
+   "summary": "For a week the gallery covers its walls with fabric for anyone to draw and paint on. Bring pens, markers or brushes; no spray cans. Opening and closing party.",
    "classified_by": "claude-task",
-   "id": "46dec0fe48d6e857d23985ffb5b94d4635aa8104"
+   "id": "bee08c2c646772e6695eb8c1f1ca296bebc96a79"
   },
   {
    "title": "Deine Mudda Komedy Open Mic",
@@ -11775,14 +11801,14 @@
    "id": "691105d5bae580ddaefd4eddec96662595a7de16"
   },
   {
-   "title": "Studio 9. Der Tag mit Manfred Lütz. Deutschlandfunk Kultur – live aus dem Humboldt Forum",
+   "title": "Studio 9 with Manfred Lütz – Deutschlandfunk Kultur at Humboldt Forum",
    "start": "2027-01-07T12:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082559-studio-9-der-tag-mit-manfred-luetz-deutschlandfunk-kultur-live-aus-dem-humboldt-forum",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "misc",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -11791,14 +11817,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Studio 9. Der Tag mit Manfred Lütz. Deutschlandfunk Kultur – live aus dem Humboldt Forum",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "db2f42e74f6ad9952e570e32ad87bdc6e9b6248b"
+   "summary": "Live radio broadcast with psychiatrist, theologian and author Manfred Lütz about his book on the psychology of political leaders, \"Churchills Augen\".",
+   "classified_by": "claude-task",
+   "id": "ee751bd0e185208c1791a6fb618cf4ead662b776"
   },
   {
    "title": "Language exchange in Moabit",
@@ -12327,7 +12353,7 @@
    "title_orig": "Lesebühne Vision & Wahn @ Periplaneta",
    "kind": "talk",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Periplaneta's reading stage: stories by Thomas Manegold, Bent-Erik Scholz, Marion Alexa Müller and Heiko Heller, music by songwriter ENO. Donations welcome.",
    "classified_by": "claude-task",
    "id": "6d1b025bed7f0978981cb534c07dd5d7c07270ed"
   },
@@ -12804,14 +12830,14 @@
    "id": "10aff976a9e96a86e8582c74dca94b969b544a3e"
   },
   {
-   "title": "Selbst gerächt",
+   "title": "Selbst gerächt – Reading",
    "start": "2027-01-10T16:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082560-selbst-geraecht",
    "end": null,
    "venue": null,
    "area": null,
-   "category": "misc",
+   "category": "talk",
    "is_free": true,
    "price": null,
    "price_value": null,
@@ -12820,14 +12846,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "daypage",
-   "title_orig": null,
-   "kind": "misc",
+   "title_orig": "Selbst gerächt",
+   "kind": "talk",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "9ea3520abcaf8d2970f0d45a44d7a73d9fad21b2"
+   "summary": "Reading in Sandra Schmidt's exhibition Randgebiete: after an eviction, four activists set out to scare property sharks, until someone ends up dead.",
+   "classified_by": "claude-task",
+   "id": "ef0386badbba95ce388bffa9c697182871be2614"
   },
   {
    "title": "Ground Control to Friedrichshain: Bowie Vinyl Party for His 80th",
@@ -13262,7 +13288,7 @@
    "id": "1feebe1a67bcbac2ccb18db8bd5a49f387b3c4de"
   },
   {
-   "title": "Sprachcafé - Gemeinsam Deutsch lernen Fortgeschrittene (Berlin)",
+   "title": "Language Café: Learn German Together – Advanced (B2–C1)",
    "start": "2027-01-12T15:00:00+00:00",
    "source": "cal:Sprachcafé directory (Berlin)",
    "url": "https://sprachtreffen.de/event/sprachcafe-gemeinsam-deutsch-lernen-fortgeschrittene-berlin",
@@ -13278,14 +13304,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé - Gemeinsam Deutsch lernen Fortgeschrittene (Berlin)",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "4b8ff07cac07924b8e1f4cd17628ff1f20eb1756"
+   "summary": "Relaxed German conversation for advanced learners (B2–C1) at KulturMarktHalle, Tuesdays 16:00–18:00, with people from many countries. No registration.",
+   "classified_by": "claude-task",
+   "id": "c01101d51117bfa5fc460bc5a25cf1f51e6e0d51"
   },
   {
    "title": "Music Café: Christmas Songs",
@@ -13416,32 +13442,6 @@
    "summary": "Women meet to play chess at the Begine on Potsdamer Straße. Players of all levels welcome; women only.",
    "classified_by": "claude-task",
    "id": "28f1bdec16e31ca7f77a2d64b39ea4da86a5377d"
-  },
-  {
-   "title": "AI Series: Robert McCarthy (UCL)",
-   "start": "2027-01-12T18:00:00.000Z",
-   "source": "web:Meetup Berlin",
-   "url": "https://www.meetup.com/bliss-speaker-series/events/316827601/",
-   "end": null,
-   "venue": "C130, Institut für Chemie, Technische Universität Berlin Chemiegebäude, Str. des 17. Juni 115, 10623 Berlin, Berlin Berlin",
-   "area": "Charlottenburg-Wilmersdorf",
-   "category": "talk",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": true,
-   "date_source": "jsonld",
-   "title_orig": "AI Series: UCL - Robert McCarthy",
-   "kind": "talk",
-   "audience": "everyone",
-   "summary": "Talk in an AI series at TU Berlin by Robert McCarthy, a PhD student at University College London.",
-   "classified_by": "claude-task",
-   "id": "89eb1e19e47a4a2ff5b0a5f4e812721a2b8707bc"
   },
   {
    "title": "Tanzinsel: Dance Night at Startbahn/Genezarethkirche",
@@ -14068,7 +14068,7 @@
    "id": "b18730198d750a9cb6b9e58926f21c579e8a1981"
   },
   {
-   "title": "Sprachcafé - Gemeinsam Deutsch lernen Anfänger*innen (Berlin)",
+   "title": "Language Café: Learn German Together – Beginners (A1–B1)",
    "start": "2027-01-14T15:00:00+00:00",
    "source": "cal:Sprachcafé directory (Berlin)",
    "url": "https://sprachtreffen.de/event/sprachcafe-gemeinsam-deutsch-lernen-anfangerinnen-berlin",
@@ -14084,14 +14084,14 @@
    "recurring": false,
    "recurrence": null,
    "dates": null,
-   "translated": false,
+   "translated": true,
    "date_source": "ical",
-   "title_orig": null,
+   "title_orig": "Sprachcafé - Gemeinsam Deutsch lernen Anfänger*innen (Berlin)",
    "kind": "german",
    "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "99a54b30140fe366c41cede2651e678581a1f54f"
+   "summary": "Relaxed German conversation for beginners (A1–B1) at KulturMarktHalle, Thursdays 16:00–18:00, with people from many countries. No registration.",
+   "classified_by": "claude-task",
+   "id": "8c2bd3a77f8e4c7b37a7e842c7abbd4ec6ccfa72"
   },
   {
    "title": "Knitting Cinema at Bibliothek Schöneberg",
@@ -14691,7 +14691,7 @@
    "title_orig": "Reimzwang - Lyrik lesebühne @ Periplaneta",
    "kind": "talk",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Poetry special with Berlin poet Stefan Franken launching his collection \"Paradies für Paradeiser\", plus Thomas Manegold and Ingmar Jeßulat. Donations welcome.",
    "classified_by": "claude-task",
    "id": "79cf36fa446cf44118ce56beb9bd232128529987"
   },
@@ -18869,12 +18869,12 @@
    "title_orig": "Bob Marley's 82nd Birthday Celebration at Sandmann Bar! Reggae and more",
    "kind": "music",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Live reggae concert and jam session with Vido Jelashe & Band featuring Muffin Bantam, plus surprise guests.",
    "classified_by": "claude-task",
    "id": "017d5be8de4797eafa2edff6c40afdf10ac6915d"
   },
   {
-   "title": "Bob Marley's Birthday Celebration at Sandmann: Live Reggae",
+   "title": "Bob Marley's Birthday Celebration at Sandmann – Live Reggae Concert",
    "start": "2027-02-07T19:00:00+01:00",
    "source": "gib:gratis-in-berlin",
    "url": "https://www.gratis-in-berlin.de/kalender/item/2082531-bob-marley-s-birthday-celebration-at-sandmann-live-reggae-concert",
@@ -18895,9 +18895,9 @@
    "title_orig": "Bob Marley's Birthday Celebration at Sandmann! Live Reggae Concert",
    "kind": "music",
    "audience": "everyone",
-   "summary": "",
+   "summary": "Live reggae concert for Bob Marley's 82nd birthday by Vido Jelashe & Band featuring Muffin Bantam and guests.",
    "classified_by": "claude-task",
-   "id": "08a4c97ea688db21fd24a3bd9dfd3c5ee0f761fa"
+   "id": "17931f838a2cdb4d14a5e3401f257b13ed8c3b19"
   },
   {
    "title": "Open literature circle at Bibliothek am Schäfersee (Reinickendorf)",
@@ -18924,32 +18924,6 @@
    "summary": "Discussion of books chosen in advance, at the library's temporary site on Markstraße 36. Max. 12 people per session. Please register by email.",
    "classified_by": "claude-task",
    "id": "316a2c0c8dfdc96d3db8315c43aa9d81c04b169d"
-  },
-  {
-   "title": "Karneval 2027: Karnevalsumzug, Fasching, Fasnacht, Fundusverkauf, Partys",
-   "start": "2027-02-08T11:11:00+01:00",
-   "source": "gib:gratis-in-berlin",
-   "url": "https://www.gratis-in-berlin.de/kalender/item/2065488-karneval-2027-karnevalsumzug-fasching-fasnacht-fundusverkauf-partys",
-   "end": null,
-   "venue": null,
-   "area": null,
-   "category": "party",
-   "is_free": true,
-   "price": null,
-   "price_value": null,
-   "image": null,
-   "description": null,
-   "recurring": false,
-   "recurrence": null,
-   "dates": null,
-   "translated": false,
-   "date_source": "daypage",
-   "title_orig": null,
-   "kind": "party",
-   "audience": "everyone",
-   "summary": null,
-   "classified_by": "rules",
-   "id": "0ce1af4cfe4d621dd8bf90915da931f3c169d027"
   },
   {
    "title": "Open writing workshop at Bibliothek Schöneberg",
