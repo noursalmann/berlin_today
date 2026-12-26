@@ -18742,20 +18742,20 @@
 "ctx": true
 },
 "The Walls Are Ours – Wände bemalen in der Galerie (2.–9. Jan, tgl. 18–21 Uhr)": {
-"title": "The Walls Are Ours – Painting the Walls in the Gallery",
+"title": "The Walls Are Ours – Paint the Walls at Frida – Bobby – Galerie",
 "kind": "workshop",
 "audience": "everyone",
-"summary": "",
+"summary": "For a week the gallery covers its walls with fabric for anyone to draw and paint on. Bring pens, markers or brushes; no spray cans. Opening and closing party.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Lesebühne Vision & Wahn @ Periplaneta": {
 "title": "Vision & Wahn Reading Stage at Periplaneta",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Periplaneta's reading stage: stories by Thomas Manegold, Bent-Erik Scholz, Marion Alexa Müller and Heiko Heller, music by songwriter ENO. Donations welcome.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "City Walk Berlin | 10.1 | & optional Blind Walk experience": {
 "title": "Berlin City Walk with Optional Blind Walk Experience",
@@ -18769,25 +18769,25 @@
 "title": "Reimzwang Poetry Reading Stage at Periplaneta",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Poetry special with Berlin poet Stefan Franken launching his collection \"Paradies für Paradeiser\", plus Thomas Manegold and Ingmar Jeßulat. Donations welcome.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Bob Marley's 82nd Birthday Celebration at Sandmann Bar! Reggae and more": {
 "title": "Bob Marley's 82nd Birthday Celebration at Sandmann Bar",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Live reggae concert and jam session with Vido Jelashe & Band featuring Muffin Bantam, plus surprise guests.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Bob Marley's Birthday Celebration at Sandmann! Live Reggae Concert": {
-"title": "Bob Marley's Birthday Celebration at Sandmann: Live Reggae",
+"title": "Bob Marley's Birthday Celebration at Sandmann – Live Reggae Concert",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Live reggae concert for Bob Marley's 82nd birthday by Vido Jelashe & Band featuring Muffin Bantam and guests.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Alice Creischer": {
 "title": "Alice Creischer: Arbeit, Arbeit, nichts als Arbeit",
@@ -18802,6 +18802,46 @@
 "kind": "notice",
 "audience": "everyone",
 "summary": "Blog report on a maker exchange between ZAM Erlangen and EduLab Rennes 2, funded by the Franco-German Youth Office (DFJW).",
+"by": "claude-task",
+"ctx": true
+},
+"Studio 9. Der Tag mit Manfred Lütz. Deutschlandfunk Kultur – live aus dem Humboldt Forum": {
+"title": "Studio 9 with Manfred Lütz – Deutschlandfunk Kultur at Humboldt Forum",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Live radio broadcast with psychiatrist, theologian and author Manfred Lütz about his book on the psychology of political leaders, \"Churchills Augen\".",
+"by": "claude-task",
+"ctx": true
+},
+"Selbst gerächt": {
+"title": "Selbst gerächt – Reading",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Reading in Sandra Schmidt's exhibition Randgebiete: after an eviction, four activists set out to scare property sharks, until someone ends up dead.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé - Gemeinsam Deutsch lernen Fortgeschrittene (Berlin)": {
+"title": "Language Café: Learn German Together – Advanced (B2–C1)",
+"kind": "german",
+"audience": "everyone",
+"summary": "Relaxed German conversation for advanced learners (B2–C1) at KulturMarktHalle, Tuesdays 16:00–18:00, with people from many countries. No registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Sprachcafé - Gemeinsam Deutsch lernen Anfänger*innen (Berlin)": {
+"title": "Language Café: Learn German Together – Beginners (A1–B1)",
+"kind": "german",
+"audience": "everyone",
+"summary": "Relaxed German conversation for beginners (A1–B1) at KulturMarktHalle, Thursdays 16:00–18:00, with people from many countries. No registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Karneval 2027: Karnevalsumzug, Fasching, Fasnacht, Fundusverkauf, Partys": {
+"title": "Carnival 2027: Parades, Fasching, Costume Sales and Parties",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Overview of carnival 2027: Berlin's Kudamm parade likely won't return; Cottbus holds a big parade on carnival Sunday. Rosenmontag is 8 Feb.",
 "by": "claude-task",
 "ctx": true
 }
