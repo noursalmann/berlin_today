@@ -18844,5 +18844,29 @@
 "summary": "Overview of carnival 2027: Berlin's Kudamm parade likely won't return; Cottbus holds a big parade on carnival Sunday. Rosenmontag is 8 Feb.",
 "by": "claude-task",
 "ctx": true
+},
+"Stand-Up Comedy Show — Die GöRE — Comedyclub — Friedrichshain": {
+"title": "Stand-Up Comedy Show at Die GöRE Comedy Club",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Weekly stand-up show with several comedians at the GöRE club in Friedrichshain; donations welcome. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Watt‘n ditt?! SilvesterParty- Neon Edition": {
+"title": "Watt'n ditt?! New Year's Eve Party: Neon Edition",
+"kind": "party",
+"audience": "everyone",
+"summary": "New Year's Eve party with a neon theme and music at the Watt'n ditt?! community bar in Oberschöneweide; UV face paint on site.",
+"by": "claude-task",
+"ctx": true
+},
+"SprachRaum Gemeinsam Deutsch sprechen / Speaking German together": {
+"title": "SprachRaum: Speaking German Together",
+"kind": "german",
+"audience": "everyone",
+"summary": "Practise speaking German and meet people at the library; no particular level or prior knowledge needed.",
+"by": "claude-task",
+"ctx": true
 }
 }
