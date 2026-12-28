@@ -18868,5 +18868,61 @@
 "summary": "Practise speaking German and meet people at the library; no particular level or prior knowledge needed.",
 "by": "claude-task",
 "ctx": true
+},
+"Sprachcafé im Wedding auf Sprachniveau B2 / C1 - auch am 29.12.": {
+"title": "Language Café in Wedding at B2 / C1 Level",
+"kind": "german",
+"audience": "group",
+"summary": "Small Tuesday language café at Club Dialog near Wedding station, mainly for people from Ukraine and Russia, for B2 level or higher. Sign-up by email.",
+"by": "claude-task",
+"ctx": true
+},
+"HUFO UFO. Tape Art Drop In": {
+"title": "HUFO UFO: Tape Art Drop-In",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Families make sculptures with paper folds, neon tape and markers and build a giant UFO that glows under UV light. Ages 6+, in German and English.",
+"by": "claude-task",
+"ctx": true
+},
+"WasserGestalten. Kreativworkshop für Familien": {
+"title": "WasserGestalten: Creative Workshop for Families",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Children 6+ with an adult build water animals from the On Water exhibition out of discarded Humboldt Forum materials. No registration needed.",
+"by": "claude-task",
+"ctx": true
+},
+"AI Series: Google DeepMind - Nenad Tomasev": {
+"title": "AI Series: Google DeepMind – Nenad Tomasev",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Talk by Nenad Tomasev, Senior Staff Researcher at Google DeepMind, on the agentic web.",
+"by": "claude-task",
+"ctx": true
+},
+"Wild Wednesday w. \"Lutzilla\" (Indie-Pop/Bln)": {
+"title": "Wild Wednesday with Lutzilla (Indie-Pop, Berlin)",
+"kind": "music",
+"audience": "everyone",
+"summary": "Indie-pop night with Berlin act Lutzilla. Ages 18 and over.",
+"by": "claude-task",
+"ctx": true
+},
+"Stars @ Berlinale 2027 Day by Day": {
+"title": "Stars at Berlinale 2027 Day by Day",
+"kind": "notice",
+"audience": "everyone",
+"summary": "Guide to spotting stars at Berlinale 2027: red carpet at the Berlinale-Palast about 1–2 hours before premieres, the opening and the awards ceremony.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlinale 2027 - mit spannendem (kostenlosen) Rahmenprogramm": {
+"title": "Berlinale 2027 with Free Side Programme",
+"kind": "festival",
+"audience": "everyone",
+"summary": "Berlin film festival, 11–21 February 2027. Screenings cost money, but there is a free side programme, including stars on the red carpet.",
+"by": "claude-task",
+"ctx": true
 }
 }
