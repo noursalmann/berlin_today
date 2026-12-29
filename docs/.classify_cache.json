@@ -18924,5 +18924,69 @@
 "summary": "Berlin film festival, 11–21 February 2027. Screenings cost money, but there is a free side programme, including stars on the red carpet.",
 "by": "claude-task",
 "ctx": true
+},
+"🥂 Welcome 2027 – 🦋 Social Butterfly Club New Year's Eve Party": {
+"title": "Social Butterfly Club New Year's Eve Party at Jatz Bar",
+"kind": "party",
+"audience": "everyone",
+"summary": "New Year's Eve celebration at Jatz Bar to welcome 2027 together, with music, friendly faces and a few surprises.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin Sprachcafé. Learn and practise German easily": {
+"title": "Berlin Sprachcafé: Learn and Practise German Easily",
+"kind": "german",
+"audience": "everyone",
+"summary": "Pressure-free German practice at beginner/lower-intermediate level, aimed mainly at people struggling with mental health. Everyone welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Stop-Motion-Workshop für Queers von 20-27": {
+"title": "Stop-Motion Workshop for Queer People Aged 20–27",
+"kind": "workshop",
+"audience": "group",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Linoldruck-Workshop für Queers zwischen 20-27 Jahren": {
+"title": "Linocut Printing Workshop for Queer People Aged 20–27",
+"kind": "workshop",
+"audience": "group",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Meetup zu Gender Expression & Kleidertausch": {
+"title": "Meetup on Gender Expression & Clothes Swap",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": true
+},
+"Lecture Performance mit Ahu Dural": {
+"title": "Lecture Performance with Ahu Dural",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "Ahu Dural turns memories and short interviews with women from Wedding, from the 1970s to today, into a lecture performance.",
+"by": "claude-task",
+"ctx": true
+},
+"»Puzzleteile« Performance von Camila Paz Araya Fabio": {
+"title": "»Puzzleteile« – Performance by Camila Paz Araya Fabio",
+"kind": "theatre",
+"audience": "everyone",
+"summary": "20-minute choreography in dialogue with Ahu Dural's biographical sculptures, exploring adolescence and the search for identity.",
+"by": "claude-task",
+"ctx": true
+},
+"Finissage – »Malplaquetstraße 33 – Jugend einer Monteurin«": {
+"title": "Finissage – »Malplaquetstraße 33 – Jugend einer Monteurin«",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Closing day of an exhibition about arriving and working, migrant lives, industrial rhythms, home life and memory as a fragmented process.",
+"by": "claude-task",
+"ctx": true
 }
 }
