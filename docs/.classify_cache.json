@@ -18988,5 +18988,53 @@
 "summary": "Closing day of an exhibition about arriving and working, migrant lives, industrial rhythms, home life and memory as a fragmented process.",
 "by": "claude-task",
 "ctx": true
+},
+"Berlin, Steglitz-Lichterfelde": {
+"title": "Clothes Swap at Paulus-Kirchengemeinde Lichterfelde",
+"kind": "market",
+"audience": "everyone",
+"summary": "Clothes swap in the church's youth cellar, with coffee and homemade cake. Bring up to 10 clean, well-kept items.",
+"by": "claude-task",
+"ctx": true
+},
+"Book Launch INFERNO von Andreas Maria Kahn, Mi 13.1. 18-21 Uhr": {
+"title": "Book Launch: INFERNO by Andreas Maria Kahn",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Andreas Maria Kahn presents his illustrated book INFERNO at prideART in the former women's prison, with a speech, drinks and party.",
+"by": "claude-task",
+"ctx": true
+},
+"Berlin-Mitte": {
+"title": "Clothes Swap Party at Schiller-Bibliothek",
+"kind": "market",
+"audience": "everyone",
+"summary": "Monthly clothes swap with tips on upcycling and recycling clothes. Bring up to 10 washed, undamaged items.",
+"by": "claude-task",
+"ctx": true
+},
+"Workshopreihe: Aktive Mittagspause Teil 1": {
+"title": "Active Lunch Break Workshop Series, Part 1",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Session with Viktoria Scharf on spotting time-wasters, finding your own rhythm and planning work time more consciously.",
+"by": "claude-task",
+"ctx": true
+},
+"Die Spionageabwehr": {
+"title": "Counter-Espionage",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Discussion of what modern counter-espionage must and may do against cyberattacks, sabotage and disinformation, and where civil liberties set limits.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchpräsentation: „Flirtende Fauna. Ein tierischer Ratgeber für einsame Wölfe & Turteltäubchen“": {
+"title": "Book Presentation: Flirtende Fauna",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Illustrator Anja Finsterbusch and the Kulturverlag Kadmos team present their book on courtship in the animal world. Registration requested.",
+"by": "claude-task",
+"ctx": true
 }
 }
