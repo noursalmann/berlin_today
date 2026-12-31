@@ -19036,5 +19036,133 @@
 "summary": "Illustrator Anja Finsterbusch and the Kulturverlag Kadmos team present their book on courtship in the animal world. Registration requested.",
 "by": "claude-task",
 "ctx": true
+},
+"Musik-Salon Luise: Die Winterreise op. 89, D 911 von Franz Schubert (1797-1828)": {
+"title": "Musik-Salon Luise: Franz Schubert's Winterreise",
+"kind": "music",
+"audience": "everyone",
+"summary": "Thomas Bonni performs Franz Schubert's Romantic song cycle Winterreise, written in 1827. Free entry, no registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Andreas Montag liest aus \"Das Gelächter\"": {
+"title": "Andreas Montag reads from \"Das Gelächter\"",
+"kind": "talk",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Jenseits des Sichtbaren": {
+"title": "Beyond the Visible",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Pepp Music @ Little Stage: Petrosilius Zwackelzahn": {
+"title": "Pepp Music @ Little Stage: Petrosilius Zwackelzahn",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Pepp Music @ Little Stage: Simon Chmel Quartet": {
+"title": "Pepp Music @ Little Stage: Simon Chmel Quartet",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Stoff für Neues! Drop-In": {
+"title": "Stoff für Neues! Drop-In Sewing Workshop",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Open workshop: bring textiles and old clothes to mend, rework or make something new. A facilitator helps with ideas and the sewing machines.",
+"by": "claude-task",
+"ctx": true
+},
+"Pepp Music @ Little Stage: (C'mon•C'mon)¹ ¹⁄₂": {
+"title": "Pepp Music @ Little Stage: (C'mon•C'mon)¹ ¹⁄₂",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Pepp Music @ Little Stage: The Jazz-Rhythmics feat. David Milzow special guest Paul Schwingenschlögl": {
+"title": "Pepp Music @ Little Stage: The Jazz-Rhythmics feat. David Milzow",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Meet new People in Berlin! (English/German)(Free Welcome Shot)": {
+"title": "Meet New People in Berlin (English/German)",
+"kind": "meetup",
+"audience": "everyone",
+"summary": "Social meetup at Kodex Bierhaus for newcomers and long-time Berliners who want to widen their social circle. Free welcome shot.",
+"by": "claude-task",
+"ctx": true
+},
+"Pepp Music @ Little Stage: Cyborg Sacrifice": {
+"title": "Pepp Music @ Little Stage: Cyborg Sacrifice",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Pepp Music @ Little Stage: Igor Osypov IV": {
+"title": "Pepp Music @ Little Stage: Igor Osypov IV",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Pepp Music @ Little Stage: GALLIUM CUT": {
+"title": "Pepp Music @ Little Stage: GALLIUM CUT",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"WINTERKONZERT": {
+"title": "Winter Concert",
+"kind": "music",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Vernissage »Elsewhere I am you | Woanders bin ich du«": {
+"title": "Opening: »Elsewhere I am you | Woanders bin ich du«",
+"kind": "exhibition",
+"audience": "everyone",
+"summary": "Opening of the first solo show by Berlin-based Austrian artist Adam Man (alias Sandra Man) at Galerie Wedding, showing his video works.",
+"by": "claude-task",
+"ctx": true
+},
+"Sunday Art Makers – »Klangspuren« mit Dina Boswank": {
+"title": "Sunday Art Makers – »Klangspuren« with Dina Boswank",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Listen to the gallery and its surroundings, collect sounds, then draw, share and imitate them in a collective sound game led by Dina Boswank.",
+"by": "claude-task",
+"ctx": true
+},
+"Sunday Art Makers – »Tiny worlds unseen« mit Erhan Muratoglu": {
+"title": "Sunday Art Makers – »Tiny worlds unseen« with Erhan Muratoglu",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Creative Sunday exploring tiny things under the microscope with Erhan Muratoglu. For accompanied children aged 9–12, in English and Turkish.",
+"by": "claude-task",
+"ctx": true
 }
 }
