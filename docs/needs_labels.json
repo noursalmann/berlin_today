@@ -1,13 +1,5 @@
 [
 {
-"key": "Panik? Einkaufen an Silvester und Neujahr",
-"venue": "",
-"site_category": "Schatztruhe",
-"about": "Für alle, die was brauchen oder gern Gesellschaft hätten: Auch zum Jahreswechsal sind an den Bahnhöfen einige Geschäfte geöffnet.An Feiertagen wie Neujahr sind an den Bahnhöfen einige Geschäfte geöffnet. Zum Beispiel Edeka im Hauptbahnhof oder an den Bahnhöfen Südkreuz und Lichtenberg, Kernzeiten: 8 bis 22 Uhr- Ullrich Verbrauchermarkt am Bahnhof Zoo ( 9-22 Uhr )- Edeka, dm, Südkreuz ( 8-22 Uhr )- Rewe, denns, Rossmann Hauptbahnhof (8-22 Uhr)- Rewe Ostbahnhof( 6-23 Uhr)- Penny Ostbahnhof (7-23 Uhr)- Edeka, Rossmann Bhf Lichtenberg (8-21 Uhr)- Denn's Biomarkt Gesundbrunnen (9-21 Uhr)- Goasia Supermarkt, Friedrichstraße Verbindungstunnel (9 - 22 Uhr) und Potsdamer Platz (8 - 20 Uhr)- Rewe-Supe",
-"date": "2027-01-01",
-"url": "https://www.gratis-in-berlin.de/kalender/item/2024208-panik-einkaufen-an-silvester-und-neujahr"
-},
-{
 "key": "Salon bei Schleiermacher – Mit Erzählungen von Hans Fallada ins neue Jahr – ein kleiner Neujahrsempfang mit Sekt und Pfannkuchen",
 "venue": "Taubenstr. 3 10117",
 "site_category": "Kleinkunst",
@@ -22,6 +14,14 @@
 "about": "nicht an Feiertagen Jeden Montagnachmittag (zwischen Februar und Oktober) gibt es in der St. Marienkirche ein kurzes Orgelkonzert bei freiem Eintritt. Regelmäßige Orgelmusiken haben in St. Marien eine lange Tradition und bieten einen Moment der Auszeit vom hektischen Großstadt- Alltag.Eintritt: frei MIt Marienorganist Xaver Schult und Gästen 01.02. | 08.02. | 15.02. | 22.02. | 01.03. | 15.03. | 22.03. | 05.04.12.04. | 19.04. | 26.04. | 03.05. | 10.05. | 24.05. | 31.05. |",
 "date": "2027-01-04",
 "url": "https://www.gratis-in-berlin.de/kalender/item/2059628-20-minuten-orgelmusik"
+},
+{
+"key": "Andächtiges Staunen – eine geistliche Raumbegehung durch St. Marien",
+"venue": "",
+"site_category": null,
+"about": "",
+"date": "2027-01-07",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2063534-andaechtiges-staunen-eine-geistliche-raumbegehung-durch-st-marien"
 },
 {
 "key": "Weihnachtsbaumwerfen Weihnachtsbaumweitwurf-Meisterschaften",
@@ -56,6 +56,30 @@
 "url": "https://www.gratis-in-berlin.de/kalender/item/2077183-sonderfuehrung-die-franziskaner-in-st-marien"
 },
 {
+"key": "romanticize your neighbor",
+"venue": "",
+"site_category": null,
+"about": "Vorspiel 2027 | CTM & Transmediale Di. 26.01.27 / 17:00 – 20:00 Uhr Eintritt: frei Vorspiel 2027 ist ein berlinweites Programm, das die Transmediale und das CTM Festival vom 15. bis zum 31. Januar 2027 flankiert. Die Vierte Welt zeigt in diesem Rahmen das Video »romanticize your neighbor« – basierend auf einer Text-Collage aus Zeilen von Büchern der Brontë Schwestern Charlotte und Emily (*Jane Eyre & Wuthering Heights*, 1847) in Kombination mit Zitaten von Karl Heinrich Ulrichs (*1825-+1895), Walter Benjamin (*The Aracade Project*, 1927-1940) und Walt Whitman (*To a stranger*, 1867) – proben zwei Performer*innen mit maskierten Augen, ausgestellten Nasenmasken und offenen Mündern Bilder „gewa",
+"date": "2027-01-26",
+"url": "https://viertewelt.de/programm/romanticize-your-neighbor/?occurrence=2027-01-26"
+},
+{
+"key": "Bemerkenswert unbemerkt. Begegnungen mit historischen Sammlungen aus Singapur und Vietnam",
+"venue": "",
+"site_category": null,
+"about": "",
+"date": "2027-01-27",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2082588-bemerkenswert-unbemerkt-begegnungen-mit-historischen-sammlungen-aus-singapur-und-vietnam"
+},
+{
+"key": "New Queer Propaganda",
+"venue": "",
+"site_category": null,
+"about": "Vorspiel 2027 | CTM & Transmediale Mi. 27.01.27 / 17:00 – 20:00 Uhr Eintritt: frei Vorspiel 2027 ist ein berlinweites Programm, das die Transmediale und das CTM Festival vom 15. bis zum 31. Januar 2027 flankiert. In ganz Europa ist digitale Propaganda mittlerweile sowohl in der Wahlpolitik, als auch in sozialen Bewegungen ein wichtiger Faktor. In diesem Zusammenhang sind Transmenschen, Geschlechtsübergänge sowie geschlechtliche und sexuelle Vielfalt zu geopolitischen Brennpunkten geworden: Sie werden von verschiedenen Seiten als Mittel der hybriden Kriegsführung eingesetzt, um gesellschaftliche Spaltungen zu verschärfen, demokratische Entscheidungsprozesse zu untergraben und so den Widerstan",
+"date": "2027-01-27",
+"url": "https://viertewelt.de/programm/new-queer-propaganda/?occurrence=2027-01-27"
+},
+{
 "key": "Salon bei Schleiermacher – „Wenn Berlinerinnen und Berliner von ihren Märkten schwärmen“",
 "venue": "Taubenstr. 3 10117",
 "site_category": "Lesungen & Hörspiele",
@@ -74,9 +98,41 @@
 {
 "key": "Führungen in St. Marien – Kirchenführung zu Kunst- und Baugeschichte",
 "venue": "",
-"site_category": null,
-"about": "",
+"site_category": "Special Sightseeing",
+"about": "In etwa 70 Minuten werden Sie von Olaf Abrecht mit den wichtigsten Etappen der Baugeschichte, ab Ende des 13. Jahrhunderts bis zur sakralen Ausgestaltung dieser ältesten aktiven Kirche Berlins, vertraut gemacht. Sie lernen den Berliner Totentanz und eine kleine Auswahl der Kunstsammlung der St. Marienkirche kennen.Info/Anmeldung: olaf.albrecht@gmx.comjeweils um 18 Uhr nach der BesuchszeitTREFFPUNKT:Büchertisch am HaupteingangSpenden willkommen",
 "date": "2027-02-09",
 "url": "https://www.gratis-in-berlin.de/kalender/item/2073313-fuehrungen-in-st-marien-kirchenfuehrung-zu-kunst-und-baugeschichte"
+},
+{
+"key": "Valentinstag 2027 in Berlin: Tips, Events, Ideen, Veranstaltungen",
+"venue": "",
+"site_category": "Festivals",
+"about": "Wer zum Valentinstag 2027 in Berlin der/dem Liebsten ein außergewöhnliches, kreatives und kostenloses Erlebnis schenkt ....punktet durch Originalität und hat dann ggf. noch zusätzliches Budget für ein gemeinsames Abendessen oder eine (weitere) Kulturveranstaltung. :-).Per Klick auf unsere auch 2027 fortlaufend aktualisierte Veranstaltungen und Tips zum Valentinstag (Fettswchrift = klickbarer Link) jetzt schon ein Public Viewing Super Bowl Finale, eine Tanz-Performance am Brandenburger Tor, Partys und spezifische (Anti)valentins-Angebote folgen rechtzeitg, ...Und hier ein paar zeitlose Ideen, die auch jenseits von Kalendertagen gut ankommen:Budget-sparend und kreativ sind auf jeden Fall außer",
+"date": "2027-02-14",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2077124-valentinstag-2027-in-berlin-tips-events-ideen-veranstaltungen"
+},
+{
+"key": "Super Bowl 2027 Finale: Public Viewing, Live Übertragung, Superbowl Partys",
+"venue": "",
+"site_category": "Festivals",
+"about": "Das Super Bowl Finale 2027, NFL Finals, am 14. Februar 2027 (Valentinstag! :-) im SoFi Stadium (Inglewood, California) lassen sich auch in Berlin gemeinsam beim Public Viewing mit Live Übertragung erleben (ab 23:15 Uhr live im TV). Für NFL Football Fans eines der Highlights ist auch die Halbzeit, in der immer eine spektakuläre Show mit prominenten Musikern bzw. Musikerinnen geboten werden will. Datum / Termin 2027 schon mal vormerken.Traditionell immer dabei: Die FC Magnet Mitte Bar, Veteranenstr. 26, 10119 Berlin MitteVielleicht auch wieder:- Jodelkeller, Adalbertstr. 81, 10997 Berlin Kreuzberg- das Castle Pub überträgt von Sonntag auf Montag: The Castle, Invalidenstraße 129, 10115 Berlin-M",
+"date": "2027-02-14",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2071160-super-bowl-2027-finale-public-viewing-live-uebertragung-superbowl-partys"
+},
+{
+"key": "Führung in Gebärdensprache \"Inhaftiert am Alexanderplatz\"",
+"venue": "",
+"site_category": "Museen",
+"about": "Die Führung findet in deutscher Gebärdensprache statt. Wir bitten um formlose Anmeldung mit Angabe der Personenzahl sowie des Vor- und Zunamens bis spätestens In der DDR befand sich zwischen 1951 und 1990 in der Keibelstraße am Berliner Alexanderplatz die Untersuchungshaftanstalt Berlin-Mitte bzw. UHA II. Sie war dem Ministerium des Innern unterstellt und lag innerhalb des Ost-Berliner Präsidiums der Volkspolizei. In der Untersuchungshaftanstalt wurden Personen wegen verschiedener Tatvorwürfe inhaftiert und warteten auf den Ausgang der Ermittlungen und des Gerichtsverfahrens. Die „Keibelstraße“ ist ein Symbol für staatliche Repression und Willkür, an dem sich Vorstellungen von politischer Op",
+"date": "2027-02-14",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2082544-fuehrung-in-gebaerdensprache-inhaftiert-am-alexanderplatz"
+},
+{
+"key": "Workshopreihe: Aktive Mittagspause Teil 2",
+"venue": "Brunnenstr. 181 10119",
+"site_category": "Wissen live",
+"about": "Von 11-12:30 Uhr, ohne Anmeldung! Mehr Klarheit und Struktur im Arbeitsalltag!Mit Dozentin Viktoria ScharfTeil 2: Was ist jetzt wichtig?Klarheit gewinnen, Prioritäten setzen und mit gutem Gefühl das Wesentliche fokussieren.Wenn alles gleichzeitig wichtig und dringend erscheint, fällt es schwer, den Überblick zu behalten und sinnvolle Entscheidungen zu treffen. Die Teilnehmenden lernen, zwischen wirklich wichtigen Aufgaben und vermeintlicher Dringlichkeit zu unterscheiden, ihre eigenen Handlungsspielräume zu erkennen und Prioritäten bewusst zu setzen. Anhand praktischer Übungen entwickeln sie Ansätze, um realistisch zu planen, sich nicht zu viel vorzunehmen und den Blick für das Wesentliche z",
+"date": "2027-02-15",
+"url": "https://www.gratis-in-berlin.de/kalender/item/2082568-workshopreihe-aktive-mittagspause-teil-2"
 }
 ]
