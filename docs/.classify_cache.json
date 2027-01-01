@@ -19049,33 +19049,33 @@
 "title": "Andreas Montag reads from \"Das Gelächter\"",
 "kind": "talk",
 "audience": "everyone",
-"summary": "",
+"summary": "Andreas Montag reads from his new story \"Das Gelächter\", a darkly comic look at dictatorship, guilt, conformity and repression.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Jenseits des Sichtbaren": {
-"title": "Beyond the Visible",
+"title": "Group exhibition \"Jenseits des Sichtbaren\"",
 "kind": "exhibition",
 "audience": "everyone",
-"summary": "",
+"summary": "Group show of gallery artists and guests incl. Nicolas Argenton, Nena Cermak, Caroline Gates, Rainer Kurka and Eberhard Marx. Opens 7 Jan, 6 pm.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Pepp Music @ Little Stage: Petrosilius Zwackelzahn": {
 "title": "Pepp Music @ Little Stage: Petrosilius Zwackelzahn",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Berlin quartet blending funk, soul and modern jazz with a warm Wurlitzer sound. 18+; donation-based, first euro is club membership.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Pepp Music @ Little Stage: Simon Chmel Quartet": {
 "title": "Pepp Music @ Little Stage: Simon Chmel Quartet",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Drummer Simon Chmel's quartet plays dreamy music from the album \"Light on the surface\", mixing acoustic and electronic sounds. 18+.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Stoff für Neues! Drop-In": {
 "title": "Stoff für Neues! Drop-In Sewing Workshop",
@@ -19089,17 +19089,17 @@
 "title": "Pepp Music @ Little Stage: (C'mon•C'mon)¹ ¹⁄₂",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Guitar, keys and drums trio playing shifting tempos and polyrhythms, with improvisation at the centre. 18+.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Pepp Music @ Little Stage: The Jazz-Rhythmics feat. David Milzow special guest Paul Schwingenschlögl": {
-"title": "Pepp Music @ Little Stage: The Jazz-Rhythmics feat. David Milzow",
+"title": "The Jazz-Rhythmics feat. David Milzow & Paul Schwingenschlögl",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Saxophonist David Milzow's band, rooted in the African-American sax tradition, with trumpeter Paul Schwingenschlögl as guest. 18+.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Meet new People in Berlin! (English/German)(Free Welcome Shot)": {
 "title": "Meet New People in Berlin (English/German)",
@@ -19113,17 +19113,17 @@
 "title": "Pepp Music @ Little Stage: Cyborg Sacrifice",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Drums-and-guitar duo playing punky, proggy metal songs plus free metal improvisation. 18+.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Pepp Music @ Little Stage: Igor Osypov IV": {
 "title": "Pepp Music @ Little Stage: Igor Osypov IV",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "Guitarist Igor Osypov's quartet with bass, drums and sax plays improvised music between jazz, indie rock, fusion and experimental. 18+.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Pepp Music @ Little Stage: GALLIUM CUT": {
 "title": "Pepp Music @ Little Stage: GALLIUM CUT",
@@ -19137,9 +19137,9 @@
 "title": "Winter Concert",
 "kind": "music",
 "audience": "everyone",
-"summary": "",
+"summary": "UdK Berlin Symphony Orchestra under Riccardo Minasi: Clyne, Brahms' Violin Concerto with Victoria Wong, Beethoven's 7th. Donations welcome.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Vernissage »Elsewhere I am you | Woanders bin ich du«": {
 "title": "Opening: »Elsewhere I am you | Woanders bin ich du«",
@@ -19164,5 +19164,93 @@
 "summary": "Creative Sunday exploring tiny things under the microscope with Erhan Muratoglu. For accompanied children aged 9–12, in English and Turkish.",
 "by": "claude-task",
 "ctx": true
+},
+"Weihnachtsbaumwerfen Weihnachtsbaumweitwurf-Meisterschaften": {
+"title": "Christmas Tree Throwing Championships",
+"kind": "sport",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Eisbaden, Eisfasching und Winterschwimmen im Freibad Orankesee": {
+"title": "Ice Bathing, Ice Carnival and Winter Swimming at Freibad Orankesee",
+"kind": "sport",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Book Launch Inferno von Andreas Maria Kahn, 18-21 Uhr": {
+"title": "Book Launch: \"Inferno\" by Andreas Maria Kahn",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Launch party for Andreas Maria Kahn's photo book INFERNO at prideART in a former women's prison, with a speech and drinks. No registration.",
+"by": "claude-task",
+"ctx": true
+},
+"Kartografie der Kämpfe für das Leben im Iran": {
+"title": "Mapping the Struggles for Life in Iran",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Official launch event of NESHAN at the Rosa-Luxemburg-Stiftung.",
+"by": "claude-task",
+"ctx": true
+},
+"Buchpremiere: David Roussets „Die Tage unseres Todes“": {
+"title": "Book Premiere: David Rousset's \"Die Tage unseres Todes\"",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Presentation of the first German translation of David Rousset's main work, almost 80 years after the French original.",
+"by": "claude-task",
+"ctx": true
+},
+"Offener Bastelnachmittag für Kinder": {
+"title": "Open Crafts Afternoon for Children",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Children aged 4+ craft with guidance using different materials and take a finished piece home. Every 3rd Wednesday, not in school holidays.",
+"by": "claude-task",
+"ctx": true
+},
+"Hufo Ufo. Tape Art Drop In": {
+"title": "Hufo Ufo: Tape Art Drop-In",
+"kind": "workshop",
+"audience": "kids",
+"summary": "Family drop-in: make sculptures with paper folds, neon tape and markers, and help build a giant glowing UFO. Ages 6+, German and English.",
+"by": "claude-task",
+"ctx": true
+},
+"Pepp Music @ Little Stage: Gallium Cut": {
+"title": "Pepp Music @ Little Stage: Gallium Cut",
+"kind": "music",
+"audience": "everyone",
+"summary": "Duo of 8-string guitar and drums playing improvised music shaped by modern metal styles. 18+.",
+"by": "claude-task",
+"ctx": true
+},
+"Valentinstag 2027 in Berlin: Tips, Events, Ideen, Veranstaltungen": {
+"title": "Valentine's Day in Berlin: Tips, Events and Ideas",
+"kind": "notice",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Super Bowl 2027 Finale: Public Viewing, Live Übertragung, Superbowl Partys": {
+"title": "Super Bowl Final: Public Viewing, Live Broadcasts and Parties",
+"kind": "notice",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Führung in Gebärdensprache \"Inhaftiert am Alexanderplatz\"": {
+"title": "Sign Language Tour \"Inhaftiert am Alexanderplatz\"",
+"kind": "tour",
+"audience": "group",
+"summary": "",
+"by": "claude-task",
+"ctx": false
 }
 }
