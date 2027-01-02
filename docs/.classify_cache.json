@@ -19166,20 +19166,20 @@
 "ctx": true
 },
 "Weihnachtsbaumwerfen Weihnachtsbaumweitwurf-Meisterschaften": {
-"title": "Christmas Tree Throwing Championships",
+"title": "Christmas Tree Throwing Championships at IKEA",
 "kind": "sport",
 "audience": "everyone",
-"summary": "",
+"summary": "Christmas tree long-throw contest at IKEA stores in Tempelhof, Lichtenberg and Spandau. Anyone can take part; trees sized for men, women and kids; prizes.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Eisbaden, Eisfasching und Winterschwimmen im Freibad Orankesee": {
-"title": "Ice Bathing, Ice Carnival and Winter Swimming at Freibad Orankesee",
+"title": "Ice Bathing Carnival and Winter Swimming at Freibad Orankesee",
 "kind": "sport",
 "audience": "everyone",
-"summary": "",
+"summary": "The Berliner Seehunde go into the icy water in costume. Free for spectators; outsiders cannot swim along.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Book Launch Inferno von Andreas Maria Kahn, 18-21 Uhr": {
 "title": "Book Launch: \"Inferno\" by Andreas Maria Kahn",
@@ -19230,27 +19230,107 @@
 "ctx": true
 },
 "Valentinstag 2027 in Berlin: Tips, Events, Ideen, Veranstaltungen": {
-"title": "Valentine's Day in Berlin: Tips, Events and Ideas",
+"title": "Valentine's Day 2027 in Berlin: Tips, Events and Ideas",
 "kind": "notice",
 "audience": "everyone",
-"summary": "",
+"summary": "An updated overview of free Valentine's Day events and ideas in Berlin, such as a Super Bowl public viewing and parties.",
 "by": "claude-task",
-"ctx": false
+"ctx": true
 },
 "Super Bowl 2027 Finale: Public Viewing, Live Übertragung, Superbowl Partys": {
-"title": "Super Bowl Final: Public Viewing, Live Broadcasts and Parties",
+"title": "Super Bowl 2027 Final: Public Viewings and Parties",
 "kind": "notice",
+"audience": "everyone",
+"summary": "Overview of Berlin bars showing the Super Bowl final live, such as FC Magnet Mitte Bar; broadcast starts 23:15.",
+"by": "claude-task",
+"ctx": true
+},
+"Führung in Gebärdensprache \"Inhaftiert am Alexanderplatz\"": {
+"title": "Tour in Sign Language: Imprisoned at Alexanderplatz",
+"kind": "tour",
+"audience": "group",
+"summary": "A tour in German Sign Language of the former GDR remand prison on Keibelstraße at Alexanderplatz. Registration required.",
+"by": "claude-task",
+"ctx": true
+},
+"Salon bei Schleiermacher – Mit Erzählungen von Hans Fallada ins neue Jahr – ein kleiner Neujahrsempfang mit Sekt und Pfannkuchen": {
+"title": "Salon bei Schleiermacher: Hans Fallada Stories and New Year Reception",
+"kind": "talk",
+"audience": "everyone",
+"summary": "A salon with stories by Hans Fallada and a small New Year reception with sparkling wine and doughnuts, with Gabi Streichhahn and hosts.",
+"by": "claude-task",
+"ctx": true
+},
+"Orgelmusik": {
+"title": "Organ Music at St. Marienkirche",
+"kind": "music",
+"audience": "everyone",
+"summary": "A short organ concert at St. Marienkirche with Marien organist Xaver Schult and guests.",
+"by": "claude-task",
+"ctx": true
+},
+"Andächtiges Staunen – eine geistliche Raumbegehung durch St. Marien": {
+"title": "Reverent Wonder: A Spiritual Walk Through St. Marien",
+"kind": "tour",
 "audience": "everyone",
 "summary": "",
 "by": "claude-task",
 "ctx": false
 },
-"Führung in Gebärdensprache \"Inhaftiert am Alexanderplatz\"": {
-"title": "Sign Language Tour \"Inhaftiert am Alexanderplatz\"",
+"Hike & Reflect: New Year Intentions | Walk & Group Coaching": {
+"title": "Hike & Reflect: New Year Intentions – Walk and Group Coaching",
+"kind": "sport",
+"audience": "everyone",
+"summary": "A walk from S-Bahnhof Grunewald with group coaching, reflecting on what you want to make more room for in the new year.",
+"by": "claude-task",
+"ctx": true
+},
+"Sonderführung: “Die Franziskaner in St. Marien”": {
+"title": "Special Tour: The Franciscans in St. Marien",
 "kind": "tour",
-"audience": "group",
+"audience": "everyone",
+"summary": "A 90-minute tour of how the Franciscans appear in St. Marien's art collection, and why a Franciscan leads the Berlin Dance of Death.",
+"by": "claude-task",
+"ctx": true
+},
+"Bemerkenswert unbemerkt. Begegnungen mit historischen Sammlungen aus Singapur und Vietnam": {
+"title": "Remarkably Unnoticed: Historical Collections from Singapore and Vietnam",
+"kind": "exhibition",
+"audience": "everyone",
 "summary": "",
 "by": "claude-task",
 "ctx": false
+},
+"Salon bei Schleiermacher – „Wenn Berlinerinnen und Berliner von ihren Märkten schwärmen“": {
+"title": "Salon bei Schleiermacher: When Berliners Rave About Their Markets",
+"kind": "talk",
+"audience": "everyone",
+"summary": "Thomas Köstlin presents a short history of Berlin's weekly markets as meeting places in the city, at the Schleiermacherhaus.",
+"by": "claude-task",
+"ctx": true
+},
+"„Andächtiges Staunen“ – eine geistliche Raumbegehung durch St. Marien": {
+"title": "Reverent Wonder: A Spiritual Walk Through St. Marien",
+"kind": "tour",
+"audience": "everyone",
+"summary": "",
+"by": "claude-task",
+"ctx": false
+},
+"Führungen in St. Marien – Kirchenführung zu Kunst- und Baugeschichte": {
+"title": "St. Marien Church Tour: Art and Building History",
+"kind": "tour",
+"audience": "everyone",
+"summary": "A 70-minute tour of Berlin's oldest active church from the 13th century on, including the Berlin Dance of Death. Donations welcome.",
+"by": "claude-task",
+"ctx": true
+},
+"Workshopreihe: Aktive Mittagspause Teil 2": {
+"title": "Workshop Series: Active Lunch Break, Part 2",
+"kind": "workshop",
+"audience": "everyone",
+"summary": "Viktoria Scharf shows how to tell important tasks from urgent ones and set priorities at work, with practical exercises. No registration.",
+"by": "claude-task",
+"ctx": true
 }
 }
